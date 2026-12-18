@@ -6,10 +6,11 @@
   "coverage": {
     "passport_nationalities": 52,
     "destinations": 151,
-    "verified_pair_count": 5,
+    "verified_pair_count": 6,
     "policy": "Mostrar los datos disponibles incluso si son orientativos o pendientes; etiquetarlos claramente y no presentarlos como confirmados. No inventar valores cuando no haya información disponible.",
-    "notes": "Cinco combinaciones verificadas para México y dos combinaciones pendientes de confirmación oficial: pasaporte ruso a México y pasaporte cubano a Angola. La página muestra también los campos disponibles de registros pendientes, con advertencia visible.",
-    "pending_pair_count": 2
+    "notes": "Cinco combinaciones verificadas para México y dos combinaciones pendientes de confirmación oficial: pasaporte ruso a México y pasaporte cubano a Angola. La página muestra también los campos disponibles de registros pendientes, con advertencia visible. Se añadió la ficha Cuba → Panamá con requisitos de solicitud, solvencia, plazo máximo, excepciones por visa/residencia y nota separada de tránsito.",
+    "pending_pair_count": 2,
+    "last_expansion": "2026-12-18"
   },
   "fields": [
     "passport",
@@ -220,6 +221,36 @@
         "https://www.who.int/ith"
       ],
       "notes": "El Decreto Presidencial angoleño 189/23 limita la exención turística a las nacionalidades incluidas en su anexo; Cuba no figura en la lista oficial consultada. El decreto establece para la solicitud de visado turístico pasaporte válido por más de seis meses, billete de ida y vuelta y certificado internacional de vacunación cuando corresponda. La OMS incluye a Angola entre los destinos con requisito de certificado de fiebre amarilla para viajeros procedentes de países con riesgo; comprobar la regla sanitaria vigente y llevar el certificado internacional. El portal SME enumera también alojamiento y prueba de medios económicos. Se mantiene pendiente la confirmación consular de entradas y prórrogas."
+    },
+    {
+      "passport": "Cuba",
+      "passport_type": "Pasaporte ordinario cubano",
+      "destination": "Panamá",
+      "purpose": "Turismo / visita corta",
+      "stay_days": "La visa de turismo puede expedirse por un plazo máximo de 90 días. La duración concreta depende de la autorización concedida; no se garantiza que se otorguen los 90 días.",
+      "visa_type": "Se requiere visa de turismo previa para titulares de pasaporte ordinario cubano. La solicitud se presenta ante el consulado panameño competente y se remite al Servicio Nacional de Migración para autorización. Excepción: puede suprimirse el requisito de visa si la persona posee visa o residencia vigente de Canadá, Estados Unidos, Australia, Corea del Sur, Japón, Reino Unido, Singapur o cualquiera de los Estados de la Unión Europea, conforme al Decreto Ejecutivo 521 modificado por el Decreto 196 de 2024. Verificar que el documento y sus condiciones concretas cumplen la norma.",
+      "entries": "El número de entradas debe comprobarse en la visa emitida. No asumir entradas múltiples.",
+      "extension": "No se confirma una prórroga automática. Consultar al Servicio Nacional de Migración antes de que venza el permiso concedido.",
+      "passport_validity": "Pasaporte original y copia completa. Para la solicitud de visa, la ficha oficial de Panamá Digital indica un mínimo de 3 meses de vigencia. Confirmar además la vigencia exigida por el consulado y la aerolínea.",
+      "funds": "Prueba de solvencia económica no inferior a B/.500 (quinientos balboas), ajustada al tiempo de estancia. La autoridad puede solicitar documentación adicional.",
+      "accommodation": "Reserva de hotel confirmada, cuando proceda. Si se aloja con un anfitrión, preparar carta de invitación y documentos de respaldo que solicite el consulado.",
+      "insurance": "No se identifica un seguro médico como requisito universal en la ficha general oficial consultada para esta solicitud. Confirmar si el consulado o las circunstancias particulares exigen cobertura.",
+      "return_ticket": "Reserva aérea comprobada con itinerario de continuación o billete electrónico. Para la entrada, Migración también indica reserva comprobada de salida dentro del periodo autorizado.",
+      "transit": "El tránsito aeroportuario es distinto de la entrada turística. Los ciudadanos cubanos están sujetos a visa de tránsito salvo las excepciones previstas en los decretos vigentes. Entre las excepciones publicadas figuran viajar hacia Cuba y determinados titulares de visa o residencia de Panamá o de terceros países. Confirmar la regla aplicable a la fecha, ruta, aerolínea y tipo de escala antes de comprar.",
+      "work_study_residence": "Esta ficha cubre únicamente turismo/visita corta. La visa turística no autoriza a trabajar. Estudios, empleo y residencia requieren la categoría migratoria y autorización correspondientes.",
+      "effective_date": "Información consultada en fuentes oficiales disponibles el 18-12-2026.",
+      "verified_at": "2026-12-18",
+      "status": "verified",
+      "result_status": "VISA DE TURISMO PREVIA · EXCEPCIONES POR VISA O RESIDENCIA",
+      "result_message": "El pasaporte ordinario cubano requiere visa de turismo previa para entrar a Panamá. Puede existir una exención si el viajero posee visa o residencia vigente de determinados países admitidos por la normativa panameña, incluidos Estados Unidos, Canadá, Reino Unido, Japón, Singapur, Australia, Corea del Sur y países de la Unión Europea. La visa turística puede autorizar hasta 90 días, pero el plazo concreto depende de la autorización.",
+      "notes": "Requisitos publicados por Panamá Digital: formulario de solicitud, pasaporte original y copia completa con al menos 3 meses de vigencia, prueba de solvencia económica mínima de B/.500, reserva aérea comprobada con itinerario de continuación o tiquete electrónico, documento de identidad o carné de residencia del país de domicilio, tres fotografías y pago de B/.50 por servicios migratorios. Según la actividad del solicitante, aportar certificado de trabajo y último recibo de sueldo, acreditación de actividad independiente, comprobante de pensión, referencia bancaria o carta de responsabilidad y prueba de solvencia del responsable. La reserva de hotel se solicita cuando proceda. La solicitud está sujeta a evaluación y autorización migratoria. La estancia máxima legal de la visa turística es de 90 días, no una concesión automática.",
+      "official_sources": [
+        "https://www.panamadigital.gob.pa/InformacionTramite/solicitud-de-visa-de-turista",
+        "https://www.migracion.gob.pa/preguntas-frecuentes/",
+        "https://www.migracion.gob.pa/wp-content/uploads/2026/09/Nacionales-que-requieren-Visa-de-Acuerdo-a-Pasaporte-ordinario.pdf",
+        "https://www.migracion.gob.pa/turistas/",
+        "https://www.migracion.gob.pa/wp-content/uploads/2025/09/Decreto-Ejecutivo-MINSEG-NO.-30-de-27-de-marzo-2023.pdf"
+      ]
     }
   ]
 }
