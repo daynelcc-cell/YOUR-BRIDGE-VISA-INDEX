@@ -1,0 +1,88 @@
+name: Monitor official visa sources
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check-official-pages:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Check official source pages
+        id: check
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .visa-monitor
+          changed=""
+          while IFS='|' read -r label url; do
+            [ -z "$label" ] && continue
+            key="$(printf '%s' "$label" | tr '[:upper:]' '[:lower:]' | tr -cs 'a-z0-9' '-')"
+            body="$(curl -L --fail --silent --show-error --max-time 35 "$url" || true)"
+            if [ -z "$body" ]; then
+              echo "No se pudo consultar: $label ($url)" >> .visa-monitor/check-report.txt
+              continue
+            fi
+            hash="$(printf '%s' "$body" | sha256sum | cut -d' ' -f1)"
+            file=".visa-monitor/$key.sha256"
+            old=""
+            [ -f "$file" ] && old="$(cat "$file")"
+            if [ -n "$old" ] && [ "$old" != "$hash" ]; then
+              changed="${changed}- **${label}**: el contenido de la página cambió. Revisar manualmente. Fuente: ${url}\n"
+            fi
+            printf '%s' "$hash" > "$file"
+          done <<'SOURCES'
+          European Commission Schengen visa policy|https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en
+          European Commission Russia visa measures|https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-sanctions-against-russia-following-invasion-ukraine/visa-measures_en
+          UK visa checker|https://www.gov.uk/check-uk-visa
+          UK visa guidance Cuba|https://www.gov.uk/government/publications/cuba-apply-for-a-uk-visa/how-to-apply-for-a-uk-visa-in-cuba
+          US Department of State visa information|https://travel.state.gov/content/travel/en/us-visas.html
+          US visa issuance restrictions notice|https://travel.state.gov/en/newsroom/visas/2026/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html
+          Canada visitor visa|https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada.html
+          Mexico visas|https://www.gob.mx/sre/acciones-y-programas/visas-para-extranjeros
+          Turkey eVisa|https://www.evisa.gov.tr/en/
+          Japan visas|https://www.mofa.go.jp/j_info/visit/visa/
+          India eVisa|https://indianvisaonline.gov.in/
+          Australia visa finder|https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder
+          New Zealand visas|https://www.immigration.govt.nz/new-zealand-visas
+          SOURCES
+          echo "changed<<EOF" >> "$GITHUB_OUTPUT"
+          printf '%b' "$changed" >> "$GITHUB_OUTPUT"
+          echo "EOF" >> "$GITHUB_OUTPUT"
+      - name: Save updated fingerprints
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .visa-monitor
+          git diff --cached --quiet || git commit -m "Update official visa source fingerprints"
+          git push
+      - name: Open review issue when a page changes
+        if: steps.check.outputs.changed != ''
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const body = [
+              "## Se detectaron cambios en páginas oficiales",
+              "",
+              "Esto **no confirma por sí solo un cambio migratorio**. El portal detectó una modificación en el contenido de una fuente y requiere revisión humana.",
+              "",
+              process.env.CHANGED,
+              "",
+              "Comprobar fecha de publicación/vigencia, alcance por nacionalidad y tipo de visado antes de actualizar el índice."
+            ].join("\n");
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: "Revisión necesaria: cambio detectado en fuente migratoria oficial",
+              body,
+              labels: ["visa-source-review"]
+            });
+        env:
+          CHANGED: ${{ steps.check.outputs.changed }}
