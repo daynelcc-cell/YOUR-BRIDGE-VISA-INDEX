@@ -8,8 +8,8 @@
     "destinations": 151,
     "verified_pair_count": 5,
     "policy": "Mostrar los datos disponibles incluso si son orientativos o pendientes; etiquetarlos claramente y no presentarlos como confirmados. No inventar valores cuando no haya información disponible.",
-    "notes": "Cinco combinaciones verificadas para México y una combinación rusa pendiente de confirmación oficial por discrepancia sobre la vigencia SAE. La página muestra también los campos disponibles de registros pendientes, con advertencia visible.",
-    "pending_pair_count": 1
+    "notes": "Cinco combinaciones verificadas para México y dos combinaciones pendientes de confirmación oficial: pasaporte ruso a México y pasaporte cubano a Angola. La página muestra también los campos disponibles de registros pendientes, con advertencia visible.",
+    "pending_pair_count": 2
   },
   "fields": [
     "passport",
@@ -191,6 +191,35 @@
         "https://embamex.sre.gob.mx/rusia/index.php/es/visas/60-visas"
       ],
       "notes": "Registro en revisión por discrepancia entre la página general de INM (30 días de vigencia de SAE) y una página consular que indica 180 días. No publicar la vigencia del SAE como dato confirmado hasta resolver el conflicto."
+    },
+    {
+      "passport": "Cuba",
+      "passport_type": "Pasaporte ordinario cubano",
+      "destination": "Angola",
+      "purpose": "Turismo / visita corta",
+      "stay_days": "Hasta 30 días con visado turístico, sujeto a las condiciones y fechas autorizadas en el visado.",
+      "visa_type": "Se requiere visado turístico previo. Cuba no aparece en la lista oficial angoleña de países exentos de visado turístico.",
+      "entries": "Número de entradas: confirmar en el visado expedido; no asumir que es de entradas múltiples.",
+      "extension": "La normativa y la información del portal pueden diferir sobre el número de prórrogas. No contar con una extensión automática; confirmar con el SME antes de viajar o antes del vencimiento.",
+      "passport_validity": "Pasaporte con validez superior a 6 meses para solicitar el visado turístico. Algunas instrucciones consulares pueden exigir páginas libres; confirmar con la oficina que tramite la solicitud.",
+      "funds": "El portal del Servicio de Migración y Extranjeros solicita prueba de medios económicos suficientes. La cantidad aplicable debe confirmarse en el portal o con el consulado.",
+      "accommodation": "Preparar reserva o comprobante de alojamiento en Angola; el portal oficial lo incluye entre los documentos que pueden solicitarse para la petición.",
+      "insurance": "No se ha confirmado en las fuentes oficiales consultadas como requisito universal de entrada para esta ficha. Se recomienda viajar con seguro médico y confirmar si el consulado lo exige.",
+      "return_ticket": "Billete de ida y vuelta; figura entre los requisitos legales para la concesión del visado turístico.",
+      "transit": "Las escalas y el tránsito por terceros países deben comprobarse por separado según el pasaporte cubano, aeropuerto, duración de la escala y necesidad de cambiar de terminal.",
+      "work_study_residence": "El visado turístico no autoriza a trabajar ni a residir. Estudios, empleo, estancia temporal y residencia requieren la categoría de visado o autorización correspondiente.",
+      "effective_date": "Normativa de visado turístico consultada el 18-12-2026; confirmar vigencia al presentar la solicitud.",
+      "verified_at": "2026-12-18",
+      "status": "pending_official_confirmation",
+      "result_status": "VISADO TURÍSTICO REQUERIDO · HASTA 30 DÍAS",
+      "result_message": "Para un titular de pasaporte ordinario cubano, la información disponible indica que debe obtener un visado turístico antes del viaje. El visado turístico permite una estancia de hasta 30 días. La ficha se marca como orientativa porque deben confirmarse con el SME o el consulado los detalles individuales del expediente, el número de entradas y las condiciones de prórroga.",
+      "official_sources": [
+        "https://www.angola.org/en/consulado/paises-isentos-de-visto",
+        "https://www.angola.or.jp/wp-content/uploads/2024/02/2024_02_05-Tourist_visa_exemption-en.pdf",
+        "https://consultas.smevisa.gov.ao/",
+        "https://www.who.int/ith"
+      ],
+      "notes": "El Decreto Presidencial angoleño 189/23 limita la exención turística a las nacionalidades incluidas en su anexo; Cuba no figura en la lista oficial consultada. El decreto establece para la solicitud de visado turístico pasaporte válido por más de seis meses, billete de ida y vuelta y certificado internacional de vacunación cuando corresponda. La OMS incluye a Angola entre los destinos con requisito de certificado de fiebre amarilla para viajeros procedentes de países con riesgo; comprobar la regla sanitaria vigente y llevar el certificado internacional. El portal SME enumera también alojamiento y prueba de medios económicos. Se mantiene pendiente la confirmación consular de entradas y prórrogas."
     }
   ]
 }
