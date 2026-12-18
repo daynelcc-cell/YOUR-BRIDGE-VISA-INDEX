@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "project": "YOUR BRIDGE VISA INDEX",
+  "description": "Base de datos propia de requisitos migratorios. Solo los registros con status=verified deben mostrarse como reglas confirmadas.",
+  "last_schema_update": "2026-12-18",
+  "coverage": {
+    "passport_nationalities": 52,
+    "destinations": 151,
+    "verified_pair_count": 0,
+    "policy": "No inferir requisitos para combinaciones sin registro verificado."
+  },
+  "fields": [
+    "passport",
+    "destination",
+    "purpose",
+    "stay_days",
+    "visa_type",
+    "entries",
+    "extension",
+    "passport_validity",
+    "funds",
+    "accommodation",
+    "insurance",
+    "return_ticket",
+    "transit",
+    "work_study_residence",
+    "effective_date",
+    "verified_at",
+    "status",
+    "official_sources",
+    "notes"
+  ],
+  "records": [
+    {
+      "passport": "Cuba",
+      "destination": "México",
+      "purpose": "Turismo / visita corta",
+      "stay_days": null,
+      "visa_type": "pending_official_confirmation",
+      "entries": null,
+      "extension": "Pendiente de confirmación oficial",
+      "passport_validity": "Pendiente de confirmación oficial",
+      "funds": "Pendiente de confirmación oficial",
+      "accommodation": "Pendiente de confirmación oficial",
+      "insurance": "Pendiente de confirmación oficial",
+      "return_ticket": "Pendiente de confirmación oficial",
+      "transit": "Verificar por separado según cada país de escala y aeropuerto",
+      "work_study_residence": "Esta ficha solo corresponde a turismo/visita corta; trabajo, estudios y residencia requieren revisión de su categoría.",
+      "effective_date": null,
+      "verified_at": null,
+      "status": "pending_official_confirmation",
+      "official_sources": [
+        "https://www.inm.gob.mx/gobmx/word/index.php/paises-no-requieren-visa-para-mexico/",
+        "https://embamex.sre.gob.mx/alemania/es/servicios/tramites-consulares?catid=51&id=752%3Aregular-requirements-for-non-mexican-persons-entering-mexico&view=article"
+      ],
+      "notes": "Registro inicial. La autoridad mexicana publica una lista de nacionalidades que requieren visado; debe cotejarse la inclusión de Cuba y validar condiciones y excepciones antes de cambiar el estado a verified."
+    },
+    {
+      "passport": "Rusia",
+      "destination": "México",
+      "purpose": "Turismo / visita corta",
+      "stay_days": null,
+      "visa_type": "pending_official_confirmation",
+      "entries": null,
+      "extension": "Pendiente de confirmación oficial",
+      "passport_validity": "Pendiente de confirmación oficial",
+      "funds": "Pendiente de confirmación oficial",
+      "accommodation": "Pendiente de confirmación oficial",
+      "insurance": "Pendiente de confirmación oficial",
+      "return_ticket": "Pendiente de confirmación oficial",
+      "transit": "Verificar por separado según cada país de escala y aeropuerto",
+      "work_study_residence": "Trabajo, estudios y residencia requieren revisión de su categoría.",
+      "effective_date": null,
+      "verified_at": null,
+      "status": "pending_official_confirmation",
+      "official_sources": [
+        "https://consulmex.sre.gob.mx/frankfurt/index.php/en/visas-english"
+      ],
+      "notes": "El consulado mexicano en Frankfurt describe opciones de visa regular y autorización electrónica para ciudadanos rusos; validar elegibilidad, vigencia y condiciones exactas antes de publicar una conclusión."
+    }
+  ]
+}
