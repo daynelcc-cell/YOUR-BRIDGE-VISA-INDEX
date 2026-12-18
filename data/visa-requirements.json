@@ -8,8 +8,8 @@
     "destinations": 151,
     "verified_pair_count": 6,
     "policy": "Mostrar los datos disponibles incluso si son orientativos o pendientes; etiquetarlos claramente y no presentarlos como confirmados. No inventar valores cuando no haya información disponible.",
-    "notes": "Cinco combinaciones verificadas para México y dos combinaciones pendientes de confirmación oficial: pasaporte ruso a México y pasaporte cubano a Angola. La página muestra también los campos disponibles de registros pendientes, con advertencia visible. Se añadió la ficha Cuba → Panamá con requisitos de solicitud, solvencia, plazo máximo, excepciones por visa/residencia y nota separada de tránsito.",
-    "pending_pair_count": 2,
+    "notes": "Se incorporaron fichas específicas Cuba → Serbia y Cuba → Türkiye con datos de ministerios de asuntos exteriores. Se mantienen como pendientes de confirmación integral los campos que la fuente oficial no publica (duración, entradas, prórroga u otros). Las fichas universales y la matriz internacional siguen cubriendo las demás combinaciones con estado orientativo.",
+    "pending_pair_count": 4,
     "last_expansion": "2026-12-18"
   },
   "fields": [
@@ -251,6 +251,54 @@
         "https://www.migracion.gob.pa/turistas/",
         "https://www.migracion.gob.pa/wp-content/uploads/2025/09/Decreto-Ejecutivo-MINSEG-NO.-30-de-27-de-marzo-2023.pdf"
       ]
+    },
+    {
+      "passport": "Cuba",
+      "passport_type": "Pasaporte ordinario cubano",
+      "destination": "Serbia",
+      "purpose": "Turismo / visita corta",
+      "visa_type": "Se requiere visa para titulares de pasaporte ordinario cubano. La exención de hasta 90 días en un período de 6 meses indicada por Serbia corresponde a pasaportes diplomáticos y oficiales, no al ordinario.",
+      "stay_days": "No se publica en la ficha consultada un máximo de estancia para el pasaporte ordinario; el plazo autorizado dependerá de la visa concedida.",
+      "entries": "Pendiente de confirmar en la visa emitida; revisar número de entradas y período de validez antes de comprar el viaje.",
+      "extension": "No confirmada para esta categoría; consultar a las autoridades serbias antes de viajar.",
+      "passport_validity": "Revisar la vigencia exigida por el consulado serbio que tramite la solicitud; la ficha consultada no especifica aquí un mínimo para pasaporte cubano ordinario.",
+      "funds": "Serbia publica como referencia para ciudadanos cubanos 50 EUR por día de estancia; puede demostrarse en efectivo o mediante extracto bancario.",
+      "accommodation": "Carta de invitación notariada de la persona que se visita o prueba de reserva pagada en hotel u otro alojamiento en Serbia.",
+      "insurance": "Seguro médico válido durante toda la estancia, con cobertura mínima de 20.000 EUR, según la información del Ministerio de Asuntos Exteriores serbio para ciudadanos cubanos.",
+      "return_ticket": "Billete aéreo de regreso pagado con fecha fija al país de origen o al punto de entrada anterior.",
+      "transit": "El tránsito por terceros países debe comprobarse por separado según el itinerario, aeropuerto y si se cambia de terminal o se sale de zona internacional.",
+      "work_study_residence": "Esta ficha cubre turismo/visita corta. Trabajo, estudios y residencia requieren la categoría de visado o permiso correspondiente; no usar una visa turística para trabajar.",
+      "effective_date": "Información consultada en fuentes oficiales el 18-12-2026",
+      "verified_at": "2026-12-18",
+      "status": "pending_official_confirmation",
+      "official_sources": [
+        "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kuba"
+      ],
+      "notes": "La fuente oficial distingue expresamente pasaporte ordinario (visa requerida) de pasaporte diplomático/oficial (exención). También publica condiciones adicionales de entrada para ciudadanos cubanos: alojamiento/invitación, 50 EUR diarios, seguro médico mínimo de 20.000 EUR y billete de regreso pagado. Confirmar con la embajada el procedimiento de solicitud, duración y entradas de la visa."
+    },
+    {
+      "passport": "Cuba",
+      "passport_type": "Pasaporte ordinario cubano",
+      "destination": "Turquía",
+      "purpose": "Turismo / visita corta",
+      "visa_type": "Los titulares de pasaporte ordinario cubano necesitan visa para entrar en Türkiye. La exención publicada para pasaportes oficiales no se aplica al pasaporte ordinario. La solicitud y elegibilidad de cualquier vía electrónica deben confirmarse en el sistema oficial antes de pagar o viajar.",
+      "stay_days": "No se indica un máximo de estancia para el pasaporte cubano ordinario en la ficha general consultada; prevalece el plazo que conceda la visa.",
+      "entries": "Depende de la visa emitida; comprobar si es de una o múltiples entradas.",
+      "extension": "No confirmada para esta categoría; no asumir que se puede prorrogar.",
+      "passport_validity": "El Ministerio de Asuntos Exteriores de Türkiye recomienda que el pasaporte/documento de viaje tenga una validez mínima de 6 meses desde la llegada.",
+      "funds": "No se encontró una cantidad específica para el pasaporte cubano en la ficha consultada; preparar medios económicos y documentación de respaldo y confirmar con el consulado.",
+      "accommodation": "Preparar reserva o dirección del alojamiento y documentación del motivo del viaje; confirmar los documentos exactos exigidos por la oficina consular.",
+      "insurance": "Pendiente de confirmación como requisito obligatorio específico para esta nacionalidad; revisar la lista consular aplicable.",
+      "return_ticket": "Preparar itinerario y billete de salida o regreso; confirmar si la oficina consular exige billete pagado al solicitar.",
+      "transit": "El tránsito por otros países debe verificarse por separado. La regla de entrada a Türkiye no determina los requisitos de tránsito de terceros países.",
+      "work_study_residence": "La página del Ministerio indica que las visas de trabajo y estudio se tramitan por embajadas/consulados y no mediante la e-Visa turística/comercial. Se requiere la categoría correspondiente.",
+      "effective_date": "Información consultada en fuentes oficiales el 18-12-2026",
+      "verified_at": "2026-12-18",
+      "status": "pending_official_confirmation",
+      "official_sources": [
+        "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+      ],
+      "notes": "El Ministerio de Asuntos Exteriores de Türkiye indica expresamente que los pasaportes ordinarios cubanos requieren visa y recomienda pasaporte válido al menos 6 meses desde la llegada. La ficha no confirma por sí sola elegibilidad de ciudadanos cubanos para e-Visa; tramitar o verificar únicamente en canales oficiales."
     }
   ]
 }
