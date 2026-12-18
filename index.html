@@ -17,11 +17,11 @@
 
 <!-- YBVI_GLOBAL_EXPANSION -->
 <style>
-#globalIndex{margin-top:18px}#globalIndex .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}#globalIndex .country-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:14px}#globalIndex .country{background:#0b1a2c;border:1px solid var(--line);border-radius:12px;padding:14px}#globalIndex .country h3{margin:0 0 7px;font-size:15px}#globalIndex .country p{font-size:12px;color:var(--muted);line-height:1.5;margin:6px 0}#globalIndex .country a{color:var(--gold);font-size:13px}#globalIndex .small{font-size:12px;color:var(--muted);line-height:1.6}#globalIndex .flag{font-size:20px;margin-right:6px}
+#globalIndex{margin-top:18px}#globalIndex .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}#globalIndex .country-grid{display:flex;flex-direction:column;gap:0;margin-top:14px;border:1px solid var(--line);border-radius:13px;overflow:hidden}#globalIndex .country{display:grid;grid-template-columns:minmax(150px,1.1fr) minmax(110px,.65fr) minmax(170px,1fr);align-items:center;gap:12px;background:#0b1a2c;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 15px}#globalIndex .country:last-child{border-bottom:0}#globalIndex .country h3{margin:0;font-size:14px}#globalIndex .country p{font-size:12px;color:var(--muted);line-height:1.4;margin:0}#globalIndex .country a{color:var(--gold);font-size:12px;text-decoration:none}#globalIndex .country a:hover{text-decoration:underline}#globalIndex .list-head{display:grid;grid-template-columns:minmax(150px,1.1fr) minmax(110px,.65fr) minmax(170px,1fr);gap:12px;padding:9px 15px;background:#142943;color:var(--gold);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.7px}#globalIndex .country:nth-child(even){background:#0e2035}@media(max-width:600px){#globalIndex .list-head{display:none}#globalIndex .country{grid-template-columns:1fr auto;gap:5px 10px;padding:12px}#globalIndex .country p{grid-column:1;grid-row:2}#globalIndex .country a{grid-column:2;grid-row:1/3;text-align:right;max-width:115px}}#globalIndex .small{font-size:12px;color:var(--muted);line-height:1.6}#globalIndex .flag{font-size:20px;margin-right:6px}
 </style>
 <section class="card" id="globalIndex">
  <div class="eyebrow">Cobertura internacional</div>
- <h2>Índice global de destinos</h2>
+ <h2>Índice global de destinos</h2><p class="note">Ahora puedes recorrer los destinos en una lista numerada, ordenada por región y alfabéticamente. Usa el buscador o el filtro para localizar un país.</p>
  <p class="note">Selecciona cualquiera de los pasaportes disponibles y un destino para abrir su autoridad oficial. La cobertura de nacionalidades se amplía progresivamente; elegir un pasaporte no significa que todos sus requisitos estén ya clasificados. Solo se publicarán conclusiones cuando exista una regla comprobada para ese pasaporte y destino; nunca se marcará “sin visado” por defecto.</p>
  <div class="tools">
   <div class="field"><label for="globalPassport">Pasaporte</label><select id="globalPassport"><option value="Cuba">Cubano</option><option value="Rusia">Ruso</option><option value="Alemania">Alemán</option><option value="Argentina">Argentino</option><option value="Australia">Australiano</option><option value="Brasil">Brasileño</option><option value="Canadá">Canadiense</option><option value="Chile">Chileno</option><option value="China">Chino</option><option value="Colombia">Colombiano</option><option value="Corea del Sur">Surcoreano</option><option value="España">Español</option><option value="Estados Unidos">Estadounidense</option><option value="Francia">Francés</option><option value="India">Indio</option><option value="Indonesia">Indonesio</option><option value="Italia">Italiano</option><option value="Japón">Japonés</option><option value="México">Mexicano</option><option value="Nigeria">Nigeriano</option><option value="Nueva Zelanda">Neozelandés</option><option value="Pakistán">Pakistaní</option><option value="Países Bajos">Neerlandés</option><option value="Perú">Peruano</option><option value="Filipinas">Filipino</option><option value="Polonia">Polaco</option><option value="Portugal">Portugués</option><option value="Reino Unido">Británico</option><option value="Sudáfrica">Sudafricano</option><option value="Tailandia">Tailandés</option><option value="Turquía">Turco</option><option value="Ucrania">Ucraniano</option><option value="Emiratos Árabes Unidos">Emiratí</option><option value="Arabia Saudita">Saudí</option><option value="Venezuela">Venezolano</option><option value="Vietnam">Vietnamita</option><option value="Belarús">Bielorruso</option><option value="Kazajistán">Kazajo</option><option value="Uzbekistán">Uzbeko</option><option value="Georgia">Georgiano</option><option value="Armenia">Armenio</option><option value="Israel">Israelí</option><option value="Marruecos">Marroquí</option><option value="Egipto">Egipcio</option><option value="Kenia">Keniano</option><option value="Ghana">Ghanés</option><option value="Singapur">Singapurense</option><option value="Malasia">Malasio</option><option value="Bangladés">Bangladesí</option><option value="Sri Lanka">Ceilanés</option></select></div>
@@ -152,7 +152,40 @@ const destinations=[
 ["Seychelles","África","https://www.ics.gov.sc/"],
 ["Papúa Nueva Guinea","Oceanía","https://ica.gov.pg/"],
 ["Samoa","Oceanía","https://www.mpmc.gov.ws/"],
-["Vanuatu","Oceanía","https://immigration.gov.vu/"]
+["Vanuatu","Oceanía","https://immigration.gov.vu/"],
+["Andorra","Europa","https://www.exteriors.ad/"],
+["Liechtenstein","Europa","https://www.llv.li/"],
+["Mónaco","Europa","https://en.gouv.mc/"],
+["San Marino","Europa","https://www.esteri.sm/"],
+["Kosovo","Europa","https://mfa-ks.net/"],
+["Guyana","América","https://www.minfor.gov.gy/"],
+["Surinam","América","https://www.gov.sr/"],
+["Haití","América","https://www.mfa.gouv.ht/"],
+["Brunéi","Asia","https://www.immigration.gov.bn/"],
+["Myanmar","Asia","https://evisa.moip.gov.mm/"],
+["Taiwán","Asia","https://www.boca.gov.tw/"],
+["Hong Kong","Asia","https://www.immd.gov.hk/eng/services/visas/"],
+["Macao","Asia","https://www.fsm.gov.mo/"],
+["Irak","Oriente Medio","https://mofa.gov.iq/"],
+["Jordania","Oriente Medio","https://moi.gov.jo/"],
+["Omán","Oriente Medio","https://evisa.rop.gov.om/"],
+["Baréin","Oriente Medio","https://www.npra.gov.bh/"],
+["Kuwait","Oriente Medio","https://www.moi.gov.kw/"],
+["Líbano","Oriente Medio","https://www.general-security.gov.lb/"],
+["Senegal","África","https://www.diplomatie.gouv.sn/"],
+["Costa de Marfil","África","https://www.diplomatie.gouv.ci/"],
+["Camerún","África","https://www.dgsn.cm/"],
+["Madagascar","África","https://evisamada-mg.com/"],
+["Mozambique","África","https://www.minec.gov.mz/"],
+["Angola","África","https://www.sme.gov.ao/"],
+["Zimbabue","África","https://www.zimimmigration.gov.zw/"],
+["Malaui","África","https://www.immigration.gov.mw/"],
+["Tonga","Oceanía","https://www.immigration.gov.to/"],
+["Kiribati","Oceanía","https://www.mfa.gov.ki/"],
+["Islas Salomón","Oceanía","https://www.commerce.gov.sb/"],
+["Islas Marshall","Oceanía","https://www.rmiembassyus.org/"],
+["Micronesia","Oceanía","https://gov.fm/"],
+["Palaos","Oceanía","https://www.palaugov.pw/"]
 ];
 const verified={
 "Reino Unido":{Cuba:"Visado requerido para visita estándar; verificar tránsito y excepciones.",Rusia:"Visado requerido para visita estándar; verificar tránsito y excepciones."},
@@ -160,7 +193,7 @@ const verified={
 "Schengen":{Cuba:"Visado requerido para estancia corta.",Rusia:"Visado requerido; la facilitación UE-Rusia está suspendida."}
 };
 const grid=document.getElementById('countryGrid'),search=document.getElementById('globalSearch'),region=document.getElementById('globalRegion'),passport=document.getElementById('globalPassport');
-function render(){const q=search.value.trim().toLocaleLowerCase('es'),rg=region.value,p=passport.value;const rows=destinations.filter(x=>(rg==='all'||x[1]===rg)&&x[0].toLocaleLowerCase('es').includes(q));document.getElementById('globalCount').textContent=rows.length+' destinos en el directorio · Pasaporte seleccionado: '+p+' · La clasificación individual se publica solo tras verificación oficial.';grid.innerHTML=rows.map(x=>'<article class="country"><h3>'+x[0]+'</h3><p>'+x[1]+' · Requisito individual: confirmar con autoridad</p><a href="'+x[2]+'" target="_blank" rel="noopener noreferrer">Abrir autoridad oficial ↗</a></article>').join('')||'<p class="note">No se encontraron destinos.</p>'}
+function render(){const q=search.value.trim().toLocaleLowerCase('es'),rg=region.value,p=passport.value;const order=['Europa','América','Asia','Oriente Medio','África','Oceanía'];const rows=destinations.filter(x=>(rg==='all'||x[1]===rg)&&x[0].toLocaleLowerCase('es').includes(q)).sort((a,b)=>order.indexOf(a[1])-order.indexOf(b[1])||a[0].localeCompare(b[0],'es'));document.getElementById('globalCount').textContent=rows.length+' destinos mostrados de '+destinations.length+' · Pasaporte seleccionado: '+p+' · Los requisitos individuales se confirman con cada autoridad oficial.';grid.innerHTML='<div class="list-head"><span>País o destino</span><span>Región</span><span>Información oficial</span></div>'+rows.map((x,i)=>'<article class="country"><h3>'+(i+1)+'. '+x[0]+'</h3><p>'+x[1]+' · Requisito por verificar</p><a href="'+x[2]+'" target="_blank" rel="noopener noreferrer">Consultar autoridad ↗</a></article>').join('')||'<p class="note">No se encontraron destinos.</p>'}
 [search,region,passport].forEach(el=>el.addEventListener('input',render));render();
 })();
 </script>
