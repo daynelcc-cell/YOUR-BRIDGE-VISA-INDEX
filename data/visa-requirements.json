@@ -1,14 +1,14 @@
 {
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "project": "YOUR BRIDGE VISA INDEX",
-  "description": "Base de datos propia de requisitos migratorios. Solo los registros con status=verified deben mostrarse como reglas confirmadas.",
+  "description": "Base propia de requisitos migratorios. Los registros pueden ser verificados u orientativos; el estado se muestra claramente y todo dato no confirmado debe validarse con la autoridad antes del viaje.",
   "last_schema_update": "2026-12-18",
   "coverage": {
     "passport_nationalities": 52,
     "destinations": 151,
     "verified_pair_count": 5,
-    "policy": "No inferir requisitos para combinaciones sin registro verificado.",
-    "notes": "Cinco combinaciones verificadas para México: Cuba (pasaporte ordinario), Alemania, España, Estados Unidos y Argentina. Rusia está cargada pero pendiente por discrepancia oficial sobre vigencia SAE. No extrapolar a otras nacionalidades ni destinos.",
+    "policy": "Mostrar los datos disponibles incluso si son orientativos o pendientes; etiquetarlos claramente y no presentarlos como confirmados. No inventar valores cuando no haya información disponible.",
+    "notes": "Cinco combinaciones verificadas para México y una combinación rusa pendiente de confirmación oficial por discrepancia sobre la vigencia SAE. La página muestra también los campos disponibles de registros pendientes, con advertencia visible.",
     "pending_pair_count": 1
   },
   "fields": [
