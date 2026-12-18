@@ -6,9 +6,9 @@
   "coverage": {
     "passport_nationalities": 52,
     "destinations": 151,
-    "verified_pair_count": 10,
+    "verified_pair_count": 12,
     "policy": "Mostrar los datos disponibles incluso si son orientativos o pendientes; etiquetarlos claramente y no presentarlos como confirmados. No inventar valores cuando no haya información disponible.",
-    "notes": "Ampliación: ficha detallada de Cuba → Türkiye con documentos consulares y requisitos específicos para menores; Rusia → Emiratos Árabes Unidos con exención bilateral 90/180; Cuba → Emiratos Árabes Unidos con visa requerida y tránsito condicionado. Los campos no publicados por la autoridad permanecen marcados como pendientes.",
+    "notes": "Ampliación: ficha Cuba → Serbia con requisitos específicos publicados por el Ministerio de Asuntos Exteriores; Cuba → Trinidad y Tobago con exigencia de visa y precaución sobre el lugar de solicitud; Cuba → Guyana permanece pendiente por discrepancia entre listas oficiales. Los campos no publicados por la autoridad permanecen marcados como pendientes.",
     "pending_pair_count": 6,
     "last_expansion": "2026-12-18"
   },
@@ -258,27 +258,28 @@
       "passport_type": "Pasaporte ordinario cubano",
       "destination": "Serbia",
       "purpose": "Turismo / visita corta",
-      "visa_type": "Se requiere visa para titulares de pasaporte ordinario cubano. La exención de hasta 90 días en un período de 6 meses indicada por Serbia corresponde a pasaportes diplomáticos y oficiales, no al ordinario.",
-      "stay_days": "No se publica en la ficha consultada un máximo de estancia para el pasaporte ordinario; el plazo autorizado dependerá de la visa concedida.",
-      "entries": "Pendiente de confirmar en la visa emitida; revisar número de entradas y período de validez antes de comprar el viaje.",
-      "extension": "No confirmada para esta categoría; consultar a las autoridades serbias antes de viajar.",
-      "passport_validity": "Revisar la vigencia exigida por el consulado serbio que tramite la solicitud; la ficha consultada no especifica aquí un mínimo para pasaporte cubano ordinario.",
-      "funds": "Serbia publica como referencia para ciudadanos cubanos 50 EUR por día de estancia; puede demostrarse en efectivo o mediante extracto bancario.",
-      "accommodation": "Carta de invitación notariada de la persona que se visita o prueba de reserva pagada en hotel u otro alojamiento en Serbia.",
-      "insurance": "Seguro médico válido durante toda la estancia, con cobertura mínima de 20.000 EUR, según la información del Ministerio de Asuntos Exteriores serbio para ciudadanos cubanos.",
-      "return_ticket": "Billete aéreo de regreso pagado con fecha fija al país de origen o al punto de entrada anterior.",
-      "transit": "El tránsito por terceros países debe comprobarse por separado según el itinerario, aeropuerto y si se cambia de terminal o se sale de zona internacional.",
-      "work_study_residence": "Esta ficha cubre turismo/visita corta. Trabajo, estudios y residencia requieren la categoría de visado o permiso correspondiente; no usar una visa turística para trabajar.",
-      "effective_date": "Información consultada en fuentes oficiales el 18-12-2026",
-      "verified_at": null,
-      "status": "pending_official_confirmation",
-      "official_sources": [
-        "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kuba"
-      ],
-      "notes": "La fuente oficial distingue expresamente pasaporte ordinario (visa requerida) de pasaporte diplomático/oficial (exención). También publica condiciones adicionales de entrada para ciudadanos cubanos: alojamiento/invitación, 50 EUR diarios, seguro médico mínimo de 20.000 EUR y billete de regreso pagado. Confirmar con la embajada el procedimiento de solicitud, duración y entradas de la visa.",
-      "reviewed_at": "2026-12-18",
+      "stay_days": "La visa C permite una estancia de hasta 90 días dentro de cualquier período de 180 días; la duración y entradas concretas dependen de la visa expedida.",
+      "visa_type": "Se requiere visa para titulares de pasaporte ordinario cubano. La exención de hasta 90 días en un período de 6 meses publicada para Cuba se limita a pasaportes diplomáticos y oficiales.",
+      "entries": "Una, dos o múltiples entradas, según la visa C que expida la autoridad serbia.",
+      "extension": "No asumir prórroga de una estancia turística. Para estancias largas, trabajo, estudios o residencia corresponde la categoría y autorización aplicable.",
+      "passport_validity": "Como regla general para solicitar visa serbia, pasaporte expedido en los últimos 10 años, con al menos dos páginas consecutivas libres y validez de al menos 90 días después de la fecha prevista de salida de Serbia.",
+      "funds": "La ficha específica para Cuba indica 50 EUR por día de estancia; se puede demostrar mediante efectivo o extracto bancario.",
+      "accommodation": "Carta de invitación notariada de la persona visitada o prueba de reserva de alojamiento pagada.",
+      "insurance": "Seguro médico de viaje para el período de estancia, con cobertura mínima indicada por Serbia de 20.000 EUR.",
+      "return_ticket": "Billete de avión de regreso pagado con fecha fija al país de origen o al punto previo de entrada.",
+      "transit": "Si se solicita tránsito, comprobar también los requisitos del país de destino posterior.",
+      "work_study_residence": "La visa C no autoriza por sí sola residencia ni empleo. Para estancia de 90 a 180 días o motivos de trabajo/estudio puede corresponder visa D y/o permiso de residencia.",
+      "effective_date": "Normativa y ficha oficial consultadas el 18-12-2026.",
+      "verified_at": "2026-12-18",
+      "status": "verified",
       "result_status": "VISA REQUERIDA · PASAPORTE ORDINARIO",
-      "result_message": "Para titulares de pasaporte ordinario cubano se requiere visa para entrar en Serbia. La exención de hasta 90 días publicada por Serbia corresponde a pasaportes diplomáticos y oficiales, no al pasaporte ordinario. La duración, las entradas y el procedimiento deben confirmarse con la Embajada antes de viajar."
+      "result_message": "Serbia exige visa a titulares de pasaporte ordinario cubano. La exención de hasta 90 días publicada para Cuba se aplica a pasaportes diplomáticos y oficiales, no al ordinario. La autoridad serbia también publica para ciudadanos cubanos requisitos de alojamiento, fondos de 50 EUR por día, seguro médico con cobertura mínima de 20.000 EUR y billete de regreso pagado.",
+      "notes": "La visa C permite visitas cortas de hasta 90 días dentro de cualquier período de 180 días, pero el número de entradas y la duración concreta dependen de la visa expedida. Confirmar con la embajada o consulado competente antes de comprar el viaje. La admisión final corresponde a las autoridades fronterizas.",
+      "official_sources": [
+        "https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kuba",
+        "https://mfa.gov.rs/en/citizens/travel-serbia/visa-requirements",
+        "https://mfa.gov.rs/en/citizens/travel-serbia/general-entry-requirements"
+      ]
     },
     {
       "passport": "Cuba",
@@ -474,6 +475,62 @@
         "https://www.mofa.gov.ae/en/Missions/Moscow/search?content=&faq=&keyword=&news=&page=7&services="
       ],
       "reviewed_at": "2026-12-18"
+    },
+    {
+      "passport": "Cuba",
+      "passport_type": "Pasaporte ordinario cubano",
+      "destination": "Trinidad y Tobago",
+      "purpose": "Turismo / visita corta",
+      "stay_days": "La duración autorizada depende de la visa y del permiso de entrada concedido; la fuente consultada no establece un máximo universal para todos los visitantes.",
+      "visa_type": "Se requiere visa para nacionales cubanos que viajan con pasaporte ordinario, según la orientación consular publicada por el Ministerio de Asuntos Exteriores de Trinidad y Tobago.",
+      "entries": "La modalidad y el número de entradas dependen de la visa que emita la autoridad migratoria.",
+      "extension": "Cualquier extensión debe solicitarse ante la División de Inmigración antes de que venza el permiso de estancia.",
+      "passport_validity": "La guía consular consultada exige pasaporte válido durante el período de estancia previsto; confirmar cualquier requisito adicional con la misión competente.",
+      "funds": "La guía consular puede solicitar documentación de respaldo; confirmar los medios económicos exigidos para el caso concreto con la misión que tramitará la solicitud.",
+      "accommodation": "Para turismo, la guía consular de la Alta Comisión en Ottawa enumera carta de invitación del anfitrión o carta de empleo como documentos de respaldo; confirmar la lista aplicable en el país donde se presenta la solicitud.",
+      "insurance": "La autoridad recomienda considerar seguro médico de viaje; los visitantes deben asumir sus propios gastos médicos.",
+      "return_ticket": "La guía consular enumera itinerario de viaje; confirmar si exige billete de regreso pagado en el caso concreto.",
+      "transit": "Verificar por separado los visados de tránsito de cada país de escala.",
+      "work_study_residence": "Esta ficha cubre turismo/visita corta. Trabajo, estudios y residencia requieren autorización específica.",
+      "effective_date": "Orientación consular oficial consultada el 18-12-2026; algunos detalles procedimentales proceden de la misión de Ottawa y deben confirmarse con la misión competente para el lugar de solicitud.",
+      "verified_at": "2026-12-18",
+      "status": "verified",
+      "result_status": "VISA REQUERIDA · SOLICITAR ANTES DEL VIAJE",
+      "result_message": "La orientación oficial de Trinidad y Tobago incluye expresamente a Cuba entre las nacionalidades que requieren visa. La guía consular de Ottawa indica que las solicitudes de nacionales cubanos deben presentarse con al menos cuatro semanas de antelación. Los documentos y el canal de presentación pueden variar según el país de residencia y la misión competente.",
+      "notes": "No se deben aplicar automáticamente a una solicitud presentada fuera de Canadá los requisitos administrativos específicos de la Alta Comisión en Ottawa. Consultar el portal eVisa y la misión consular competente antes de pagar o reservar.",
+      "official_sources": [
+        "https://foreign.gov.tt/w/high-commission-in-ottawa-canada",
+        "https://homelandsecurity.gov.tt/divisions/immigrationdivision/evisa-online/",
+        "https://foreign.gov.tt/documents/1830/Visa_application_instructions_amended.pdf"
+      ]
+    },
+    {
+      "passport": "Cuba",
+      "passport_type": "Pasaporte ordinario cubano",
+      "destination": "Guyana",
+      "purpose": "Turismo / visita corta",
+      "stay_days": "Pendiente de confirmación oficial para titulares de pasaporte ordinario.",
+      "visa_type": "La lista publicada por el Ministerio de Asuntos Exteriores de Guyana limita la exención cubana a pasaportes diplomáticos, oficiales y de servicio. Sin embargo, otra lista oficial de una misión guyanesa incluye Cuba sin esa limitación. Por esta discrepancia, no se confirma aquí la exención ni se afirma como definitivo que el pasaporte ordinario requiera visa.",
+      "entries": "Pendiente de confirmación oficial.",
+      "extension": "Pendiente de confirmación oficial.",
+      "passport_validity": "Los visitantes deben viajar con pasaporte válido o documento de viaje legal; el período mínimo concreto debe confirmarse con Inmigración de Guyana.",
+      "funds": "Pendiente de confirmación oficial.",
+      "accommodation": "Pendiente de confirmación oficial.",
+      "insurance": "Pendiente de confirmación oficial.",
+      "return_ticket": "Pendiente de confirmación oficial.",
+      "transit": "Verificar por separado las escalas y sus requisitos.",
+      "work_study_residence": "Esta ficha se limita a turismo/visita corta. Trabajo, estudios y residencia requieren autorización específica.",
+      "effective_date": "Fuentes oficiales consultadas el 18-12-2026; existe discrepancia entre publicaciones gubernamentales.",
+      "verified_at": null,
+      "status": "pending_official_confirmation",
+      "result_status": "PASAPORTE ORDINARIO · CONFIRMAR CON INMIGRACIÓN",
+      "result_message": "No se debe asumir que el pasaporte ordinario cubano está exento de visa para Guyana. El Ministerio de Asuntos Exteriores de Guyana publica la exención para Cuba solo para pasaportes diplomáticos, oficiales y de servicio; una lista de otra misión guyanesa muestra una formulación diferente. Confirma el requisito directamente con Inmigración o la misión guyanesa antes de comprar el billete.",
+      "notes": "Se mantiene pendiente para evitar una conclusión incorrecta ante fuentes oficiales no coincidentes. No presentar esta ficha como permiso de entrada ni como confirmación de visa obligatoria.",
+      "official_sources": [
+        "https://minfor.gov.gy/visa-information",
+        "https://londonhc.mission.gov.gy/documents/visas",
+        "https://legacy.eservices.iss.gov.gy/eligible-countries-landing-permit"
+      ]
     }
   ]
 }
