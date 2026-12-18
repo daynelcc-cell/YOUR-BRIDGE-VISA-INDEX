@@ -324,6 +324,25 @@ function requirementGuide(o,d,p,isSchengen){
   'Confirma reglas adicionales para doble nacionalidad, pasaportes de emergencia, refugiados, apátridas y documentos de viaje distintos del pasaporte ordinario.',
   'Si tienes residencia en otro país, comprueba si esa residencia cambia la obligación de visado; no siempre sustituye al requisito basado en nacionalidad.'
  ]);
+ if(o==='Cuba'&&d==='Türkiye'){
+  add('Documentos específicos para menores · Cuba → Türkiye',[
+   'La Embajada de Türkiye en La Habana indica que, además de todos los documentos exigidos al solicitante adulto, el menor debe presentar certificado de nacimiento y autorización de viaje de ambos padres.',
+   'La Embajada señala que los documentos se preparan individualmente para cada solicitante, incluidos los menores.',
+   'Confirma con la Embajada si la autorización debe estar notarizada, legalizada o traducida y si existen reglas adicionales según custodia o patria potestad.'
+  ]);
+ }else if(isSchengen){
+  add('Reglas de viaje de menores · Espacio Schengen',[
+   'No existe una autorización única para toda la UE: cada país decide si exige un permiso oficial firmado por los padres o tutores.',
+   'Puede solicitarse documentación adicional si el menor viaja solo, con un adulto que no sea su tutor legal o con un solo progenitor.',
+   'Los países de tránsito y las aerolíneas pueden exigir documentos propios, aunque el país de destino no los exija.'
+  ]);
+ }else{
+  add('Comprobación adicional para menores',[
+   'Confirma por separado las reglas de salida del país de origen, entrada al destino y tránsito de cada escala.',
+   'Pregunta a la aerolínea qué autorización, certificado de nacimiento, prueba de custodia, notarización o traducción exige para el itinerario.',
+   'No des por suficiente una autorización de un solo progenitor si la autoridad exige consentimiento de ambos o prueba de custodia.'
+  ]);
+ }
  add('10. Al llegar al control fronterizo',[
   'Ten accesibles pasaporte, visado o autorización, dirección de alojamiento, billete de salida, itinerario y pruebas económicas.',
   'Responde con claridad y coherencia sobre el motivo, duración, alojamiento y financiación del viaje.',
@@ -332,7 +351,7 @@ function requirementGuide(o,d,p,isSchengen){
  ]);
  const purposeExtra=p==='Turismo / visita corta'?'No realices actividades remuneradas ni cambies el motivo del viaje sin autorización.':'La autorización debe permitir expresamente la actividad indicada; una estancia turística no habilita automáticamente esta finalidad.';
  const transitExtra=p==='Tránsito aeroportuario'?'Atención: el tránsito sin salir del aeropuerto puede requerir autorización propia y depende de nacionalidad, aeropuerto, terminal y ruta.':'Si hay escalas, revisa cada país intermedio por separado.';
- const final='<div class="item"><h3>11. Prórrogas, cambios de estatus y vencimientos</h3><p>Comprueba si la ley permite extender la estancia, cuándo debe presentarse la solicitud, qué motivos se aceptan y si puedes permanecer legalmente mientras se resuelve. No des por válida una solicitud de prórroga sin confirmación de la autoridad.</p><p>'+purposeExtra+' '+transitExtra+'</p></div><div class="item"><h3>12. Lista final antes de salir</h3><ul><li>Pasaporte reconocido y con vigencia suficiente.</li><li>Visado, eVisa o autorización aprobada y con datos correctos.</li><li>Días de estancia y número de entradas confirmados.</li><li>Billetes y escalas revisados.</li><li>Alojamiento, invitación e itinerario disponibles.</li><li>Fondos y seguro conforme a las reglas oficiales.</li><li>Documentos especiales de trabajo, estudios, residencia o menores preparados.</li><li>Requisitos confirmados de nuevo con la autoridad y la aerolínea poco antes de viajar.</li></ul></div><div class="item"><h3>Alcance de esta ficha</h3><p>Los apartados anteriores son una guía detallada de preparación, no una lista de obligaciones idénticas para todos los países. Solo se deben considerar obligatorios los requisitos que estén confirmados para el pasaporte '+o+', el destino '+d+' y el motivo '+p+'. Cuando falte una comprobación específica, VISA INDEX lo indicará como pendiente y no lo presentará como norma confirmada.</p></div>';
+ const final='<div class="item"><h3>11. Prórrogas, cambios de estatus y vencimientos</h3><p>Comprueba si la ley permite extender la estancia, cuándo debe presentarse la solicitud, qué motivos se aceptan y si puedes permanecer legalmente mientras se resuelve. No des por válida una solicitud de prórroga sin confirmación de la autoridad.</p><p>'+purposeExtra+' '+transitExtra+'</p></div><div class="item" id="travelChecklist"><h3>12. Lista interactiva antes de salir</h3><p class="note">Marca cada punto cuando lo hayas comprobado. Esta lista es orientativa; las obligaciones exactas dependen de tu pasaporte y ruta.</p><div style="display:grid;gap:10px"><label style="display:flex;gap:9px;align-items:flex-start"><input type="checkbox" style="width:auto;margin-top:3px">Pasaporte reconocido, en buen estado y con vigencia suficiente.</label><label style="display:flex;gap:9px;align-items:flex-start"><input type="checkbox" style="width:auto;margin-top:3px">Visa, eVisa o autorización aprobada, con fechas y datos correctos.</label><label style="display:flex;gap:9px;align-items:flex-start"><input type="checkbox" style="width:auto;margin-top:3px">Duración de estancia, entradas y regla de cómputo de días confirmadas.</label><label style="display:flex;gap:9px;align-items:flex-start"><input type="checkbox" style="width:auto;margin-top:3px">Cada escala, terminal, tránsito y cambio de aeropuerto revisados.</label><label style="display:flex;gap:9px;align-items:flex-start"><input type="checkbox" style="width:auto;margin-top:3px">Billete de regreso o continuación y alojamiento preparados.</label><label style="display:flex;gap:9px;align-items:flex-start"><input type="checkbox" style="width:auto;margin-top:3px">Fondos, seguro, vacunas y documentos de salud comprobados.</label><label style="display:flex;gap:9px;align-items:flex-start"><input type="checkbox" style="width:auto;margin-top:3px">Si viaja un menor: certificado de nacimiento, consentimiento y documentos de custodia revisados.</label><label style="display:flex;gap:9px;align-items:flex-start"><input type="checkbox" style="width:auto;margin-top:3px">Requisitos reconfirmados con inmigración, consulado y aerolínea antes de salir.</label></div></div><div class="item"><h3>Alcance de esta ficha</h3><p>Los apartados anteriores son una guía detallada de preparación, no una lista de obligaciones idénticas para todos los países. Solo se deben considerar obligatorios los requisitos que estén confirmados para el pasaporte '+o+', el destino '+d+' y el motivo '+p+'. Cuando falte una comprobación específica, VISA INDEX lo indicará como pendiente y no lo presentará como norma confirmada.</p></div>';
  return sections.join('')+final;
 }
 function countryStayDetails(o,d,p,isSchengen,status){
