@@ -254,7 +254,7 @@ function countryStayDetails(o,d,p,isSchengen,status){
  if(isSchengen){
   if(p==='Turismo / visita corta'){
    add('Duración máxima general','Hasta 90 días dentro de cualquier período móvil de 180 días para estancia corta. Si se exige visado, el visado concedido puede autorizar menos días: manda la duración indicada en la etiqueta/visado.');
-   add('¿Necesita visado?',visaRequiredSchengen.has(o)?'Sí, para estancia corta, según la clasificación cargada para este pasaporte.:visaFreeSchengen.has(o)?'No para visita corta, sujeto a condiciones y excepciones.':'No se puede confirmar automáticamente para este pasaporte; revisar la clasificación y condiciones del documento.');
+   add('¿Necesita visado?',visaRequiredSchengen.has(o)?'Sí, para estancia corta, según la clasificación cargada para este pasaporte.':visaFreeSchengen.has(o)?'No para visita corta, sujeto a condiciones y excepciones.':'No se puede confirmar automáticamente para este pasaporte; revisar la clasificación y condiciones del documento.');
    add('Entradas','El número de entradas (una, dos o múltiples) depende del visado expedido. En caso de exención, se aplican las reglas de entrada y estancia.');
    add('Prórroga','No existe una prórroga turística ordinaria. Solo puede autorizarse excepcionalmente por causas justificadas previstas en la normativa.');
   }else if(p==='Tránsito aeroportuario'){
