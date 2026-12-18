@@ -6,10 +6,10 @@
   "coverage": {
     "passport_nationalities": 52,
     "destinations": 151,
-    "verified_pair_count": 9,
+    "verified_pair_count": 10,
     "policy": "Mostrar los datos disponibles incluso si son orientativos o pendientes; etiquetarlos claramente y no presentarlos como confirmados. No inventar valores cuando no haya información disponible.",
-    "notes": "Ampliación del 18-12-2026: se añadieron Cuba → Singapur, Rusia → Singapur y Rusia → Türkiye con referencias oficiales; Rusia → Tailandia se añadió como orientativo pendiente de reconfirmación tras la revisión de política anunciada en mayo de 2026. Las fichas universales y la matriz internacional siguen cubriendo las demás combinaciones.",
-    "pending_pair_count": 5,
+    "notes": "Ampliación: ficha detallada de Cuba → Türkiye con documentos consulares y requisitos específicos para menores; Rusia → Emiratos Árabes Unidos con exención bilateral 90/180; Cuba → Emiratos Árabes Unidos con visa requerida y tránsito condicionado. Los campos no publicados por la autoridad permanecen marcados como pendientes.",
+    "pending_pair_count": 6,
     "last_expansion": "2026-12-18"
   },
   "fields": [
@@ -281,24 +281,27 @@
       "passport_type": "Pasaporte ordinario cubano",
       "destination": "Turquía",
       "purpose": "Turismo / visita corta",
-      "visa_type": "Los titulares de pasaporte ordinario cubano necesitan visa para entrar en Türkiye. La exención publicada para pasaportes oficiales no se aplica al pasaporte ordinario. La solicitud y elegibilidad de cualquier vía electrónica deben confirmarse en el sistema oficial antes de pagar o viajar.",
-      "stay_days": "No se indica un máximo de estancia para el pasaporte cubano ordinario en la ficha general consultada; prevalece el plazo que conceda la visa.",
-      "entries": "Depende de la visa emitida; comprobar si es de una o múltiples entradas.",
-      "extension": "No confirmada para esta categoría; no asumir que se puede prorrogar.",
-      "passport_validity": "El Ministerio de Asuntos Exteriores de Türkiye recomienda que el pasaporte/documento de viaje tenga una validez mínima de 6 meses desde la llegada.",
-      "funds": "No se encontró una cantidad específica para el pasaporte cubano en la ficha consultada; preparar medios económicos y documentación de respaldo y confirmar con el consulado.",
-      "accommodation": "Preparar reserva o dirección del alojamiento y documentación del motivo del viaje; confirmar los documentos exactos exigidos por la oficina consular.",
-      "insurance": "Pendiente de confirmación como requisito obligatorio específico para esta nacionalidad; revisar la lista consular aplicable.",
-      "return_ticket": "Preparar itinerario y billete de salida o regreso; confirmar si la oficina consular exige billete pagado al solicitar.",
-      "transit": "El tránsito por otros países debe verificarse por separado. La regla de entrada a Türkiye no determina los requisitos de tránsito de terceros países.",
-      "work_study_residence": "La página del Ministerio indica que las visas de trabajo y estudio se tramitan por embajadas/consulados y no mediante la e-Visa turística/comercial. Se requiere la categoría correspondiente.",
-      "effective_date": "Información consultada en fuentes oficiales el 18-12-2026",
-      "verified_at": "2026-12-18",
+      "visa_type": "El pasaporte ordinario cubano requiere visa para entrar en Türkiye. La Embajada de Türkiye en La Habana publica un procedimiento de solicitud de visa de turismo mediante el formulario oficial visa.gov.tr. No se debe asumir que el solicitante cubano puede obtener eVisa sin cumplir condiciones adicionales.",
+      "stay_days": "La ficha consular consultada no establece una duración general de estancia para la visa de turismo; el período autorizado debe comprobarse en la visa emitida.",
+      "entries": "La lista de documentos de la Embajada contempla tasas distintas para solicitud de entrada única y entradas múltiples; el número de entradas depende de la visa finalmente concedida.",
+      "extension": "No se confirma una prórroga automática de la visa turística. Para estancias superiores se debe consultar a la autoridad migratoria turca sobre la categoría y permiso correspondiente.",
+      "passport_validity": "La Embajada de Türkiye en La Habana exige pasaporte válido por al menos 6 meses para la solicitud turística.",
+      "funds": "La Embajada solicita estado económico del solicitante. Si no se cumple la condición económica, publica una alternativa con estado económico del invitante y carta de invitación notariada que asuma los gastos.",
+      "accommodation": "La lista consular solicita reserva de hotel. Si se utiliza invitante como alternativa económica, se exige carta notariada con compromiso de cubrir gastos, datos de contacto y copia de su documento de identidad.",
+      "insurance": "La Embajada solicita fotocopia del seguro de viaje válido durante el período de visita.",
+      "return_ticket": "La Embajada solicita reserva de billete de ida y vuelta.",
+      "transit": "La visa de entrada y el tránsito aeroportuario son cuestiones distintas. Confirmar con la representación turca y cada país de escala si el itinerario requiere visado de tránsito.",
+      "work_study_residence": "La ficha consular citada se refiere a turismo. Trabajo, estudios y residencia requieren la categoría y autorización correspondiente.",
+      "effective_date": "Requisitos consulares publicados por la Embajada de Türkiye en La Habana el 27-08-2025; confirmar vigencia y tasas antes de solicitar.",
+      "verified_at": null,
       "status": "pending_official_confirmation",
       "official_sources": [
-        "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+        "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+        "https://havana-emb.mfa.gov.tr/Mission/ShowAnnouncement/414569"
       ],
-      "notes": "El Ministerio de Asuntos Exteriores de Türkiye indica expresamente que los pasaportes ordinarios cubanos requieren visa y recomienda pasaporte válido al menos 6 meses desde la llegada. La ficha no confirma por sí sola elegibilidad de ciudadanos cubanos para e-Visa; tramitar o verificar únicamente en canales oficiales."
+      "notes": "Para menores, la Embajada indica que además de todos los documentos anteriores debe presentarse certificado de nacimiento y autorización de viaje de ambos padres. Señala que los requisitos se preparan individualmente para cada solicitante, incluidos los menores. Las tasas publicadas (60 EUR entrada única y 170 EUR entradas múltiples) deben reconfirmarse porque la página es de agosto de 2025.",
+      "result_status": "VISA REQUERIDA · DOCUMENTACIÓN CONSULAR PUBLICADA",
+      "result_message": "La Embajada de Türkiye en La Habana confirma que los titulares de pasaporte ordinario cubano necesitan visa y publica una lista de documentos para la solicitud turística: pasaporte válido al menos 6 meses, formulario impreso y firmado, seguro de viaje, fotos, reserva de ida y vuelta, reserva de hotel y prueba económica. La página fue publicada el 27-08-2025; confirma tasas y requisitos actuales directamente con la Embajada antes de presentar la solicitud."
     },
     {
       "passport": "Rusia",
@@ -411,6 +414,60 @@
         "https://image.mfa.go.th/mfa/0/i5u3xdVC4S/Visa/bilat-ordinary.pdf",
         "https://image.mfa.go.th/mfa/0/DKAezaV6MH/migrate_directory/news-20170322-222931-954008.pdf",
         "https://www.mfa.go.th/en/content/summary-press-briefing-190526"
+      ]
+    },
+    {
+      "passport": "Rusia",
+      "passport_type": "Pasaporte ordinario ruso",
+      "destination": "Emiratos Árabes Unidos",
+      "purpose": "Turismo / visita corta",
+      "stay_days": "Hasta 90 días dentro de cualquier período de 180 días.",
+      "visa_type": "Exención de visa por acuerdo bilateral entre Rusia y Emiratos Árabes Unidos, vigente desde el 17-02-2019. Aplica a pasaportes válidos de cualquier tipo, incluido el ordinario, para turismo y visitas que no tengan por objeto trabajar, estudiar o residir.",
+      "entries": "El acuerdo no limita expresamente el número de entradas, pero la estancia total no puede superar 90 días en cualquier período de 180 días. La entrada debe realizarse por un puesto fronterizo oficial abierto al tráfico internacional de pasajeros.",
+      "extension": "No se debe asumir una prórroga más allá del límite del acuerdo. Para permanecer más tiempo o cambiar de propósito, se requiere la autorización de residencia o permiso correspondiente.",
+      "passport_validity": "Al menos 6 meses de validez restante.",
+      "funds": "La fuente del acuerdo no publica una cantidad universal de fondos para esta exención. Llevar medios suficientes y documentación del viaje.",
+      "accommodation": "La fuente del acuerdo no establece una reserva hotelera universal. Llevar dirección de alojamiento y datos del anfitrión.",
+      "insurance": "No se especifica como condición del acuerdo bilateral en la fuente citada; comprobar cualquier requisito adicional de salud o seguro antes de viajar.",
+      "return_ticket": "La fuente del acuerdo no especifica una regla universal de billete de regreso; se recomienda llevar prueba de salida o continuación y confirmar con la aerolínea.",
+      "transit": "El acuerdo bilateral contempla entrada, estancia y tránsito sin visa para los nacionales de ambos países, sujeto a sus condiciones. Los países intermedios de la ruta deben comprobarse por separado.",
+      "work_study_residence": "La exención no cubre intención de trabajar, estudiar o residir. Esos propósitos requieren el visado o permiso correspondiente.",
+      "effective_date": "Acuerdo bilateral en vigor desde el 17-02-2019; fuente consular consultada el 18-12-2026.",
+      "verified_at": "2026-12-18",
+      "status": "verified",
+      "result_status": "EXENTO DE VISA · HASTA 90 DÍAS EN 180",
+      "result_message": "La Embajada de Emiratos Árabes Unidos en Moscú confirma que el acuerdo bilateral con Rusia permite a ciudadanos rusos con pasaporte válido (incluido el ordinario) entrar, permanecer o transitar sin visa hasta 90 días dentro de cualquier período de 180 días, siempre que no viajen para trabajar, estudiar o residir. El pasaporte debe tener al menos 6 meses de validez.",
+      "notes": "El acuerdo entró en vigor el 17 de febrero de 2019. Si se alcanzan 90 días dentro de 180 días, debe abandonarse el país; la fuente diplomática describe condiciones específicas para reingreso. No confundir la exención con permiso de trabajo o residencia.",
+      "official_sources": [
+        "https://www.mofa.gov.ae/en/Missions/Moscow/search?content=&faq=&keyword=&news=&page=7&services=",
+        "https://www.mofa.gov.ae/en/the-uae/uae-the-achiever/agreements"
+      ]
+    },
+    {
+      "passport": "Cuba",
+      "passport_type": "Pasaporte ordinario cubano",
+      "destination": "Emiratos Árabes Unidos",
+      "purpose": "Turismo / visita corta",
+      "stay_days": "La fuente oficial consultada no fija una duración para la visa turística cubana. El período permitido debe confirmarse en la visa emitida.",
+      "visa_type": "El Ministerio de Asuntos Exteriores de Emiratos Árabes Unidos clasifica a Cuba como nacionalidad que requiere visa. No viajar sin la autorización de entrada correspondiente.",
+      "entries": "Depende de la visa concedida; confirmar si es de entrada única o múltiple.",
+      "extension": "No se confirma prórroga automática. Consultar las condiciones del permiso y la autoridad migratoria de Emiratos.",
+      "passport_validity": "La información de la Embajada de Emiratos en Moscú indica que los pasaportes para solicitudes de visa turística deben tener al menos 6 meses de validez; confirmar que la regla aplica a la solicitud concreta desde Cuba.",
+      "funds": "Cantidad y documentos económicos no especificados en la fuente general consultada. Confirmar con el canal autorizado que tramite la solicitud.",
+      "accommodation": "Llevar dirección o reserva de alojamiento; confirmar documentos requeridos por el patrocinador o agente autorizado.",
+      "insurance": "No determinado en la ficha general; confirmar cobertura exigida al solicitar la visa.",
+      "return_ticket": "Preparar billete de salida o continuación y confirmar si lo exige el tipo de visa.",
+      "transit": "La Embajada de Emiratos en Moscú indica que quienes necesitan visa de entrada pueden transitar por la zona internacional sin visa previa si no necesitan pasar por control de pasaportes. Confirmar terminal, equipaje, cambio de aeropuerto y condiciones de la ruta.",
+      "work_study_residence": "La visa turística no autoriza empleo ni residencia. Trabajo, estudios y residencia requieren permisos específicos.",
+      "effective_date": "Lista oficial de exenciones consultada el 18-12-2026.",
+      "verified_at": "2026-12-18",
+      "status": "pending_official_confirmation",
+      "result_status": "VISA REQUERIDA · SOLICITAR ANTES DEL VIAJE",
+      "result_message": "El Ministerio de Asuntos Exteriores de Emiratos Árabes Unidos incluye a Cuba entre las nacionalidades que requieren visa. La ficha pública no determina la duración, entradas ni todos los documentos de la visa turística cubana; esos datos deben confirmarse con el canal oficial o agente autorizado antes de reservar.",
+      "notes": "La Embajada de Emiratos en Moscú indica que las solicitudes de visa turística deben gestionarse mediante agentes de viaje autorizados y que el pasaporte debe tener al menos seis meses de validez. También indica que quienes necesitan visa pueden transitar por la zona internacional sin visa previa si no pasan control de pasaportes. Confirmar que estos detalles se aplican al itinerario concreto.",
+      "official_sources": [
+        "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen",
+        "https://www.mofa.gov.ae/en/Missions/Moscow/search?content=&faq=&keyword=&news=&page=7&services="
       ]
     }
   ]
