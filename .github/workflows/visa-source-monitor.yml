@@ -82,7 +82,6 @@ jobs:
               repo: context.repo.repo,
               title: "Revisión necesaria: cambio detectado en fuente migratoria oficial",
               body,
-              labels: ["visa-source-review"]
             });
         env:
           CHANGED: ${{ steps.check.outputs.changed }}
