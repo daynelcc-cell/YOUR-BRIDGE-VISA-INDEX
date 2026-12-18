@@ -6,10 +6,10 @@
   "coverage": {
     "passport_nationalities": 52,
     "destinations": 151,
-    "verified_pair_count": 6,
+    "verified_pair_count": 9,
     "policy": "Mostrar los datos disponibles incluso si son orientativos o pendientes; etiquetarlos claramente y no presentarlos como confirmados. No inventar valores cuando no haya información disponible.",
-    "notes": "Se incorporaron fichas específicas Cuba → Serbia y Cuba → Türkiye con datos de ministerios de asuntos exteriores. Se mantienen como pendientes de confirmación integral los campos que la fuente oficial no publica (duración, entradas, prórroga u otros). Las fichas universales y la matriz internacional siguen cubriendo las demás combinaciones con estado orientativo.",
-    "pending_pair_count": 4,
+    "notes": "Ampliación del 18-12-2026: se añadieron Cuba → Singapur, Rusia → Singapur y Rusia → Türkiye con referencias oficiales; Rusia → Tailandia se añadió como orientativo pendiente de reconfirmación tras la revisión de política anunciada en mayo de 2026. Las fichas universales y la matriz internacional siguen cubriendo las demás combinaciones.",
+    "pending_pair_count": 5,
     "last_expansion": "2026-12-18"
   },
   "fields": [
@@ -299,6 +299,119 @@
         "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
       ],
       "notes": "El Ministerio de Asuntos Exteriores de Türkiye indica expresamente que los pasaportes ordinarios cubanos requieren visa y recomienda pasaporte válido al menos 6 meses desde la llegada. La ficha no confirma por sí sola elegibilidad de ciudadanos cubanos para e-Visa; tramitar o verificar únicamente en canales oficiales."
+    },
+    {
+      "passport": "Rusia",
+      "passport_type": "Pasaporte ordinario ruso",
+      "destination": "Türkiye",
+      "purpose": "Turismo / visita corta",
+      "stay_days": "Hasta 60 días por viaje turístico o de negocios. Además, la regla general de Türkiye limita la estancia total a 90 días dentro de cualquier período de 180 días.",
+      "visa_type": "Exento de visa para titulares de pasaporte ordinario ruso en viajes turísticos y de negocios de hasta 60 días.",
+      "entries": "La fuente consular no fija un número máximo de entradas. Cada entrada queda sujeta al límite general de 90 días dentro de 180 días y al control fronterizo.",
+      "extension": "La exención no equivale a un permiso de residencia. Para permanecer más tiempo se debe consultar la categoría de residencia correspondiente; no se presume una prórroga automática.",
+      "passport_validity": "La ley exige que el pasaporte tenga al menos 60 días de validez más allá de la duración autorizada de la estancia exenta. El Ministerio recomienda llevar al menos 6 meses de validez desde la llegada.",
+      "funds": "Las fuentes citadas no establecen una cantidad universal para esta exención. El viajero debe poder explicar y respaldar el propósito y los medios de su estancia si la autoridad lo solicita.",
+      "accommodation": "No se publica una reserva hotelera universal como condición específica de la exención. Llevar dirección de alojamiento o invitación y confirmar cualquier requisito aplicable al caso.",
+      "insurance": "No se confirmó en las fuentes citadas una obligación universal de seguro para todos los viajeros exentos. Se recomienda seguro médico de viaje.",
+      "return_ticket": "No se identificó en las fuentes citadas una regla universal específica de billete de regreso para esta exención. La aerolínea o el control fronterizo pueden solicitar prueba del itinerario.",
+      "transit": "El tránsito por terceros países debe comprobarse por separado según nacionalidad, aeropuerto, terminal y duración de la escala.",
+      "work_study_residence": "La exención cubre turismo y viajes de negocios, no autoriza empleo local ni residencia. Trabajo y estudios requieren la categoría y autorización correspondientes.",
+      "effective_date": "Reglas consultadas en fuentes oficiales el 18-12-2026",
+      "verified_at": "2026-12-18",
+      "status": "verified",
+      "result_status": "EXENTO DE VISA · HASTA 60 DÍAS",
+      "result_message": "El Ministerio de Asuntos Exteriores de Türkiye indica que los titulares de pasaporte ordinario ruso están exentos de visa para viajes turísticos y de negocios de hasta 60 días. También rige el límite general de 90 días dentro de cualquier período de 180 días. Comprueba el cómputo de estancias anteriores antes de viajar.",
+      "notes": "No confundir el límite de 60 días por viaje con el límite general de 90/180 días. La validez del pasaporte debe superar la duración autorizada en al menos 60 días; el Ministerio recomienda 6 meses desde la llegada.",
+      "official_sources": [
+        "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+        "https://www.mfa.gov.tr/passport-validity-requirements-while-entering-turkey-in-accordance-with-law-on-foreigners-and-international-protection.en.mfa",
+        "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
+      ]
+    },
+    {
+      "passport": "Rusia",
+      "passport_type": "Pasaporte ordinario ruso",
+      "destination": "Singapur",
+      "purpose": "Turismo / visita corta",
+      "stay_days": "La duración concreta la determina ICA al conceder el Visit Pass electrónico (e-Pass) en el punto de entrada; no equivale a la validez de la visa.",
+      "visa_type": "Se requiere visa de entrada de Singapur antes del viaje. La visa es una autorización previa para viajar y solicitar entrada, no garantiza la admisión.",
+      "entries": "Depende de la visa emitida. Comprobar número de entradas y período de validez en el e-Visa concedido.",
+      "extension": "La extensión del Short-Term Visit Pass debe solicitarse a ICA y queda sujeta a aprobación. La facilidad VFTF de tránsito de 96 horas no puede extenderse.",
+      "passport_validity": "Al menos 6 meses de validez restante.",
+      "funds": "Las fuentes citadas no fijan una cantidad universal para todos los visitantes; preparar medios suficientes y documentación de respaldo.",
+      "accommodation": "Llevar dirección de alojamiento y datos del anfitrión si corresponde; confirmar los documentos adicionales con ICA o la misión/agent autorizado.",
+      "insurance": "No se identificó una obligación universal de seguro médico para todos los visitantes en las fuentes citadas; se recomienda cobertura de viaje.",
+      "return_ticket": "Preparar billete de salida o continuación y datos del itinerario; confirmar cualquier exigencia individual con ICA y la aerolínea.",
+      "transit": "Los ciudadanos rusos, como nacionales de la Comunidad de Estados Independientes, pueden ser elegibles para la Visa-Free Transit Facility (VFTF) de hasta 96 horas si transitan hacia o desde un tercer país y cumplen todos los criterios de ICA. No es una exención general para visitar Singapur y no garantiza entrada.",
+      "work_study_residence": "La visa de visita no autoriza empleo ni residencia. Estudios, trabajo y estancias largas requieren el pase o autorización correspondiente.",
+      "effective_date": "Reglas consultadas en fuentes oficiales el 18-12-2026",
+      "verified_at": "2026-12-18",
+      "status": "verified",
+      "result_status": "VISA REQUERIDA · POSIBLE TRÁNSITO VFTF",
+      "result_message": "Rusia aparece expresamente en la lista de países cuyos documentos de viaje requieren visa para entrar en Singapur. Para ciertos tránsitos hacia o desde un tercer país, los nacionales rusos pueden reunir los requisitos de la VFTF de hasta 96 horas; deben cumplir las condiciones oficiales y la decisión final corresponde a ICA.",
+      "notes": "La SG Arrival Card es un trámite distinto de la visa y debe presentarse dentro de los 3 días anteriores a la llegada. La VFTF no puede extenderse y no debe usarse como sustituto de una visa para una visita ordinaria.",
+      "official_sources": [
+        "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines/apply-for-an-entry-visa",
+        "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements/visa-free-transit-facility",
+        "https://www.ica.gov.sg/about-ica/news-and-publications/public-advisories/visiting-singapore",
+        "https://www.ica.gov.sg/about-ica/news-and-publications/media-room/heavy-traffic-expected-at-land-checkpoints-during-year-end-school-holidays--travellers-reminded-to-check-their-passports-and-qr-codes"
+      ]
+    },
+    {
+      "passport": "Cuba",
+      "passport_type": "Pasaporte ordinario cubano",
+      "destination": "Singapur",
+      "purpose": "Turismo / visita corta",
+      "stay_days": "La duración concreta la determina ICA al conceder el Visit Pass electrónico (e-Pass) en el punto de entrada. La página de visa no establece un número fijo de días para esta nacionalidad.",
+      "visa_type": "El pasaporte cubano no aparece en la lista oficial de documentos de viaje que requieren visa de entrada de Singapur. Por tanto, no se exige visa de entrada previa según la lista publicada por ICA; la admisión sigue sujeta al control migratorio.",
+      "entries": "No se establece un número de entradas en la lista general de exención de visa. Cada visita queda sujeta a la autorización de ICA.",
+      "extension": "Para prolongar una visita se debe solicitar a ICA una extensión del Short-Term Visit Pass; la aprobación no es automática.",
+      "passport_validity": "Al menos 6 meses de validez restante.",
+      "funds": "Las fuentes citadas no fijan una cantidad universal para todos los visitantes; preparar medios suficientes y documentación de respaldo.",
+      "accommodation": "Llevar dirección de alojamiento y datos del anfitrión si corresponde; ICA puede evaluar las circunstancias del viaje.",
+      "insurance": "No se identificó una obligación universal de seguro médico para todos los visitantes en las fuentes citadas; se recomienda cobertura de viaje.",
+      "return_ticket": "Preparar billete de salida o continuación y datos del itinerario; confirmar cualquier exigencia individual con ICA y la aerolínea.",
+      "transit": "El tránsito por terceros países debe comprobarse por separado. La exención de visa de entrada a Singapur no sustituye los requisitos de tránsito de otros países.",
+      "work_study_residence": "La visita corta no autoriza empleo ni residencia. Estudios, trabajo y estancias largas requieren el pase o autorización correspondiente.",
+      "effective_date": "Reglas consultadas en fuentes oficiales el 18-12-2026",
+      "verified_at": "2026-12-18",
+      "status": "verified",
+      "result_status": "NO FIGURA ENTRE LOS PASAPORTES QUE REQUIEREN VISA",
+      "result_message": "La lista oficial de ICA que enumera los documentos de viaje que requieren visa de entrada no incluye a Cuba. Esto indica que el pasaporte ordinario cubano no necesita visa de entrada previa según la lista publicada. La decisión de admisión y la duración de estancia corresponden a ICA.",
+      "notes": "Todos los visitantes de corta duración deben presentar la SG Arrival Card con declaración sanitaria dentro de los 3 días anteriores a la llegada; no es una visa y es gratuita. Se exige al menos 6 meses de validez restante del pasaporte.",
+      "official_sources": [
+        "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines/apply-for-an-entry-visa",
+        "https://www.ica.gov.sg/about-ica/news-and-publications/public-advisories/visiting-singapore",
+        "https://www.ica.gov.sg/about-ica/news-and-publications/media-room/heavy-traffic-expected-at-land-checkpoints-during-year-end-school-holidays--travellers-reminded-to-check-their-passports-and-qr-codes"
+      ]
+    },
+    {
+      "passport": "Rusia",
+      "passport_type": "Pasaporte ordinario ruso",
+      "destination": "Tailandia",
+      "purpose": "Turismo / visita corta",
+      "stay_days": "El acuerdo bilateral de exención para pasaportes ordinarios recoge hasta 30 días. Se mantiene como dato orientativo pendiente de reconfirmación tras la revisión tailandesa de los esquemas de exención anunciada en mayo de 2026.",
+      "visa_type": "El acuerdo bilateral Tailandia–Federación de Rusia prevé exención de visa para titulares de pasaportes ordinarios válidos. La aplicación actual debe reconfirmarse con la autoridad tailandesa antes de comprar el viaje.",
+      "entries": "El acuerdo bilateral no fija en el texto consultado un número máximo de entradas; confirmar condiciones actuales con la embajada o autoridad migratoria.",
+      "extension": "El acuerdo citado no establece una prórroga automática. Cualquier extensión debe ser autorizada por inmigración tailandesa.",
+      "passport_validity": "Pasaporte válido y reconocido para cruzar la frontera. Confirmar con la aerolínea y la autoridad tailandesa la validez residual exigida al momento del viaje.",
+      "funds": "No se incorpora una cantidad como requisito confirmado en esta ficha; verificar los requisitos vigentes de medios económicos con inmigración tailandesa.",
+      "accommodation": "Llevar dirección o reserva de alojamiento. Confirmar si se exige documentación adicional para la ruta y el tipo de entrada.",
+      "insurance": "No confirmado como requisito universal obligatorio para esta exención en las fuentes citadas; se recomienda seguro de viaje.",
+      "return_ticket": "Llevar billete de salida o continuación y confirmar la condición vigente con la aerolínea y la autoridad tailandesa.",
+      "transit": "Comprobar por separado las visas de cada país de escala y si se abandona la zona internacional.",
+      "work_study_residence": "La exención bilateral es para visitas; no autoriza empleo ni residencia. Trabajo, estudios y estancias largas requieren permisos específicos.",
+      "effective_date": "Acuerdo bilateral publicado por MFA tailandés; revisión de política anunciada el 19-05-2026",
+      "verified_at": null,
+      "status": "pending_official_confirmation",
+      "result_status": "EXENCIÓN BILATERAL DE 30 DÍAS · RECONFIRMAR",
+      "result_message": "El Ministerio de Asuntos Exteriores tailandés publica un acuerdo bilateral con Rusia que contempla hasta 30 días sin visa para titulares de pasaporte ordinario. Sin embargo, Tailandia anunció una revisión de sus esquemas de exención en mayo de 2026. VISA INDEX conserva el dato del acuerdo, pero lo marca pendiente de reconfirmación operativa antes del viaje.",
+      "notes": "No confundir la exención temporal tailandesa de 60 días anunciada para 2024 con el acuerdo bilateral de 30 días. La actualización de política de 19 de mayo de 2026 obliga a confirmar que la aplicación del acuerdo bilateral continúa sin cambios.",
+      "official_sources": [
+        "https://image.mfa.go.th/mfa/0/i5u3xdVC4S/Visa/bilat-ordinary.pdf",
+        "https://image.mfa.go.th/mfa/0/DKAezaV6MH/migrate_directory/news-20170322-222931-954008.pdf",
+        "https://www.mfa.go.th/en/content/summary-press-briefing-190526"
+      ]
     }
   ]
 }
