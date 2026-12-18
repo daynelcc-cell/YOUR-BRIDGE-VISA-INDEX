@@ -1,4 +1,4 @@
-name: Monitor official visa sources
+name: Automatic visa data refresh and source monitor
 
 on:
   schedule:
@@ -10,12 +10,90 @@ permissions:
   issues: write
 
 jobs:
-  check-official-pages:
+  refresh-and-monitor:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Check official source pages
+
+      - name: Refresh international visa matrix from published Internet dataset
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -L --fail --silent --show-error --max-time 60 \
+            https://raw.githubusercontent.com/imorte/passport-index-data/main/passport-index-matrix-iso2.csv \
+            -o /tmp/passport-matrix.csv
+          curl -L --fail --silent --show-error --max-time 60 \
+            https://raw.githubusercontent.com/imorte/passport-index-data/main/README.md \
+            -o /tmp/passport-readme.md
+          python - <<'PY'
+          import csv, json, re
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          target = Path("data/visa-matrix.json")
+          current = json.loads(target.read_text(encoding="utf-8"))
+          names = current["country_names"]
+          rows = list(csv.reader(open("/tmp/passport-matrix.csv", newline="", encoding="utf-8")))
+          if len(rows) < 190 or len(rows[0]) < 190:
+              raise SystemExit("La matriz descargada no contiene cobertura suficiente; se conserva la versión anterior.")
+
+          header = rows[0][1:]
+          records = {}
+          for row in rows[1:]:
+              if not row:
+                  continue
+              passport_code = row[0].strip().upper()
+              passport_name = names.get(passport_code)
+              if not passport_name:
+                  continue
+              passport_key = passport_name.casefold()
+              routes = {}
+              for dest_code, raw in zip(header, row[1:]):
+                  dest_name = names.get(dest_code.strip().upper())
+                  if not dest_name:
+                      continue
+                  value = raw.strip().lower()
+                  if not value:
+                      continue
+                  days = None
+                  if value.isdigit():
+                      status, days = "visa free", int(value)
+                  elif value == "-1":
+                      status = "visa free"
+                  elif value in {"visa free", "visa on arrival", "e-visa", "eta", "visa required", "no admission"}:
+                      status = value
+                  else:
+                      continue
+                  routes[dest_name.casefold()] = [status, days]
+              records[passport_key] = routes
+
+          if len(records) < 190:
+              raise SystemExit(f"Solo se reconocieron {len(records)} pasaportes; se conserva la versión anterior.")
+          route_count = sum(len(v) for v in records.values())
+          if route_count < 38000:
+              raise SystemExit(f"Solo se reconocieron {route_count} rutas; se conserva la versión anterior.")
+
+          readme = Path("/tmp/passport-readme.md").read_text(encoding="utf-8")
+          match = re.search(r"Last updated:\s*\*\*(\d{1,2} \w+ \d{4})\*\*", readme)
+          source_updated = match.group(1) if match else current.get("source_updated", "No indicado")
+          current.update({
+              "schema_version": "1.0",
+              "dataset": "Passport Index Data",
+              "source": "https://github.com/imorte/passport-index-data",
+              "license": "MIT",
+              "source_updated": source_updated,
+              "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "last_automatic_sync_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "scope": "Pasaporte ordinario; turismo/visita corta. No incluye trabajo, estudios, residencia, tránsito aeroportuario ni pasaportes diplomáticos.",
+              "country_names": names,
+              "records": records
+          })
+          target.write_text(json.dumps(current, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+          print(f"Actualizadas {len(records)} nacionalidades y {route_count} rutas; fuente: {source_updated}.")
+          PY
+
+      - name: Check official source pages for changes
         id: check
         shell: bash
         run: |
@@ -35,7 +113,7 @@ jobs:
             old=""
             [ -f "$file" ] && old="$(cat "$file")"
             if [ -n "$old" ] && [ "$old" != "$hash" ]; then
-              changed="${changed}- **${label}**: el contenido de la página cambió. Revisar manualmente. Fuente: ${url}\n"
+              changed="${changed}- **${label}**: el contenido de la página cambió. Fuente: ${url}\\n"
             fi
             printf '%s' "$hash" > "$file"
           done <<'SOURCES'
@@ -57,14 +135,16 @@ jobs:
           echo "changed<<EOF" >> "$GITHUB_OUTPUT"
           printf '%b' "$changed" >> "$GITHUB_OUTPUT"
           echo "EOF" >> "$GITHUB_OUTPUT"
-      - name: Save updated fingerprints
+
+      - name: Commit refreshed public data and source fingerprints
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add .visa-monitor
-          git diff --cached --quiet || git commit -m "Update official visa source fingerprints"
+          git add data/visa-matrix.json .visa-monitor
+          git diff --cached --quiet || git commit -m "Automatically refresh international visa information"
           git push
-      - name: Open review issue when a page changes
+
+      - name: Open notice when official source pages change
         if: steps.check.outputs.changed != ''
         uses: actions/github-script@v7
         with:
@@ -72,16 +152,15 @@ jobs:
             const body = [
               "## Se detectaron cambios en páginas oficiales",
               "",
-              "Esto **no confirma por sí solo un cambio migratorio**. El portal detectó una modificación en el contenido de una fuente y requiere revisión humana.",
+              "VISA INDEX mantiene la información publicada como orientativa y recuerda al viajero que debe confirmar los requisitos vigentes antes de salir.",
+              "El cambio detectado no significa necesariamente que una regla migratoria haya cambiado.",
               "",
-              process.env.CHANGED,
-              "",
-              "Comprobar fecha de publicación/vigencia, alcance por nacionalidad y tipo de visado antes de actualizar el índice."
+              process.env.CHANGED
             ].join("\n");
             await github.rest.issues.create({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              title: "Revisión necesaria: cambio detectado en fuente migratoria oficial",
+              title: "Aviso: cambios detectados en fuentes migratorias oficiales",
               body,
             });
         env:
