@@ -210,7 +210,7 @@
       "transit": "Las escalas y el tránsito por terceros países deben comprobarse por separado según el pasaporte cubano, aeropuerto, duración de la escala y necesidad de cambiar de terminal.",
       "work_study_residence": "El visado turístico no autoriza a trabajar ni a residir. Estudios, empleo, estancia temporal y residencia requieren la categoría de visado o autorización correspondiente.",
       "effective_date": "Normativa de visado turístico consultada el 18-12-2026; confirmar vigencia al presentar la solicitud.",
-      "verified_at": "2026-12-18",
+      "verified_at": null,
       "status": "pending_official_confirmation",
       "result_status": "VISADO TURÍSTICO REQUERIDO · HASTA 30 DÍAS",
       "result_message": "Para un titular de pasaporte ordinario cubano, la información disponible indica que debe obtener un visado turístico antes del viaje. El visado turístico permite una estancia de hasta 30 días. La ficha se marca como orientativa porque deben confirmarse con el SME o el consulado los detalles individuales del expediente, el número de entradas y las condiciones de prórroga.",
@@ -220,7 +220,8 @@
         "https://consultas.smevisa.gov.ao/",
         "https://www.who.int/ith"
       ],
-      "notes": "El Decreto Presidencial angoleño 189/23 limita la exención turística a las nacionalidades incluidas en su anexo; Cuba no figura en la lista oficial consultada. El decreto establece para la solicitud de visado turístico pasaporte válido por más de seis meses, billete de ida y vuelta y certificado internacional de vacunación cuando corresponda. La OMS incluye a Angola entre los destinos con requisito de certificado de fiebre amarilla para viajeros procedentes de países con riesgo; comprobar la regla sanitaria vigente y llevar el certificado internacional. El portal SME enumera también alojamiento y prueba de medios económicos. Se mantiene pendiente la confirmación consular de entradas y prórrogas."
+      "notes": "El Decreto Presidencial angoleño 189/23 limita la exención turística a las nacionalidades incluidas en su anexo; Cuba no figura en la lista oficial consultada. El decreto establece para la solicitud de visado turístico pasaporte válido por más de seis meses, billete de ida y vuelta y certificado internacional de vacunación cuando corresponda. La OMS incluye a Angola entre los destinos con requisito de certificado de fiebre amarilla para viajeros procedentes de países con riesgo; comprobar la regla sanitaria vigente y llevar el certificado internacional. El portal SME enumera también alojamiento y prueba de medios económicos. Se mantiene pendiente la confirmación consular de entradas y prórrogas.",
+      "reviewed_at": "2026-12-18"
     },
     {
       "passport": "Cuba",
@@ -269,12 +270,15 @@
       "transit": "El tránsito por terceros países debe comprobarse por separado según el itinerario, aeropuerto y si se cambia de terminal o se sale de zona internacional.",
       "work_study_residence": "Esta ficha cubre turismo/visita corta. Trabajo, estudios y residencia requieren la categoría de visado o permiso correspondiente; no usar una visa turística para trabajar.",
       "effective_date": "Información consultada en fuentes oficiales el 18-12-2026",
-      "verified_at": "2026-12-18",
+      "verified_at": null,
       "status": "pending_official_confirmation",
       "official_sources": [
         "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kuba"
       ],
-      "notes": "La fuente oficial distingue expresamente pasaporte ordinario (visa requerida) de pasaporte diplomático/oficial (exención). También publica condiciones adicionales de entrada para ciudadanos cubanos: alojamiento/invitación, 50 EUR diarios, seguro médico mínimo de 20.000 EUR y billete de regreso pagado. Confirmar con la embajada el procedimiento de solicitud, duración y entradas de la visa."
+      "notes": "La fuente oficial distingue expresamente pasaporte ordinario (visa requerida) de pasaporte diplomático/oficial (exención). También publica condiciones adicionales de entrada para ciudadanos cubanos: alojamiento/invitación, 50 EUR diarios, seguro médico mínimo de 20.000 EUR y billete de regreso pagado. Confirmar con la embajada el procedimiento de solicitud, duración y entradas de la visa.",
+      "reviewed_at": "2026-12-18",
+      "result_status": "VISA REQUERIDA · PASAPORTE ORDINARIO",
+      "result_message": "Para titulares de pasaporte ordinario cubano se requiere visa para entrar en Serbia. La exención de hasta 90 días publicada por Serbia corresponde a pasaportes diplomáticos y oficiales, no al pasaporte ordinario. La duración, las entradas y el procedimiento deben confirmarse con la Embajada antes de viajar."
     },
     {
       "passport": "Cuba",
@@ -460,7 +464,7 @@
       "transit": "La Embajada de Emiratos en Moscú indica que quienes necesitan visa de entrada pueden transitar por la zona internacional sin visa previa si no necesitan pasar por control de pasaportes. Confirmar terminal, equipaje, cambio de aeropuerto y condiciones de la ruta.",
       "work_study_residence": "La visa turística no autoriza empleo ni residencia. Trabajo, estudios y residencia requieren permisos específicos.",
       "effective_date": "Lista oficial de exenciones consultada el 18-12-2026.",
-      "verified_at": "2026-12-18",
+      "verified_at": null,
       "status": "pending_official_confirmation",
       "result_status": "VISA REQUERIDA · SOLICITAR ANTES DEL VIAJE",
       "result_message": "El Ministerio de Asuntos Exteriores de Emiratos Árabes Unidos incluye a Cuba entre las nacionalidades que requieren visa. La ficha pública no determina la duración, entradas ni todos los documentos de la visa turística cubana; esos datos deben confirmarse con el canal oficial o agente autorizado antes de reservar.",
@@ -468,7 +472,8 @@
       "official_sources": [
         "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen",
         "https://www.mofa.gov.ae/en/Missions/Moscow/search?content=&faq=&keyword=&news=&page=7&services="
-      ]
+      ],
+      "reviewed_at": "2026-12-18"
     }
   ]
 }
