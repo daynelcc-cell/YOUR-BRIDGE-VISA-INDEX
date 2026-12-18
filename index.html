@@ -238,35 +238,103 @@ function initDestinationOptions(){const el=document.getElementById('dest');if(!e
 initDestinationOptions();
 
 function requirementGuide(o,d,p,isSchengen){
- const common=[
-  'Pasaporte vigente y en buen estado; comprueba la validez mínima exigida por el destino y las páginas libres.',
-  'Visado, autorización electrónica o permiso correspondiente, si la nacionalidad y el motivo lo requieren.',
-  'Billete de salida o continuación del viaje, cuando la autoridad lo exija.',
-  'Reserva de alojamiento o dirección donde te hospedarás.',
-  'Prueba de fondos suficientes y medios de pago, si se solicita.',
-  'Seguro médico o de viaje cuando sea obligatorio o recomendable.',
-  'Documentos que expliquen el motivo del viaje: invitación, itinerario, matrícula, contrato o permiso, según corresponda.',
-  'Si viaja un menor: documentos de filiación y autorización de los progenitores cuando proceda.'
- ];
- let extra=[];
- if(isSchengen){
-  extra.push('Estancia corta: máximo general de 90 días dentro de cualquier período móvil de 180 días. Los días en los distintos países Schengen se suman.');
-  extra.push('La solicitud, cuando se necesita visado, se presenta normalmente ante el consulado del país que sea destino principal; revisa cita, tasa, biometría y plazo directamente con ese consulado.');
-  extra.push('En frontera pueden pedir justificación del propósito, alojamiento, fondos, seguro y billete de regreso. Tener visado o exención no garantiza automáticamente la entrada.');
-  if(p==='Tránsito aeroportuario') extra.push('Tránsito: confirma si necesitas visado aeroportuario (ATV), si permaneces en zona internacional, si cambias de aeropuerto/terminal y si debes recoger equipaje o pasar control fronterizo.');
-  if(p==='Trabajo') extra.push('Trabajo: la estancia turística no permite trabajar. Se necesita autorización laboral y, según el país, visado nacional antes de viajar.');
-  if(p==='Estudios') extra.push('Estudios: para cursos largos suele exigirse visado nacional o permiso de residencia, admisión del centro y prueba de medios económicos.');
-  if(p==='Residencia / larga estancia') extra.push('Residencia: consulta el procedimiento nacional del país concreto. El visado Schengen C no sustituye un visado D ni un permiso de residencia.');
- } else {
-  extra.push('Los requisitos exactos dependen del pasaporte, destino, motivo, duración, residencia y ruta. La página aún no dispone de una regla individual verificada para todas las combinaciones.');
-  if(p==='Tránsito aeroportuario') extra.push('Comprueba por separado las reglas de tránsito de cada aeropuerto y país de escala; puede ser necesario un visado aunque no salgas del aeropuerto.');
-  if(p==='Trabajo') extra.push('No empieces a trabajar con una autorización turística. Confirma permiso laboral, patrocinio y visado antes de viajar.');
-  if(p==='Estudios') extra.push('Confirma si la duración del curso exige visado de estudios, carta de admisión, seguro y prueba de solvencia.');
-  if(p==='Residencia / larga estancia') extra.push('Confirma el visado nacional, permiso de residencia, antecedentes, seguro y requisitos de traducción/legalización aplicables.');
- }
- return '<div class="item"><h3>Documentos y comprobaciones antes de viajar</h3><ul>'+common.map(x=>'<li>'+x+'</li>').join('')+'</ul></div><div class="item"><h3>Reglas importantes para este tipo de viaje</h3><ul>'+extra.map(x=>'<li>'+x+'</li>').join('')+'</ul></div><div class="item"><h3>Qué debes confirmar antes de comprar</h3><p>Validez mínima del pasaporte · visado o autorización electrónica · plazo de tramitación · tasa oficial · condiciones de tránsito · límites de estancia · restricciones especiales · requisitos de la aerolínea.</p><p class="note">Las tasas, plazos y cantidades de fondos no se muestran como cifras fijas cuando no existe una fuente oficial vigente y específica para este caso.</p></div>';
+ const sections=[];
+ const add=(title,items)=>sections.push('<div class="item"><h3>'+title+'</h3><ul>'+items.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>');
+ add('1. Pasaporte y documento de viaje',[
+  'Comprueba que el pasaporte sea reconocido por el país de destino y que los datos personales coincidan exactamente con el billete y las reservas.',
+  'Revisa la fecha de caducidad y la validez mínima exigida después de la fecha de salida. Algunos países cuentan meses adicionales; otros exigen una vigencia concreta desde la llegada.',
+  'Comprueba la fecha de expedición, el estado físico, páginas libres para sellos o visados y que no esté roto, mojado o deteriorado.',
+  'Si tienes doble nacionalidad, confirma con qué pasaporte debes entrar, salir y hacer el check-in. Usa el mismo documento asociado a cada autorización.',
+  'Si el pasaporte fue renovado después de obtener un visado o autorización, confirma si el visado sigue siendo válido y si debes viajar con ambos pasaportes.'
+ ]);
+ add('2. Visado, permiso o autorización electrónica',[
+  'Confirma si este pasaporte necesita visado consular, eVisa, ETA/ESTA u otra autorización previa. No son documentos intercambiables.',
+  'Verifica que la categoría corresponda al motivo real del viaje: turismo, visita familiar, negocios, tránsito, estudios, trabajo o residencia.',
+  'Comprueba dónde se solicita, si exige cita, entrevista, huellas, fotografía biométrica, examen médico, certificado policial o traducciones.',
+  'Revisa plazo de tramitación, tasa oficial, vigencia de la autorización, fecha límite de entrada y duración máxima autorizada.',
+  'Lee las condiciones impresas o electrónicas: número de entradas, territorio válido, actividad permitida y restricciones.',
+  'No viajes basándote únicamente en una solicitud presentada, un recibo de pago o una aprobación preliminar si la autorización final aún no ha sido emitida.'
+ ]);
+ add('3. Duración de la estancia y cálculo de días',[
+  'Distingue entre vigencia del visado y días autorizados de estancia: son conceptos diferentes.',
+  'Comprueba si el límite se calcula por visita, por año, por período móvil (por ejemplo 90 días en 180) o por cada entrada.',
+  'Cuenta el día de llegada y el de salida cuando la normativa los considere días de estancia. Conserva prueba de entradas y salidas.',
+  'Confirma si se permite una entrada, dos entradas o entradas múltiples y si salir del país reinicia o no el cómputo.',
+  'No excedas el plazo autorizado. Una prórroga no debe darse por concedida hasta recibir aprobación escrita de la autoridad.'
+ ]);
+ add('4. Motivo del viaje: documentos que pueden solicitar',p==='Turismo / visita corta'?[
+  'Itinerario aproximado: ciudades, fechas, actividades y duración prevista.',
+  'Reservas de hotel o alojamiento; si te hospedas con alguien, dirección, datos del anfitrión y carta de invitación cuando proceda.',
+  'Billete de regreso o continuación del viaje, si el país o la compañía lo exige.',
+  'Pruebas de vínculos y circunstancias del viaje si se solicitan: empleo, estudios, residencia habitual o compromisos de regreso.',
+  'Documentación de excursiones, eventos o viajes organizados cuando sea relevante.'
+ ]:p==='Tránsito aeroportuario'?[
+  'Billete confirmado hacia el destino final y visado o permiso válido para ese destino, si se exige.',
+  'Confirma si permaneces en la zona internacional o debes pasar control fronterizo para cambiar de terminal, aeropuerto, recoger equipaje o pasar la noche.',
+  'Comprueba si los billetes están en una sola reserva o son reservas separadas y si debes volver a facturar equipaje.',
+  'Verifica las reglas de tránsito de cada país y aeropuerto de la ruta, incluso si no planeas salir del aeropuerto.',
+  'Comprueba horarios, terminales, requisitos de la aerolínea y posibles cambios de aeropuerto.'
+ ]:p==='Estudios'?[
+  'Carta de admisión o matrícula de una institución reconocida y fechas oficiales del curso.',
+  'Prueba de pago de matrícula o explicación de beca, patrocinio o financiación.',
+  'Prueba de fondos para manutención, alojamiento y regreso, según los importes oficiales aplicables.',
+  'Seguro médico, certificado médico, antecedentes penales y documentos académicos traducidos/legalizados cuando se exijan.',
+  'Confirma si puedes trabajar durante los estudios, cuántas horas y si necesitas autorización adicional.'
+ ]:p==='Trabajo'?[
+  'Oferta o contrato laboral y datos del empleador o patrocinador.',
+  'Permiso de trabajo o aprobación laboral previa, cuando sea requisito antes de solicitar el visado.',
+  'Títulos, licencias profesionales, experiencia, certificados y traducciones/legalizaciones que exija la ocupación.',
+  'Comprueba si el permiso está limitado a un empleador, sector, región, puesto o período determinado.',
+  'No comiences a trabajar con una visa de turista ni antes de que la autorización laboral esté vigente.'
+ ]:[
+  'Identifica la categoría correcta: residencia temporal, permanente, familiar, inversión, protección u otra vía nacional.',
+  'Comprueba requisitos de patrocinio, parentesco, contrato, ingresos, vivienda y antecedentes según la categoría.',
+  'Prepara certificados de nacimiento/matrimonio, antecedentes, pruebas de domicilio y documentos traducidos o apostillados cuando se requieran.',
+  'Confirma si debes solicitar desde el extranjero o puedes cambiar de categoría dentro del país.',
+  'Revisa obligaciones posteriores: registro de domicilio, tarjeta de residencia, renovaciones, seguro y plazos de permanencia.'
+ ]);
+ add('5. Medios económicos y quién paga el viaje',[
+  'Comprueba el importe mínimo oficial y cómo se calcula: por día, por persona, por duración total o según alojamiento.',
+  'Prepara extractos bancarios recientes, tarjetas, efectivo permitido, nóminas, certificado laboral, beca o carta de patrocinio, según lo que acepte el destino.',
+  'Si otra persona paga el viaje, confirma si se admite patrocinador y qué pruebas debe aportar: identidad, ingresos, relación y compromiso de manutención.',
+  'No confundas el saldo de una tarjeta con dinero disponible si el país exige fondos demostrables o documentos bancarios específicos.',
+  'No se publica una cantidad universal: el importe depende del país, duración, motivo y situación del viajero.'
+ ]);
+ add('6. Alojamiento, invitación y dirección de estancia',[
+  'Ten a mano la reserva confirmada con nombre del viajero, dirección, fechas y datos de contacto.',
+  'Si te alojas con familiares o amistades, confirma si se exige carta de invitación formal, registro ante autoridades o prueba de domicilio del anfitrión.',
+  'Comprueba si el alojamiento debe cubrir toda la estancia y si las reservas cancelables son aceptadas.',
+  'Asegúrate de que las fechas de alojamiento coincidan con el itinerario y el billete.'
+ ]);
+ add('7. Seguro médico, salud y vacunas',[
+  'Confirma si el seguro es obligatorio para el visado o la entrada, qué cobertura mínima exige, territorio válido y fechas de cobertura.',
+  'Comprueba si debe cubrir urgencias, hospitalización, repatriación y toda la duración del viaje.',
+  'Consulta requisitos sanitarios, certificados de vacunación o medidas especiales del destino y de los países de tránsito.',
+  'Lleva recetas y documentación de medicamentos; verifica restricciones para sustancias controladas o medicamentos específicos.'
+ ]);
+ add('8. Billetes, ruta y tránsito',[
+  'Comprueba que todos los países de escala permitan el tránsito con tu pasaporte y documentos.',
+  'Un visado del destino final no sustituye automáticamente un visado de tránsito de un país intermedio.',
+  'Verifica si necesitas recoger maletas, cambiar de aeropuerto, salir de la zona internacional o pasar inmigración.',
+  'Confirma reglas de la aerolínea, documentos que revisa antes del embarque y condiciones para menores o pasajeros con documentos especiales.'
+ ]);
+ add('9. Viajes con menores y situaciones especiales',[
+  'Cada menor debe llevar su propio documento de viaje y visado o autorización cuando corresponda.',
+  'Si viaja con un solo progenitor o sin sus padres, comprueba si se exige autorización notarial, certificado de nacimiento, custodia o traducción.',
+  'Confirma reglas adicionales para doble nacionalidad, pasaportes de emergencia, refugiados, apátridas y documentos de viaje distintos del pasaporte ordinario.',
+  'Si tienes residencia en otro país, comprueba si esa residencia cambia la obligación de visado; no siempre sustituye al requisito basado en nacionalidad.'
+ ]);
+ add('10. Al llegar al control fronterizo',[
+  'Ten accesibles pasaporte, visado o autorización, dirección de alojamiento, billete de salida, itinerario y pruebas económicas.',
+  'Responde con claridad y coherencia sobre el motivo, duración, alojamiento y financiación del viaje.',
+  'La exención de visado o la posesión de un visado no garantiza la admisión: la autoridad fronteriza comprueba las condiciones legales.',
+  'Conserva justificantes de entrada, salida, registro o permiso y respeta las condiciones de estancia.'
+ ]);
+ const purposeExtra=p==='Turismo / visita corta'?'No realices actividades remuneradas ni cambies el motivo del viaje sin autorización.':'La autorización debe permitir expresamente la actividad indicada; una estancia turística no habilita automáticamente esta finalidad.';
+ const transitExtra=p==='Tránsito aeroportuario'?'Atención: el tránsito sin salir del aeropuerto puede requerir autorización propia y depende de nacionalidad, aeropuerto, terminal y ruta.':'Si hay escalas, revisa cada país intermedio por separado.';
+ const final='<div class="item"><h3>11. Prórrogas, cambios de estatus y vencimientos</h3><p>Comprueba si la ley permite extender la estancia, cuándo debe presentarse la solicitud, qué motivos se aceptan y si puedes permanecer legalmente mientras se resuelve. No des por válida una solicitud de prórroga sin confirmación de la autoridad.</p><p>'+purposeExtra+' '+transitExtra+'</p></div><div class="item"><h3>12. Lista final antes de salir</h3><ul><li>Pasaporte reconocido y con vigencia suficiente.</li><li>Visado, eVisa o autorización aprobada y con datos correctos.</li><li>Días de estancia y número de entradas confirmados.</li><li>Billetes y escalas revisados.</li><li>Alojamiento, invitación e itinerario disponibles.</li><li>Fondos y seguro conforme a las reglas oficiales.</li><li>Documentos especiales de trabajo, estudios, residencia o menores preparados.</li><li>Requisitos confirmados de nuevo con la autoridad y la aerolínea poco antes de viajar.</li></ul></div><div class="item"><h3>Alcance de esta ficha</h3><p>Los apartados anteriores son una guía detallada de preparación, no una lista de obligaciones idénticas para todos los países. Solo se deben considerar obligatorios los requisitos que estén confirmados para el pasaporte '+o+', el destino '+d+' y el motivo '+p+'. Cuando falte una comprobación específica, VISA INDEX lo indicará como pendiente y no lo presentará como norma confirmada.</p></div>';
+ return sections.join('')+final;
 }
-
 function countryStayDetails(o,d,p,isSchengen,status){
  const rows=[];
  const add=(a,b)=>rows.push('<div class="item"><b>'+a+'</b><p>'+b+'</p></div>');
@@ -285,6 +353,10 @@ function countryStayDetails(o,d,p,isSchengen,status){
   }
   add('Pasaporte','Regla general Schengen: documento válido al menos 3 meses después de la fecha prevista de salida del territorio de los Estados miembros y expedido dentro de los 10 años anteriores, con excepciones específicas.');
   add('Condiciones en frontera','Pueden exigir motivo del viaje, alojamiento, medios económicos, seguro médico cuando corresponda y billete de salida. La decisión final corresponde a la autoridad fronteriza.');
+  add('Pruebas del motivo del viaje','Para turismo: itinerario, reserva de alojamiento o invitación y billete de regreso/continuación. Para visitas privadas o negocios: invitación y datos del anfitrión/organización. Para estudios: admisión o matrícula. Para trabajo: autorización y documentación laboral. La autoridad puede solicitar documentos adicionales.');
+  add('Medios económicos','Debes poder demostrar medios suficientes para la duración del viaje y el regreso o continuación. La evaluación depende del país, duración y alojamiento; no existe una cantidad única para todo Schengen.');
+  add('Control de frontera','Pueden comprobar la identidad, el visado, el propósito y las condiciones de estancia, así como consultar bases de datos. Cumplir los requisitos documentales no garantiza por sí solo la admisión.');
+  add('Menores y documentos especiales','Los menores necesitan documento propio. Si viajan sin ambos progenitores, confirma autorizaciones y documentos de filiación. Pasaportes de emergencia o documentos distintos del pasaporte ordinario pueden tener reglas específicas.');
  }else{
   add('Duración permitida','No verificada todavía para la combinación '+o+' → '+d+'. No se debe asumir 30, 60 o 90 días: el plazo depende de la nacionalidad y del permiso concedido.');
   add('¿Necesita visado o autorización electrónica?','Pendiente de verificación individual en la autoridad migratoria de '+d+'.');
