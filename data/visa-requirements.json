@@ -2372,7 +2372,9 @@
       "result_status": "VISA OBLIGATORIA",
       "result_message": "El pasaporte ordinario cubano requiere visa para entrar en Burundi. La exención regional publicada no incluye a Cuba.",
       "notes": "La autoridad turística de Burundi indica visa para todos los extranjeros salvo nacionales de Kenia, Uganda, RDC, Ruanda, Tanzania y Sudán del Sur. Publica tarifas generales, pero se debe confirmar el procedimiento y documentos con Migración.",
-      "official_sources": "https://tourisme.gov.bi/en/visa_/"
+      "official_sources": [
+        "https://tourisme.gov.bi/en/visa_/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2396,7 +2398,9 @@
       "result_status": "VISA PREVIA OBLIGATORIA",
       "result_message": "El pasaporte ordinario cubano necesita visa previa para turismo en Haití. La Embajada recomienda presentar la solicitud al menos un mes antes del viaje.",
       "notes": "La página de la Embajada de Haití en Washington incluye a Cuba en la lista de nacionalidades que requieren visa y detalla la documentación. Confirmar con la misión competente para el lugar de residencia del solicitante.",
-      "official_sources": "https://www.haiti.org/tourist-visa/"
+      "official_sources": [
+        "https://www.haiti.org/tourist-visa/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2420,7 +2424,9 @@
       "result_status": "VISA A LA LLEGADA O E-VISA",
       "result_message": "El pasaporte ordinario cubano debe obtener visa para Madagascar; la autoridad publica la opción de solicitarla en línea o al llegar al aeropuerto internacional.",
       "notes": "El Ministerio de Turismo explica que se emite autorización de desembarque tras la solicitud en línea y que el pago se realiza en el aeropuerto. La página de la Embajada en Washington señala que todo viajero necesita visa; confirmar duración y tarifa actual.",
-      "official_sources": "https://www.mta.gov.mg/informations-pratiques/"
+      "official_sources": [
+        "https://www.mta.gov.mg/informations-pratiques/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2444,7 +2450,9 @@
       "result_status": "ETA OBLIGATORIA ANTES DEL VIAJE",
       "result_message": "El pasaporte ordinario cubano debe solicitar una ETA turística antes de viajar a Sri Lanka. La tarifa gratuita para el grupo de 40 países no incluye a Cuba.",
       "notes": "La autoridad publica una tarifa general de USD 50 para ETA turística de otros países, con opción de solicitud previa y alternativa de emisión a la llegada bajo las condiciones publicadas. Para evitar problemas de embarque, se recomienda obtener la ETA antes de viajar y revisar el portal oficial.",
-      "official_sources": "https://www.eta.gov.lk/slvisa/visainfo/center.jsp?locale=en_US"
+      "official_sources": [
+        "https://www.eta.gov.lk/slvisa/visainfo/center.jsp?locale=en_US"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2468,7 +2476,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se declara todavía el requisito específico para el pasaporte ordinario cubano. Confirmar la clasificación de Cuba en el buscador oficial antes de viajar.",
       "notes": "La norma oficial describe el procedimiento y las excepciones, pero la tabla consultada no permitió verificar la fila específica de Cuba. No se extrapola la clasificación de índices privados.",
-      "official_sources": "https://punetejashtme.gov.al/en/regjimi-i-vizave-per-te-huajt/"
+      "official_sources": [
+        "https://punetejashtme.gov.al/en/regjimi-i-vizave-per-te-huajt/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2492,7 +2502,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "La exigencia y modalidad de visa para el pasaporte ordinario cubano en Armenia quedan pendientes de comprobar con el buscador oficial por nacionalidad y tipo de documento.",
       "notes": "La página oficial advierte que la elegibilidad depende de la nacionalidad y del documento de viaje; falta recuperar la respuesta específica para Cuba.",
-      "official_sources": "https://www.mfa.am/en/visa/"
+      "official_sources": [
+        "https://www.mfa.am/en/visa/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2516,7 +2528,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se afirma que el pasaporte ordinario cubano pueda obtener visa a la llegada. Confirmar previamente con la autoridad de Bangladesh o su misión consular.",
       "notes": "La ficha queda pendiente porque no se obtuvo una lista oficial actual que incluya expresamente a Cuba y determine si requiere visa previa o cumple condiciones de visa a la llegada.",
-      "official_sources": "https://www.visa.gov.bd/"
+      "official_sources": [
+        "https://www.visa.gov.bd/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2540,7 +2554,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "La exigencia y categoría de visa para el pasaporte ordinario cubano en Bolivia quedan pendientes de confirmación oficial.",
       "notes": "No se utiliza una matriz de terceros para declarar visa obligatoria o exención. Falta confirmar la nacionalidad en el listado oficial de grupos de visa y los requisitos de la categoría correspondiente.",
-      "official_sources": "https://cancilleria.gob.bo/"
+      "official_sources": [
+        "https://cancilleria.gob.bo/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2564,7 +2580,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se declara exención para turismo con pasaporte ordinario cubano. La exención publicada para Cuba dice “duración de misión” y debe aclararse con el consulado.",
       "notes": "El portal oficial exige preinscripción EASE a los viajeros y describe los supuestos de visa previa. Se requiere confirmación consular de si la exención cubana se limita a viajes oficiales o también cubre turismo.",
-      "official_sources": "https://www.gov.cv/en/paises-isentos-de-visto-para-cabo-verde"
+      "official_sources": [
+        "https://www.gov.cv/en/paises-isentos-de-visto-para-cabo-verde"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2588,7 +2606,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se confirma visa a la llegada para el pasaporte ordinario cubano. Verificar con la autoridad migratoria o la misión comorense antes de viajar.",
       "notes": "La clasificación de visa a la llegada aparece en índices no oficiales, pero no se toma como prueba suficiente para esta ficha.",
-      "official_sources": "https://beit-salam.km/"
+      "official_sources": [
+        "https://beit-salam.km/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2612,7 +2632,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "La modalidad exacta de entrada para el pasaporte ordinario cubano queda pendiente. No se presenta la eVisa como obligatoria ni como garantizada sin comprobar la elegibilidad.",
       "notes": "El portal oficial debe consultarse con nacionalidad y tipo de pasaporte concretos. La disponibilidad de un formulario eVisa no prueba por sí sola que todos los ciudadanos puedan utilizarlo.",
-      "official_sources": "https://snedai.com/e-visa/"
+      "official_sources": [
+        "https://snedai.com/e-visa/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2636,7 +2658,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "El requisito de visa para el pasaporte ordinario cubano en Egipto queda pendiente de confirmación consular.",
       "notes": "La página oficial de tarifas consulares muestra categorías y precios generales, pero no establece la elegibilidad específica de Cuba. Se requiere confirmación de la misión egipcia competente.",
-      "official_sources": "https://cs.mfa.gov.eg/en/CUB/transaction-fees"
+      "official_sources": [
+        "https://cs.mfa.gov.eg/en/CUB/transaction-fees"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2660,7 +2684,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se declara eVisa obligatoria para el pasaporte ordinario cubano hasta comprobar que Cuba no está en la lista oficial de exención.",
       "notes": "La plataforma oficial describe visados de uno a tres meses y seis meses, pero indica que se debe comprobar primero la lista de países exentos. Falta verificar la fila de Cuba.",
-      "official_sources": "https://evisa.dgdi.ga/?lang=en"
+      "official_sources": [
+        "https://evisa.dgdi.ga/?lang=en"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2684,7 +2710,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "El requisito para el pasaporte ordinario cubano en Gambia queda pendiente de confirmación oficial.",
       "notes": "Se encontró información de contacto de la misión gambiana en La Habana, pero no una regla oficial publicada para turismo de ciudadanos cubanos.",
-      "official_sources": "https://mofa.gov.gm/gambia-missions-abroad/"
+      "official_sources": [
+        "https://mofa.gov.gm/gambia-missions-abroad/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2708,7 +2736,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se declara exención de 90 días ni visa previa para el pasaporte ordinario cubano hasta que la autoridad confirme cuál regla está vigente.",
       "notes": "La guía turística del Ministerio data de varios años atrás. El portal actual de eVisa no permite confirmar en el contenido consultado la exención de Cuba; se requiere aclaración escrita de la Dirección Central de Policía de Fronteras.",
-      "official_sources": "https://www.paf.gov.gn/visa/"
+      "official_sources": [
+        "https://www.paf.gov.gn/visa/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2732,7 +2762,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "La modalidad de visa para el pasaporte ordinario cubano en Guinea-Bisáu queda pendiente de confirmación.",
       "notes": "Los índices privados difieren en el tratamiento de Guinea-Bisáu. No se presenta una visa a la llegada como confirmada sin fuente oficial del Gobierno o de su servicio migratorio.",
-      "official_sources": "https://www.mne.gov.gw/"
+      "official_sources": [
+        "https://www.mne.gov.gw/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2756,7 +2788,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "El requisito turístico para el pasaporte ordinario cubano en Mongolia queda pendiente de confirmar con la lista oficial por nacionalidad.",
       "notes": "La información de la Embajada de Mongolia explica las exenciones por acuerdos y las categorías de eVisa, pero no confirma la fila de Cuba.",
-      "official_sources": "https://en.consul.mn/visa/c/83"
+      "official_sources": [
+        "https://en.consul.mn/visa/c/83"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2780,7 +2814,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se declara visa obligatoria ni exención para el pasaporte ordinario cubano en Marruecos hasta obtener confirmación oficial.",
       "notes": "Los índices secundarios consultados no coinciden plenamente. Se requiere respuesta del Ministerio de Asuntos Exteriores o del consulado marroquí competente.",
-      "official_sources": "https://www.acces-maroc.ma/"
+      "official_sources": [
+        "https://www.acces-maroc.ma/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2804,7 +2840,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "La visa turística F5A es el procedimiento general para visitantes sujetos a visa, pero la aplicación específica al pasaporte ordinario cubano queda pendiente de comprobar la existencia de una exención bilateral.",
       "notes": "La autoridad publica los requisitos generales de F5A: pasaporte con seis meses de vigencia, billete de regreso, alojamiento y prueba de fondos. Antes de marcar la ruta como verificada se necesita confirmar la clasificación de Cuba.",
-      "official_sources": "https://immigration.gov.ng/info-center/tourism-visa-f5a/"
+      "official_sources": [
+        "https://immigration.gov.ng/info-center/tourism-visa-f5a/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2828,7 +2866,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "La exigencia y elegibilidad para eVisa del pasaporte ordinario cubano en Pakistán quedan pendientes de confirmación oficial.",
       "notes": "No se utiliza la lista privada de países eVisa como prueba. Debe comprobarse Cuba en el portal gubernamental de solicitud y con la misión pakistaní competente.",
-      "official_sources": "https://visa.nadra.gov.pk/"
+      "official_sources": [
+        "https://visa.nadra.gov.pk/"
+      ]
     }
   ]
 }
