@@ -6,9 +6,9 @@
   "coverage": {
     "passport_nationalities": 52,
     "destinations": 151,
-    "verified_pair_count": 13,
+    "verified_pair_count": 14,
     "policy": "Mostrar los datos disponibles incluso si son orientativos o pendientes; etiquetarlos claramente y no presentarlos como confirmados. No inventar valores cuando no haya información disponible.",
-    "notes": "Ampliación: ficha Cuba → Serbia con requisitos específicos publicados por el Ministerio de Asuntos Exteriores; Cuba → Trinidad y Tobago con exigencia de visa y precaución sobre el lugar de solicitud; Cuba → Guyana permanece pendiente por discrepancia entre listas oficiales. Los campos no publicados por la autoridad permanecen marcados como pendientes.",
+    "notes": "Ampliación: ficha Cuba → Serbia con requisitos específicos publicados por el Ministerio de Asuntos Exteriores; Cuba → Trinidad y Tobago con exigencia de visa y precaución sobre el lugar de solicitud; Cuba → Guyana permanece pendiente por discrepancia entre listas oficiales. Los campos no publicados por la autoridad permanecen marcados como pendientes. Nueva ficha Cuba → Chile verificada con fuentes oficiales chilenas: autorización previa/visa consular obligatoria para turistas cubanos; trámite por plataforma consular y presentación documental física.",
     "pending_pair_count": 5,
     "last_expansion": "2026-12-19"
   },
@@ -531,6 +531,36 @@
         "https://londonhc.mission.gov.gy/documents/visas",
         "https://legacy.eservices.iss.gov.gy/eligible-countries-landing-permit"
       ]
+    },
+    {
+      "passport": "Cuba",
+      "passport_type": "Pasaporte ordinario cubano",
+      "destination": "Chile",
+      "purpose": "Turismo / permanencia transitoria",
+      "stay_days": "La permanencia transitoria en Chile puede autorizarse hasta por 90 días. La duración concreta la determina la autoridad migratoria al ingresar; no debe confundirse con la duración del trámite de visa.",
+      "visa_type": "Se requiere autorización previa o visa consular para nacionales cubanos que viajan a Chile como turistas. Debe obtenerse antes del viaje.",
+      "entries": "La ficha oficial chilena contempla visa de una entrada o de múltiples entradas; el tipo concedido y sus condiciones deben comprobarse en la autorización emitida.",
+      "extension": "No asumir que la permanencia transitoria puede prorrogarse. Consultar al Servicio Nacional de Migraciones antes de que venza el permiso.",
+      "passport_validity": "La página de la Embajada de Chile en Cuba solicita pasaporte ordinario vigente. Confirmar con el consulado el período mínimo de validez y las páginas libres exigidas para el caso concreto.",
+      "funds": "Acreditar medios lícitos de subsistencia suficientes para financiar la estadía. La autoridad puede solicitar antecedentes adicionales.",
+      "accommodation": "La autoridad consular puede solicitar carta de invitación de una persona o empresa en Chile o reserva de hotel si no existe persona de contacto.",
+      "insurance": "La Embajada de Chile en Cuba recomienda contar con seguro de salud antes de la llegada; la página consultada lo formula como recomendación.",
+      "return_ticket": "Preparar itinerario y prueba de salida de Chile. La autoridad de control puede preguntar por pasajes de salida y autorización para entrar al siguiente país si la ruta continúa a un tercer destino.",
+      "transit": "El tránsito aeroportuario se evalúa por separado según el aeropuerto, la ruta, la duración de la escala y si se debe pasar control migratorio.",
+      "work_study_residence": "La permanencia transitoria es para visitas sin intención de establecerse y no permite actividades remuneradas. Trabajo y residencia requieren la autorización o permiso correspondiente; estudios deben tramitarse bajo la categoría aplicable.",
+      "effective_date": "Consultado el 19-12-2026 en páginas oficiales del Ministerio de Relaciones Exteriores y servicios del Gobierno de Chile.",
+      "verified_at": "2026-12-19",
+      "status": "verified",
+      "result_status": "VISA CONSULAR PREVIA REQUERIDA",
+      "result_message": "Los nacionales cubanos necesitan obtener una visa o autorización previa del Consulado chileno antes de viajar como turistas. La solicitud se inicia en línea a través del Sistema de Atención Consular; la Embajada de Chile en Cuba indica que después se deben presentar físicamente los documentos cuando el consulado cite al solicitante. La embajada informa que la tramitación tarda al menos 30 días. La permanencia transitoria puede ser de hasta 90 días, según autorización.",
+      "official_sources": [
+        "https://www.chile.gob.cl/cuba/tramites-consulares",
+        "https://www.consulado.gob.cl/informacion-sobre-visas-para-ingresar-a-chile",
+        "https://www.chileatiende.gob.cl/fichas/115648/1/pdf",
+        "https://subinterior.gob.cl/media/2022/04/FRONTERAS.pdf"
+      ],
+      "notes": "La página oficial de la Embajada de Chile en Cuba indica que las solicitudes de visa con pasaporte ordinario (turismo, estudiante, residencia o contrato de trabajo) se realizan mediante la plataforma de trámites del Ministerio de Relaciones Exteriores y que los documentos adjuntos deben presentarse también físicamente ante el Consulado. La misma página señala un tiempo de tramitación de al menos 30 días y recomienda seguro de salud. La página oficial de Consulado.gob.cl explica que la permanencia transitoria permite permanecer hasta 90 días, exige medios lícitos de subsistencia y no permite actividades remuneradas. El documento oficial de fronteras identifica expresamente a Cuba entre las nacionalidades que deben contar con visa de permanencia transitoria emitida por un Consulado chileno antes de llegar. La visa no garantiza por sí sola el ingreso: la autoridad migratoria puede revisar el cumplimiento de las condiciones al llegar. Verificar requisitos documentales, tasas, plazos y vigencia directamente con el consulado antes de reservar o comprar pasajes.",
+      "reviewed_at": "2026-12-19"
     }
   ]
 }
