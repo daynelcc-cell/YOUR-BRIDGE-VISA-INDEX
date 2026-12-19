@@ -6,10 +6,10 @@
   "coverage": {
     "passport_nationalities": 52,
     "destinations": 151,
-    "verified_pair_count": 15,
+    "verified_pair_count": 16,
     "policy": "Mostrar los datos disponibles incluso si son orientativos o pendientes; etiquetarlos claramente y no presentarlos como confirmados. No inventar valores cuando no haya información disponible.",
-    "notes": "Ficha Cuba → Argentina verificada con fuentes oficiales de la Embajada argentina en Cuba y la Dirección Nacional de Migraciones: visa turística consular como regla general y posibilidad de solicitar AVE Global Turista si se cumplen los requisitos específicos de visa estadounidense o Schengen. Cuba → Chile y Cuba → Angola también cuentan con fichas oficiales verificadas. Los casos sin confirmación suficiente permanecen pendientes.",
-    "pending_pair_count": 5,
+    "notes": "Ficha Cuba → Turquía verificada con la página oficial del Ministerio de Asuntos Exteriores de Türkiye y los requisitos de turismo publicados por su Embajada en La Habana. Cuba → Argentina, Chile y Angola también figuran como verificadas. Los casos sin confirmación oficial suficiente permanecen pendientes.",
+    "pending_pair_count": 4,
     "last_expansion": "2026-12-19"
   },
   "fields": [
@@ -297,16 +297,17 @@
       "return_ticket": "La Embajada solicita reserva de billete de ida y vuelta.",
       "transit": "La visa de entrada y el tránsito aeroportuario son cuestiones distintas. Confirmar con la representación turca y cada país de escala si el itinerario requiere visado de tránsito.",
       "work_study_residence": "La ficha consular citada se refiere a turismo. Trabajo, estudios y residencia requieren la categoría y autorización correspondiente.",
-      "effective_date": "Requisitos consulares publicados por la Embajada de Türkiye en La Habana el 27-08-2025; confirmar vigencia y tasas antes de solicitar.",
-      "verified_at": null,
-      "status": "pending_official_confirmation",
+      "effective_date": "Regla de visa comprobada en el Ministerio de Asuntos Exteriores de Türkiye el 19-12-2026; requisitos prácticos según aviso de la Embajada en La Habana publicado el 27-08-2025.",
+      "verified_at": "2026-12-19",
+      "status": "verified",
       "official_sources": [
         "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
-        "https://havana-emb.mfa.gov.tr/Mission/ShowAnnouncement/414569"
+        "https://havana-emb.mfa.gov.tr/Mission/ShowAnnouncement/414569",
+        "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa"
       ],
-      "notes": "Para menores, la Embajada indica que además de todos los documentos anteriores debe presentarse certificado de nacimiento y autorización de viaje de ambos padres. Señala que los requisitos se preparan individualmente para cada solicitante, incluidos los menores. Las tasas publicadas (60 EUR entrada única y 170 EUR entradas múltiples) deben reconfirmarse porque la página es de agosto de 2025.",
-      "result_status": "VISA REQUERIDA · DOCUMENTACIÓN CONSULAR PUBLICADA",
-      "result_message": "La Embajada de Türkiye en La Habana confirma que los titulares de pasaporte ordinario cubano necesitan visa y publica una lista de documentos para la solicitud turística: pasaporte válido al menos 6 meses, formulario impreso y firmado, seguro de viaje, fotos, reserva de ida y vuelta, reserva de hotel y prueba económica. La página fue publicada el 27-08-2025; confirma tasas y requisitos actuales directamente con la Embajada antes de presentar la solicitud."
+      "notes": "Para menores, la Embajada indica que además de todos los documentos anteriores debe presentarse certificado de nacimiento y autorización de viaje de ambos padres. Señala que los requisitos se preparan individualmente para cada solicitante, incluidos los menores. Las tasas publicadas (60 EUR entrada única y 170 EUR entradas múltiples) deben reconfirmarse porque la página es de agosto de 2025. Verificación renovada el 19-12-2026: el Ministerio de Asuntos Exteriores de Türkiye incluye expresamente a Cuba entre los países cuyos titulares de pasaporte ordinario necesitan visa. Los pasaportes oficiales cubanos tienen una exención distinta de hasta 90 días, que no aplica a esta ficha de pasaporte ordinario. Las tasas de 60 EUR/170 EUR provienen del aviso consular de 2025 y deben confirmarse antes de pagar.",
+      "result_status": "VISA PREVIA OBLIGATORIA · TURISMO",
+      "result_message": "Los titulares de pasaporte ordinario cubano necesitan visa para entrar en Türkiye. La Embajada de Türkiye en La Habana publica el procedimiento y los documentos para solicitar visa de turismo. La duración y el número de entradas dependen de la visa concedida. No se debe asumir que existe elegibilidad para e-Visa."
     },
     {
       "passport": "Rusia",
