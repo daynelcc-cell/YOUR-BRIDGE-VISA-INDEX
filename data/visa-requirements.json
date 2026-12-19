@@ -1867,7 +1867,9 @@
       "result_status": "VISA PREVIA OBLIGATORIA",
       "result_message": "El pasaporte ordinario cubano requiere visa para entrar en Jamaica. La exención publicada para Cuba se limita a pasaportes diplomáticos y oficiales.",
       "notes": "La tabla oficial de PICA identifica expresamente a Cuba como país sujeto a visa y separa la excepción diplomática/oficial.",
-      "official_sources": "https://www.pica.gov.jm/immigration/entry-visa-requirements/"
+      "official_sources": [
+        "https://www.pica.gov.jm/immigration/entry-visa-requirements/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -1884,14 +1886,17 @@
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
       "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
       "destination": "Paraguay",
-      "stay_days": "https://migraciones.gov.py/wp-content/uploads/2026/01/ACUERDOS-DE-SUPRESION-DE-VISAS-2026.pdf",
+      "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "La Dirección Nacional de Migraciones de Paraguay indica que los titulares de pasaporte común cubano requieren visa para ingresar como turistas. La exención bilateral cubana se limita a pasaportes diplomáticos y oficiales.",
       "verified_at": "2026-12-19",
       "status": "verified",
       "result_status": "VISA PREVIA OBLIGATORIA",
       "result_message": "El pasaporte ordinario cubano requiere visa para turismo en Paraguay. La exención publicada no cubre el pasaporte común.",
       "notes": "La matriz oficial de acuerdos de supresión de visas de 2026 señala que Cuba requiere visa para turismo y para prórroga, residencia o actividades lucrativas.",
-      "official_sources": "https://www.mre.gov.py/visas-new/"
+      "official_sources": [
+        "https://www.mre.gov.py/visas-new/",
+        "https://migraciones.gov.py/wp-content/uploads/2026/01/ACUERDOS-DE-SUPRESION-DE-VISAS-2026.pdf"
+      ]
     },
     {
       "passport": "Cuba",
@@ -1915,7 +1920,9 @@
       "result_status": "VISA A LA LLEGADA",
       "result_message": "Los titulares de pasaporte ordinario cubano pueden solicitar la visa al llegar a Ruanda, sin trámite previo obligatorio. La admisión y la duración final quedan sujetas a Inmigración.",
       "notes": "La Dirección General de Inmigración de Ruanda publica que los ciudadanos de todos los países pueden obtener visa a la llegada desde el 1 de enero de 2018. La página indica tarifas máximas de USD 50 para entrada única y USD 70 para múltiple; confirmar tarifa vigente.",
-      "official_sources": "https://www.migration.gov.rw/visa-on-arrival"
+      "official_sources": [
+        "https://www.migration.gov.rw/visa-on-arrival"
+      ]
     },
     {
       "passport": "Cuba",
@@ -1932,14 +1939,17 @@
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
       "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
       "destination": "Mozambique",
-      "stay_days": "https://evisa.gov.mz/",
+      "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "La lista oficial de exenciones de Mozambique concede a Cuba una exención de 90 días únicamente para pasaportes diplomáticos, oficiales y de servicio. El pasaporte ordinario cubano no está cubierto por esa exención y debe tramitar la autorización de visitante correspondiente, disponible por el portal oficial de eVisa.",
       "verified_at": "2026-12-19",
       "status": "verified",
       "result_status": "E-VISA / VISA PREVIA",
       "result_message": "El pasaporte ordinario cubano no está incluido en la exención concedida a pasaportes diplomáticos, oficiales y de servicio. Debe obtener la visa de turismo antes del viaje mediante el portal oficial.",
       "notes": "El portal migratorio oficial indica que la categoría turística permite solicitar eVisa para viajes de hasta 90 días. La exención cubana publicada se limita expresamente a pasaportes diplomáticos, oficiales y de servicio.",
-      "official_sources": "https://evisa.gov.mz/embassy"
+      "official_sources": [
+        "https://evisa.gov.mz/embassy",
+        "https://evisa.gov.mz/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -1956,14 +1966,17 @@
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
       "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
       "destination": "Kenia",
-      "stay_days": "https://etakenya.go.ke/form/apply/how-to-apply?type=tourist",
+      "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "Kenia exige una autorización electrónica de viaje (eTA) aprobada antes de iniciar el viaje para los visitantes que no están incluidos en las excepciones. Cuba no figura en las listas oficiales de nacionalidades exentas consultadas.",
       "verified_at": "2026-12-19",
       "status": "verified",
       "result_status": "AUTORIZACIÓN ELECTRÓNICA eTA OBLIGATORIA",
       "result_message": "El pasaporte ordinario cubano debe obtener una eTA aprobada antes de viajar a Kenia. La eTA no es una visa y la admisión final se decide en la frontera.",
       "notes": "La autoridad keniana exige eTA a los visitantes no exentos. La autorización es válida para viajar dentro de los 90 días posteriores a su emisión; la duración de estancia se determina al llegar. Presentar la solicitud con antelación.",
-      "official_sources": "https://etakenya.go.ke/eligibility"
+      "official_sources": [
+        "https://etakenya.go.ke/eligibility",
+        "https://etakenya.go.ke/form/apply/how-to-apply?type=tourist"
+      ]
     },
     {
       "passport": "Cuba",
@@ -1987,7 +2000,9 @@
       "result_status": "VISA PREVIA OBLIGATORIA",
       "result_message": "El pasaporte ordinario cubano requiere visa para Ghana. La exención publicada para Cuba se limita a pasaportes de servicio y diplomáticos.",
       "notes": "La tabla oficial de pasaportes del Ministerio de Asuntos Exteriores distingue expresamente las categorías de pasaporte y no concede exención al pasaporte ordinario cubano.",
-      "official_sources": "https://passport.mfa.gov.gh/visa-free-countries"
+      "official_sources": [
+        "https://passport.mfa.gov.gh/visa-free-countries"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2004,14 +2019,17 @@
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
       "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
       "destination": "Etiopía",
-      "stay_days": "https://immigration.gov.et/",
+      "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "El portal oficial de eVisa de Etiopía permite solicitar visa turística a ciudadanos de todos los países, incluido Cuba, con pasaporte válido por al menos seis meses. Publica opciones turísticas de entrada única por 30 o 90 días. Existe una limitación de pago: el sistema no acepta transacciones de tarjeta originadas en Cuba.",
       "verified_at": "2026-12-19",
       "status": "verified",
       "result_status": "E-VISA TURÍSTICA PREVIA",
       "result_message": "El pasaporte ordinario cubano puede solicitar eVisa turística antes del viaje. El portal ofrece opciones de 30 o 90 días; la aprobación no es automática.",
       "notes": "El portal oficial declara elegibles a ciudadanos de todos los países. Sus condiciones informan que no se aceptan pagos con tarjetas originados en Cuba desde el 18-11-2020; confirmar con la plataforma un método de pago admisible antes de presentar la solicitud.",
-      "official_sources": "https://www.evisa.gov.et/information/tourist"
+      "official_sources": [
+        "https://www.evisa.gov.et/information/tourist",
+        "https://immigration.gov.et/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2028,14 +2046,17 @@
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
       "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
       "destination": "Sierra Leona",
-      "stay_days": "https://ntb.gov.sl/wp-content/uploads/2025/11/VA_Seirra-Leone_002_25-1.pdf",
+      "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "Todos los visitantes que no sean ciudadanos de la Comunidad Económica de Estados de África Occidental (CEDEAO/ECOWAS) necesitan visa o permiso de entrada. La autoridad de Sierra Leona permite a los turistas obtener visa a la llegada. Cuba no pertenece a ECOWAS.",
       "verified_at": "2026-12-19",
       "status": "verified",
       "result_status": "VISA A LA LLEGADA PARA TURISMO",
       "result_message": "El pasaporte ordinario cubano necesita visa para Sierra Leona; los turistas pueden obtenerla a la llegada, sujeto al control migratorio.",
       "notes": "La información oficial de Exteriores señala que todos los visitantes deben obtener visa o permiso y que los turistas pueden obtener visa a la llegada. La guía oficial de turismo indica una estancia inicial de hasta 30 días; confirmar tasa y vigencia antes de viajar.",
-      "official_sources": "https://www.mfaic.gov.sl/visa/"
+      "official_sources": [
+        "https://www.mfaic.gov.sl/visa/",
+        "https://ntb.gov.sl/wp-content/uploads/2025/11/VA_Seirra-Leone_002_25-1.pdf"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2052,14 +2073,17 @@
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
       "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
       "destination": "Zimbabue",
-      "stay_days": "https://www.zimimmigration.gov.zw/",
+      "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "Cuba figura expresamente en la categoría B del régimen oficial de Zimbabue. Los titulares de pasaportes de países de categoría B requieren visa, pero pueden obtenerla a la llegada pagando la tasa correspondiente; se recomienda solicitarla en línea antes de viajar.",
       "verified_at": "2026-12-19",
       "status": "verified",
       "result_status": "VISA A LA LLEGADA O E-VISA",
       "result_message": "El pasaporte ordinario cubano requiere visa para Zimbabue. Puede obtenerse a la llegada o tramitarse en línea antes del viaje.",
       "notes": "La página oficial de Inmigración incluye expresamente a Cuba en la categoría B y recomienda completar la solicitud electrónica antes del viaje para facilitar el control de entrada.",
-      "official_sources": "https://www.zimimmigration.gov.zw/?p=7186"
+      "official_sources": [
+        "https://www.zimimmigration.gov.zw/?p=7186",
+        "https://www.zimimmigration.gov.zw/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2076,14 +2100,17 @@
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
       "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
       "destination": "Indonesia",
-      "stay_days": "https://ngurahrai.imigrasi.go.id/layanan-wna/",
+      "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "Cuba no figura en las listas oficiales de países exentos de visa ni en la lista de nacionalidades habilitadas para visa a la llegada (VoA/e-VoA). La normativa migratoria exige visa válida a los extranjeros que no están incluidos en esas listas; debe tramitarse la visa correspondiente antes del viaje.",
       "verified_at": "2026-12-19",
       "status": "verified",
       "result_status": "VISA PREVIA / E-VISA",
       "result_message": "El pasaporte ordinario cubano no aparece en las listas oficiales de exención ni de visa a la llegada de Indonesia. Debe tramitar la visa correspondiente antes de viajar mediante el sistema migratorio oficial.",
       "notes": "La lista de exención de visita y la lista de VoA consultadas no incluyen Cuba. La autoridad explica que los demás extranjeros deben disponer de visa válida y solicitarla antes de la llegada.",
-      "official_sources": "https://kanwilsultra.imigrasi.go.id/wna/daftar-subjek-voa-bvk-calling-visa"
+      "official_sources": [
+        "https://kanwilsultra.imigrasi.go.id/wna/daftar-subjek-voa-bvk-calling-visa",
+        "https://ngurahrai.imigrasi.go.id/layanan-wna/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2100,14 +2127,17 @@
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
       "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
       "destination": "Costa Rica",
-      "stay_days": "https://www.migracion.go.cr/Documentos%20compartidos/Visas/Visa%20Consular.pdf",
+      "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "No se ha podido confirmar en esta revisión la categoría vigente exacta aplicable al pasaporte ordinario cubano. La Dirección General de Migración publica las categorías de visa consular y restringida, pero debe comprobarse la inclusión de Cuba en el cuadro vigente.",
       "verified_at": null,
       "status": "pending_official_confirmation",
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se declara todavía si el pasaporte ordinario cubano necesita visa consular o restringida. Consultar a la Dirección General de Migración de Costa Rica antes de viajar.",
       "notes": "Se localizó normativa oficial general sobre visas consulares y excepciones, pero no se obtuvo una lista oficial vigente y legible que confirme la categoría específica de Cuba.",
-      "official_sources": "https://www.migracion.go.cr/Documentos%20compartidos/Visas/Cambios%20principales%20de%20la%20Circular%20DG-0018-07-2022-DG-UV.pdf"
+      "official_sources": [
+        "https://www.migracion.go.cr/Documentos%20compartidos/Visas/Cambios%20principales%20de%20la%20Circular%20DG-0018-07-2022-DG-UV.pdf",
+        "https://www.migracion.go.cr/Documentos%20compartidos/Visas/Visa%20Consular.pdf"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2124,14 +2154,17 @@
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
       "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
       "destination": "El Salvador",
-      "stay_days": "https://www.migracion.gob.sv/wp-content/uploads/2022/04/F.47-VISA-MULTIPLE-DE-NO-RESIDENTE.pdf",
+      "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "La autoridad salvadoreña publica procedimientos para visa consular y visa consultada según la categoría de nacionalidad, pero no se ha localizado en esta revisión el cuadro oficial vigente que permita asignar con seguridad la categoría del pasaporte ordinario cubano.",
       "verified_at": null,
       "status": "pending_official_confirmation",
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "La categoría migratoria del pasaporte ordinario cubano para El Salvador queda pendiente. No se debe comprar el viaje suponiendo exención o visa a la llegada.",
       "notes": "Los formularios oficiales describen los trámites para las categorías B y C, pero no sustituyen el cuadro de clasificación de nacionalidades; falta confirmar la categoría específica de Cuba.",
-      "official_sources": "https://www.migracion.gob.sv/wp-content/uploads/2022/04/F.46-VISA-CONSULTADA-1.pdf"
+      "official_sources": [
+        "https://www.migracion.gob.sv/wp-content/uploads/2022/04/F.46-VISA-CONSULTADA-1.pdf",
+        "https://www.migracion.gob.sv/wp-content/uploads/2022/04/F.47-VISA-MULTIPLE-DE-NO-RESIDENTE.pdf"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2148,14 +2181,17 @@
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
       "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
       "destination": "Malawi",
-      "stay_days": "https://visitmalawi.mw/visas-immigration-and-customs/",
+      "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "El portal oficial de Inmigración explica que las solicitudes de visa se realizan en línea y remite a listas de nacionalidades con y sin requisito de visa. No se obtuvo en esta revisión una lista oficial legible que confirme el tratamiento actual del pasaporte ordinario cubano.",
       "verified_at": null,
       "status": "pending_official_confirmation",
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se declara todavía si el pasaporte ordinario cubano necesita eVisa o está sujeto a otra modalidad de entrada en Malawi.",
       "notes": "La autoridad migratoria confirma el procedimiento general de visa electrónica, pero la clasificación individual de Cuba debe comprobarse en el listado oficial actualizado.",
-      "official_sources": "https://www.immigration.gov.mw/visa/"
+      "official_sources": [
+        "https://www.immigration.gov.mw/visa/",
+        "https://visitmalawi.mw/visas-immigration-and-customs/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2179,7 +2215,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se declara exención de visa ni visa obligatoria hasta confirmar por escrito la regla vigente para pasaporte ordinario cubano.",
       "notes": "La información secundaria consultada menciona una posible exención turística de 15 días, pero no se utiliza como base para marcar la ficha verificada. Se requiere confirmación del portal consular oficial.",
-      "official_sources": "https://evisatraveller.mfa.ir/en/"
+      "official_sources": [
+        "https://evisatraveller.mfa.ir/en/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2203,7 +2241,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "La exigencia y modalidad de visa para el pasaporte ordinario cubano quedan pendientes de confirmación por el Ministerio de Asuntos Exteriores de Iraq.",
       "notes": "La información general sobre tipos de visa no resuelve por sí sola la elegibilidad del pasaporte cubano. No se extrapola una regla de otros países.",
-      "official_sources": "https://mofa.gov.iq/"
+      "official_sources": [
+        "https://mofa.gov.iq/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2227,7 +2267,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se afirma que el pasaporte ordinario cubano pueda obtener visa a la llegada. Debe confirmarse previamente la modalidad aplicable con la autoridad jordana.",
       "notes": "La página gubernamental advierte que la elegibilidad para visa a la llegada o eVisa depende de la nacionalidad; falta confirmación específica para Cuba.",
-      "official_sources": "https://jordan.gov.jo/EN/Pages/Travel_Visas"
+      "official_sources": [
+        "https://jordan.gov.jo/EN/Pages/Travel_Visas"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2244,14 +2286,17 @@
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
       "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
       "destination": "Arabia Saudita",
-      "stay_days": "https://mt.gov.sa/en/tourist-visa",
+      "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "El portal oficial describe la eVisa turística para una lista limitada de nacionalidades y establece que los nacionales de países no elegibles deben tramitar la visa mediante una misión saudí. No se ha confirmado directamente en esta revisión la clasificación vigente del pasaporte cubano.",
       "verified_at": null,
       "status": "pending_official_confirmation",
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "La modalidad de visa turística para el pasaporte ordinario cubano queda pendiente de confirmación con una misión saudí. No se debe asumir que puede usar la eVisa o visa a la llegada.",
       "notes": "La lista oficial de elegibilidad para la eVisa es limitada y no incluye a Cuba en el extracto consultado; se requiere confirmación consular individual.",
-      "official_sources": "https://my.gov.sa/en/content/tourism"
+      "official_sources": [
+        "https://my.gov.sa/en/content/tourism",
+        "https://mt.gov.sa/en/tourist-visa"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2275,7 +2320,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "No se declara todavía si el pasaporte ordinario cubano requiere visa previa o puede acogerse a otra modalidad para Senegal.",
       "notes": "La información de terceros no se utiliza como confirmación. Se requiere respuesta o lista oficial del Ministerio de Integración Africana y Asuntos Exteriores de Senegal.",
-      "official_sources": "https://www.diplomatie.gouv.sn/"
+      "official_sources": [
+        "https://www.diplomatie.gouv.sn/"
+      ]
     },
     {
       "passport": "Cuba",
@@ -2299,7 +2346,9 @@
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
       "result_message": "La ficha queda pendiente hasta confirmar si el pasaporte ordinario cubano necesita eVisa y si hay excepciones aplicables.",
       "notes": "El portal oficial explica el procedimiento de eVisa y sus documentos generales, pero no publica en el contenido consultado una regla específica para Cuba.",
-      "official_sources": "https://www.evisa.gouv.dj/applicant-api/"
+      "official_sources": [
+        "https://www.evisa.gouv.dj/applicant-api/"
+      ]
     }
   ]
 }
