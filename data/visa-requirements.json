@@ -6,9 +6,9 @@
   "coverage": {
     "passport_nationalities": 52,
     "destinations": 151,
-    "verified_pair_count": 14,
+    "verified_pair_count": 15,
     "policy": "Mostrar los datos disponibles incluso si son orientativos o pendientes; etiquetarlos claramente y no presentarlos como confirmados. No inventar valores cuando no haya información disponible.",
-    "notes": "Ampliación: ficha Cuba → Serbia con requisitos específicos publicados por el Ministerio de Asuntos Exteriores; Cuba → Trinidad y Tobago con exigencia de visa y precaución sobre el lugar de solicitud; Cuba → Guyana permanece pendiente por discrepancia entre listas oficiales. Los campos no publicados por la autoridad permanecen marcados como pendientes. Nueva ficha Cuba → Chile verificada con fuentes oficiales chilenas: autorización previa/visa consular obligatoria para turistas cubanos; trámite por plataforma consular y presentación documental física.",
+    "notes": "Ficha Cuba → Argentina verificada con fuentes oficiales de la Embajada argentina en Cuba y la Dirección Nacional de Migraciones: visa turística consular como regla general y posibilidad de solicitar AVE Global Turista si se cumplen los requisitos específicos de visa estadounidense o Schengen. Cuba → Chile y Cuba → Angola también cuentan con fichas oficiales verificadas. Los casos sin confirmación suficiente permanecen pendientes.",
     "pending_pair_count": 5,
     "last_expansion": "2026-12-19"
   },
@@ -560,6 +560,37 @@
         "https://subinterior.gob.cl/media/2022/04/FRONTERAS.pdf"
       ],
       "notes": "La página oficial de la Embajada de Chile en Cuba indica que las solicitudes de visa con pasaporte ordinario (turismo, estudiante, residencia o contrato de trabajo) se realizan mediante la plataforma de trámites del Ministerio de Relaciones Exteriores y que los documentos adjuntos deben presentarse también físicamente ante el Consulado. La misma página señala un tiempo de tramitación de al menos 30 días y recomienda seguro de salud. La página oficial de Consulado.gob.cl explica que la permanencia transitoria permite permanecer hasta 90 días, exige medios lícitos de subsistencia y no permite actividades remuneradas. El documento oficial de fronteras identifica expresamente a Cuba entre las nacionalidades que deben contar con visa de permanencia transitoria emitida por un Consulado chileno antes de llegar. La visa no garantiza por sí sola el ingreso: la autoridad migratoria puede revisar el cumplimiento de las condiciones al llegar. Verificar requisitos documentales, tasas, plazos y vigencia directamente con el consulado antes de reservar o comprar pasajes.",
+      "reviewed_at": "2026-12-19"
+    },
+    {
+      "passport": "Cuba",
+      "passport_type": "Pasaporte ordinario cubano",
+      "destination": "Argentina",
+      "purpose": "Turismo / visita corta sin actividades remuneradas",
+      "stay_days": "Hasta 90 días con visa de turismo; hasta 90 días con AVE aprobada.",
+      "visa_type": "Visa de turismo previa obligatoria como regla general. Cuba está habilitada para solicitar AVE Global Turista si el titular cumple los requisitos específicos de visa estadounidense o Schengen establecidos por Migraciones.",
+      "entries": "La visa y la autorización final determinan las condiciones de entrada. La AVE turística aprobada permite múltiples entradas y salidas durante su período de permanencia autorizado.",
+      "extension": "La permanencia autorizada con AVE puede prorrogarse una vez por un período similar, previa evaluación de Migraciones. Para visa consular, consultar las condiciones de la visa emitida.",
+      "passport_validity": "Pasaporte ordinario válido, con al menos 6 meses de vigencia al ingresar y al menos una hoja en blanco (dos caras), según la Embajada argentina en Cuba.",
+      "funds": "Debe acreditarse solvencia económica y arraigo. La Embajada en Cuba indica que no existe un monto fijo y evalúa la documentación en conjunto con la entrevista.",
+      "accommodation": "Reserva hotelera e itinerario turístico; si no hay reserva hotelera, puede presentarse carta de invitación conforme a los requisitos consulares.",
+      "insurance": "No se identifica como requisito general obligatorio en la ficha oficial de visa turística consultada. Confirmar si el Consulado solicita documentación adicional.",
+      "return_ticket": "Reserva de pasaje de ida y vuelta. La Embajada recomienda no comprar los pasajes hasta que la visa haya sido otorgada.",
+      "transit": "Verificar por separado los requisitos de tránsito de cada país y aeropuerto según el itinerario y el pasaporte cubano.",
+      "work_study_residence": "Esta ficha cubre únicamente turismo. Trabajo, estudios de larga duración y residencia requieren la categoría migratoria correspondiente.",
+      "effective_date": "Información consultada en fuentes oficiales argentinas el 19-12-2026; la ficha consular de turismo en Cuba indica actualización 26-02-2026.",
+      "verified_at": "2026-12-19",
+      "status": "verified",
+      "result_status": "VISA PREVIA REQUERIDA · AVE DISPONIBLE SI CUMPLE CONDICIONES",
+      "result_message": "El pasaporte ordinario cubano requiere visa para turismo en Argentina como regla general. La Embajada argentina en Cuba publica el trámite de visa turística y sus requisitos. Cuba también figura entre las nacionalidades habilitadas para solicitar AVE Global Turista: para ello se exige cumplir las condiciones oficiales de visa estadounidense vigente de categorías admitidas o visa Schengen tipo C vigente, además de la evaluación de Migraciones. La AVE no es automática ni garantiza la admisión.",
+      "notes": "Solicitar la cita para visa en la Embajada argentina en Cuba exclusivamente por correo a consulares_ecuba@mrecic.gov.ar, indicando el tipo de trámite y los datos del solicitante. La ficha consular publica arancel de 150 USD y exige entrevista personal. Para AVE, comprobar directamente los requisitos vigentes en Migraciones: estar habilitado no significa que cualquier titular de pasaporte cubano pueda obtenerla; debe cumplir el requisito documental de visa de EE. UU. o Schengen. No comprar pasajes antes de la concesión de la visa. La decisión final corresponde a las autoridades argentinas.",
+      "official_sources": [
+        "https://ecuba.cancilleria.gob.ar/es/node/1390",
+        "https://ecuba.cancilleria.gob.ar/es/solicitudes-de-visas",
+        "https://www.migraciones.gob.ar/ave/",
+        "https://www.argentina.gob.ar/servicio/obtener-visa-de-turista-para-ingresar-la-argentina",
+        "https://cancilleria.gob.ar/es/servicios/visas/visa-para-turismo"
+      ],
       "reviewed_at": "2026-12-19"
     }
   ]
