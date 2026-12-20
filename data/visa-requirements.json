@@ -5107,17 +5107,18 @@
       "transit": "Comprobar por separado los requisitos de tránsito de cada país de escala, según aeropuerto, terminal y tipo de conexión.",
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados y residencia requieren la autorización correspondiente.",
       "effective_date": "Portal oficial identificado el 19-12-2026. La regla específica para pasaporte ordinario cubano sigue pendiente de confirmación.",
-      "verified_at": null,
-      "status": "pending_official_confirmation",
-      "visa_type": "No se ha confirmado en una fuente oficial accesible el requisito específico para titulares de pasaporte ordinario cubano en Rusia. No interpretar esta ficha como exención ni como obligación de visa.",
+      "verified_at": "2026-12-20",
+      "status": "verified",
+      "visa_type": "Exención de visa para ciudadanos cubanos titulares de pasaporte ordinario: el Ministerio de Asuntos Exteriores de Rusia indica entrada sin visa por todos los tipos de pasaporte, hasta 90 días.",
       "stay_days": "No confirmado para el pasaporte ordinario cubano.",
-      "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
-      "result_message": "El requisito migratorio para el pasaporte ordinario cubano en Rusia queda pendiente de confirmación oficial. Consultar a la autoridad migratoria o consular antes de comprar el viaje.",
-      "notes": "Se incorpora un enlace gubernamental, consular o migratorio como punto de consulta. La existencia de un portal oficial no demuestra por sí sola el requisito para ciudadanos cubanos. No se infiere visa, exención ni duración de estancia.",
+      "result_status": "EXENTO DE VISA · HASTA 90 DÍAS",
+      "result_message": "Los ciudadanos cubanos pueden entrar en la Federación de Rusia sin visa con pasaporte ordinario para una estancia de hasta 90 días, según la tabla oficial del Departamento Consular del Ministerio de Asuntos Exteriores ruso. Esta exención no autoriza por sí sola a trabajar, estudiar ni residir. Antes de viajar, confirma con la autoridad rusa los trámites de entrada vigentes, el registro migratorio que corresponda y las condiciones para estancias repetidas.",
+      "notes": "VERIFICACIÓN OFICIAL: la tabla del Departamento Consular del Ministerio de Asuntos Exteriores de la Federación de Rusia, consultada el 20-12-2026, incluye a Cuba y establece entrada sin visa para todos los tipos de pasaporte hasta 90 días. La ficha se refiere a pasaporte ordinario y turismo/visita corta. No cubre trabajo, estudios, residencia ni otras actividades que requieran autorización específica. La página consultada no detalla en la misma entrada el cálculo de estancias repetidas ni todos los trámites administrativos posteriores a la llegada; confirmar esos puntos con la autoridad rusa y la aerolínea antes de viajar. La exención de visa no garantiza la admisión en frontera.",
       "official_sources": [
-        "https://mid.ru/en/foreign_policy/visa/",
-        "https://electronic-visa.kdmid.ru/"
-      ]
+        "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+        "https://www.mid.ru/en/foreign_policy/visa/"
+      ],
+      "reviewed_at": "2026-12-20"
     },
     {
       "passport": "Cuba",
@@ -5401,18 +5402,19 @@
       "transit": "Comprobar por separado los requisitos de tránsito de cada país de escala, según aeropuerto, terminal y tipo de conexión.",
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados y residencia requieren la autorización correspondiente.",
       "effective_date": "Portal oficial identificado el 19-12-2026. La regla específica para pasaporte ordinario cubano sigue pendiente de confirmación.",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-20",
       "status": "verified",
       "visa_type": "Desde el 8 de agosto de 2025, los ciudadanos cubanos que viajan a Surinam deben obtener una tarjeta turística (tourist card) o una visa antes de embarcar, exclusivamente a través de la plataforma oficial indicada por el Ministerio de Asuntos Exteriores de Surinam. La fuente oficial no establece en el aviso una duración de estancia ni una tarifa universal.",
       "stay_days": "No confirmado para el pasaporte ordinario cubano.",
       "result_status": "TARJETA TURÍSTICA O VISA PREVIA · ANTES DE EMBARCAR",
-      "result_message": "El requisito migratorio para el pasaporte ordinario cubano en Surinam queda pendiente de confirmación oficial. Consultar a la autoridad migratoria o consular antes de comprar el viaje.",
+      "result_message": "Desde el 8 de agosto de 2025, los ciudadanos cubanos que viajan a Surinam deben obtener una tarjeta turística (tourist card) o una visa antes de embarcar, exclusivamente mediante la plataforma oficial indicada por el Ministerio de Asuntos Exteriores de Surinam. La aerolínea puede denegar el embarque si falta la autorización. El aviso oficial no fija una duración de estancia ni una tarifa universal; confirma el trámite y las condiciones en el portal oficial antes de pagar y viajar.",
       "notes": "REQUISITO CONFIRMADO EN AVISO OFICIAL: desde el 08-08-2025 los ciudadanos cubanos deben obtener una tarjeta turística (tourist card) o visa mediante https://suriname.vfsevisa.com antes de embarcar. La aerolínea debe comprobar el documento y puede denegar el embarque si falta. El aviso oficial denomina la medida temporal y sujeta a revisión. El aviso no fija una duración de estancia, precio universal ni plazo de procesamiento; consultar el portal oficial antes de pagar y antes de cada viaje. Conservar la autorización emitida y comprobar que los datos del pasaporte coinciden.",
       "official_sources": [
         "https://gov.sr/wp-content/uploads/2025/06/Bekendmaking-2025.06.02.pdf-2.pdf",
         "https://suriname.vfsevisa.com/",
         "https://www.gov.sr/"
-      ]
+      ],
+      "reviewed_at": "2026-12-20"
     },
     {
       "passport": "Cuba",
