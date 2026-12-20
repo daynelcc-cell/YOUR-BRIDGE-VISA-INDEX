@@ -1401,8 +1401,8 @@
       "passport_type": "Pasaporte ordinario cubano",
       "destination": "Namibia",
       "purpose": "Turismo / visita corta",
-      "stay_days": "La ficha oficial consultada confirma la exención para vacaciones, pero no fija en esa página el máximo de días. Confirmar el plazo de estancia con Inmigración namibia antes de comprar el billete.",
-      "visa_type": "Exento de visa para vacaciones: el Ministerio del Interior de Namibia incluye a Cuba entre las nacionalidades que no requieren visa para entrar por vacaciones, para todos los tipos de pasaporte.",
+      "stay_days": "La ficha oficial de exención consultada no especifica un límite individual de estancia; confirmar con Inmigración de Namibia antes del viaje.",
+      "visa_type": "Exención de visa para vacaciones/turismo publicada para ciudadanos cubanos y todos los tipos de pasaporte. No cubre automáticamente trabajo, estudios o residencia.",
       "entries": "La entrada queda sujeta al control fronterizo y al número de entradas que autorice la autoridad migratoria.",
       "extension": "No se presume una extensión automática. Si se desea permanecer más tiempo, solicitar autorización a Inmigración antes de vencer el período concedido.",
       "passport_validity": "Viajar con pasaporte cubano ordinario válido. Cuando la fuente oficial consultada establece un plazo de validez adicional, se indica expresamente en esta ficha; verificar también los requisitos de la aerolínea y de tránsito.",
@@ -1412,14 +1412,15 @@
       "return_ticket": "Llevar billete de salida o continuación del viaje. Confirmar si la aerolínea y la autoridad exigen prueba de retorno.",
       "transit": "Comprobar por separado los requisitos de visa de tránsito de cada país de escala, según el aeropuerto, terminal y tipo de conexión.",
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividad remunerada y residencia requieren los permisos correspondientes.",
-      "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Los límites de estancia se indican únicamente cuando la fuente oficial los confirma.",
-      "verified_at": "2026-12-19",
+      "effective_date": "Fuentes oficiales consultadas el 20-12-2026. Reconfirmar los requisitos con la autoridad y la aerolínea antes de viajar.",
+      "verified_at": "2026-12-20",
       "status": "verified",
-      "result_status": "EXENTO DE VISA PARA VACACIONES · CONFIRMAR PLAZO",
-      "result_message": "La ficha oficial del Ministerio del Interior de Namibia incluye a Cuba en la lista de nacionalidades que no necesitan visa para vacaciones y especifica que la exención cubre todos los tipos de pasaporte.",
-      "notes": "La exención publicada es para vacaciones. No debe interpretarse como autorización para trabajar, estudiar o residir. La duración autorizada y los requisitos de entrada deben confirmarse directamente con el Ministerio antes del viaje.",
+      "result_status": "EXENTO DE VISA PARA VACACIONES · CONFIRMAR ESTANCIA",
+      "result_message": "El Ministerio del Interior, Inmigración, Seguridad y Protección de Namibia incluye a Cuba entre las nacionalidades que no necesitan visa para vacaciones, para todos los tipos de pasaporte. La ficha no establece en esa lista un límite específico de estancia. La exención turística no autoriza a trabajar, estudiar ni residir; confirma el plazo concedido y las condiciones de entrada antes de comprar el billete.",
+      "notes": "Confirmado en la ficha oficial del Ministerio de Interior, Inmigración, Seguridad y Protección de Namibia, versión 4 fechada 28-05-2025. Cuba figura en el listado de países cuyos nacionales no requieren visa para vacaciones, todos los tipos de pasaporte. La política entró en vigor el 01-04-2025. La ficha exige a todos los viajeros comprobar las condiciones antes de viajar; la exención turística no debe extrapolarse a empleo, estudios o residencia.",
       "official_sources": [
-        "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf"
+        "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf",
+        "https://mhaiss.gov.na/"
       ]
     },
     {
@@ -1596,12 +1597,12 @@
       "return_ticket": "Llevar billete de regreso o continuación. Cuando la fuente oficial lo exige expresamente, se indica en las notas.",
       "transit": "Comprobar por separado las visas de tránsito de cada país de escala.",
       "work_study_residence": "Esta ficha cubre turismo o visita corta. Trabajo, estudios prolongados y residencia requieren permisos específicos.",
-      "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Si una fuente es antigua o no especifica una condición, se señala expresamente.",
-      "verified_at": "2026-12-19",
+      "effective_date": "Revisión documental realizada el 20-12-2026; requisito aún pendiente de confirmación específica.",
+      "verified_at": null,
       "status": "pending_official_confirmation",
-      "result_status": "EXENCIÓN PUBLICADA · RECONFIRMAR VIGENCIA",
-      "result_message": "La lista oficial de requisitos de visa de Granada incluye a Cuba entre las nacionalidades exentas hasta 60 días. La versión disponible fue actualizada en febrero de 2021; no se presenta como confirmada para diciembre de 2026.",
-      "notes": "Solicitar confirmación actual a la misión o autoridad migratoria de Granada. No basar la compra del billete únicamente en la lista de 2021.",
+      "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
+      "result_message": "La ficha fue revisada, pero la evidencia oficial disponible no permite confirmar con seguridad el requisito vigente para el pasaporte ordinario cubano. No interpretar este registro como visa obligatoria ni como exención. Confirmar con la autoridad migratoria o consular antes de comprar el viaje.",
+      "notes": "La lista oficial localizada fue actualizada en febrero de 2021 y señala exención de hasta 60 días para Cuba, pero su antigüedad no permite confirmar que siga vigente en diciembre de 2026. Se conserva pendiente hasta obtener confirmación reciente de la autoridad migratoria o una misión diplomática de Granada.",
       "official_sources": [
         "https://gndembassyprc.mofa.gov.gd/wp-content/uploads/2023/08/Visa-Requirements-for-Grenada-final-UPDATED-February-2021-Approved1.pdf"
       ]
@@ -1861,17 +1862,17 @@
       "return_ticket": "Llevar billete de salida o continuación del viaje. Confirmar las condiciones de la aerolínea y de la autoridad migratoria.",
       "transit": "Comprobar por separado los requisitos de tránsito de cada país de escala, según aeropuerto, terminal y tipo de conexión.",
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
-      "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
+      "effective_date": "Fuentes oficiales consultadas el 20-12-2026. Reconfirmar los requisitos con la autoridad y la aerolínea antes de viajar.",
       "destination": "Jamaica",
       "stay_days": "No especificado por la fuente oficial consultada.",
-      "visa_type": "La Agencia de Pasaportes, Inmigración y Ciudadanía de Jamaica indica expresamente que los ciudadanos cubanos requieren visa. La excepción publicada es para titulares de pasaportes diplomáticos y oficiales, no para el pasaporte ordinario.",
-      "verified_at": "2026-12-19",
+      "visa_type": "Visa previa requerida para titulares de pasaporte ordinario cubano. La tabla de PICA indica exención únicamente para titulares de pasaportes diplomáticos y oficiales.",
+      "verified_at": "2026-12-20",
       "status": "verified",
-      "result_status": "VISA PREVIA OBLIGATORIA",
-      "result_message": "El pasaporte ordinario cubano requiere visa para entrar en Jamaica. La exención publicada para Cuba se limita a pasaportes diplomáticos y oficiales.",
-      "notes": "La tabla oficial de PICA identifica expresamente a Cuba como país sujeto a visa y separa la excepción diplomática/oficial.",
+      "result_status": "VISA PREVIA OBLIGATORIA · PASAPORTE ORDINARIO",
+      "result_message": "La Agencia de Pasaportes, Inmigración y Ciudadanía de Jamaica (PICA) indica que los ciudadanos cubanos con pasaporte ordinario necesitan visa. La excepción publicada corresponde a titulares de pasaportes diplomáticos y oficiales. Confirma con PICA o la misión jamaicana competente el procedimiento, los documentos y el plazo de tramitación.",
+      "notes": "Ficha revisada con la tabla oficial de PICA. La fila CUBA indica visa requerida y especifica que no necesitan visa los titulares de pasaportes diplomáticos y oficiales. No extender esa excepción al pasaporte ordinario. La página no detalla en esa fila tarifa ni tiempo de procesamiento.",
       "official_sources": [
-        "https://www.pica.gov.jm/immigration/entry-visa-requirements/"
+        "https://www.pica.gov.jm/node/101"
       ]
     },
     {
@@ -2121,25 +2122,25 @@
       "purpose": "Turismo / visita corta",
       "entries": "La entrada queda sujeta al control fronterizo y a la decisión de la autoridad migratoria.",
       "extension": "No se presume una extensión automática. Cualquier permanencia adicional debe solicitarse y ser autorizada antes de vencer el período concedido.",
-      "passport_validity": "Viajar con pasaporte cubano ordinario válido. Cuando la fuente oficial no indique un plazo específico, confirmar la validez mínima exigida con la autoridad y la aerolínea.",
+      "passport_validity": "La directriz para el grupo de visa restringida exige pasaporte con vigencia mínima de 180 días.",
       "funds": "La fuente oficial consultada no establece una cantidad universal para esta ficha. Llevar medios suficientes y documentación de respaldo.",
       "accommodation": "Llevar reserva de alojamiento o dirección del anfitrión y datos de contacto; la autoridad puede solicitarlos.",
       "insurance": "No se confirma una obligación universal de seguro en las fuentes citadas. Verificar las condiciones vigentes y considerar cobertura médica internacional.",
       "return_ticket": "Llevar billete de salida o continuación del viaje. Confirmar las condiciones de la aerolínea y de la autoridad migratoria.",
       "transit": "Comprobar por separado los requisitos de tránsito de cada país de escala, según aeropuerto, terminal y tipo de conexión.",
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
-      "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
+      "effective_date": "Fuentes oficiales consultadas el 20-12-2026. Reconfirmar los requisitos con la autoridad y la aerolínea antes de viajar.",
       "destination": "Costa Rica",
-      "stay_days": "No especificado por la fuente oficial consultada.",
-      "visa_type": "No se ha podido confirmar en esta revisión la categoría vigente exacta aplicable al pasaporte ordinario cubano. La Dirección General de Migración publica las categorías de visa consular y restringida, pero debe comprobarse la inclusión de Cuba en el cuadro vigente.",
-      "verified_at": null,
-      "status": "pending_official_confirmation",
-      "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
-      "result_message": "No se declara todavía si el pasaporte ordinario cubano necesita visa consular o restringida. Consultar a la Dirección General de Migración de Costa Rica antes de viajar.",
-      "notes": "Se localizó normativa oficial general sobre visas consulares y excepciones, pero no se obtuvo una lista oficial vigente y legible que confirme la categoría específica de Cuba.",
+      "stay_days": "Hasta 30 días iniciales; prorrogables hasta 90 días, según autorización.",
+      "visa_type": "Visa restringida obligatoria para titulares de pasaporte ordinario cubano. La solicitud debe ser valorada por la Comisión de Visas Restringidas y Refugio. La permanencia inicial indicada por la directriz es de hasta 30 días, prorrogable hasta 90 días.",
+      "verified_at": "2026-12-20",
+      "status": "verified",
+      "result_status": "VISA RESTRINGIDA OBLIGATORIA · HASTA 30 DÍAS INICIALES",
+      "result_message": "El pasaporte ordinario cubano está incluido en el grupo de visa restringida de Costa Rica. La solicitud debe remitirse a la Comisión de Visas Restringidas y Refugio. La directriz fija hasta 30 días de permanencia inicial, prorrogables hasta 90 días, y exige pasaporte con al menos 180 días de vigencia. Existen excepciones para ciertos titulares de visas o residencias válidas de otros países; comprueba si calificas antes de solicitar.",
+      "notes": "Confirmado en las Directrices Generales de Visas de Ingreso y Permanencia para No Residentes, publicadas en La Gaceta el 17-11-2025. Cuba aparece expresamente en el grupo de ingreso con visa restringida. Requisitos del grupo: pasaporte con 180 días de vigencia, permanencia inicial hasta 30 días prorrogable hasta 90 días. La solicitud cubana debe ser trasladada por el cónsul a la Unidad de Visas para resolución de la Comisión. Existen excepciones condicionadas por determinadas visas y residencias de EE. UU., Canadá, Reino Unido, Islandia, Noruega, Suiza, UE y Schengen; revisar el texto vigente antes de viajar.",
       "official_sources": [
-        "https://www.migracion.go.cr/Documentos%20compartidos/Visas/Cambios%20principales%20de%20la%20Circular%20DG-0018-07-2022-DG-UV.pdf",
-        "https://www.migracion.go.cr/Documentos%20compartidos/Visas/Visa%20Consular.pdf"
+        "https://www.embajadadecostarica.org/wp-content/uploads/2025/12/Directrices-Generales-de-Visas-Noviembre-2025-Alcance-148-Gaceta-N%C2%B0-216-17-11-2025.pdf",
+        "https://costaricanembassy.uk/restricted-visas/"
       ]
     },
     {
@@ -2155,18 +2156,17 @@
       "return_ticket": "Llevar billete de salida o continuación del viaje. Confirmar las condiciones de la aerolínea y de la autoridad migratoria.",
       "transit": "Comprobar por separado los requisitos de tránsito de cada país de escala, según aeropuerto, terminal y tipo de conexión.",
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
-      "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
+      "effective_date": "Fuentes oficiales consultadas el 20-12-2026. Reconfirmar los requisitos con la autoridad y la aerolínea antes de viajar.",
       "destination": "El Salvador",
-      "stay_days": "No especificado por la fuente oficial consultada.",
-      "visa_type": "La autoridad salvadoreña publica procedimientos para visa consular y visa consultada según la categoría de nacionalidad, pero no se ha localizado en esta revisión el cuadro oficial vigente que permita asignar con seguridad la categoría del pasaporte ordinario cubano.",
-      "verified_at": null,
-      "status": "pending_official_confirmation",
-      "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
-      "result_message": "La categoría migratoria del pasaporte ordinario cubano para El Salvador queda pendiente. No se debe comprar el viaje suponiendo exención o visa a la llegada.",
-      "notes": "Los formularios oficiales describen los trámites para las categorías B y C, pero no sustituyen el cuadro de clasificación de nacionalidades; falta confirmar la categoría específica de Cuba.",
+      "stay_days": "No especificado en la tabla de clasificación; lo determina la autorización migratoria.",
+      "visa_type": "Visa categoría B: consular o sin consulta para pasaporte ordinario cubano. Los pasaportes diplomáticos, oficiales y de servicio aparecen exentos (categoría A).",
+      "verified_at": "2026-12-20",
+      "status": "verified",
+      "result_status": "VISA CONSULAR CATEGORÍA B · PASAPORTE ORDINARIO",
+      "result_message": "El Ministerio de Relaciones Exteriores de El Salvador clasifica a Cuba en categoría B (visa consular o sin consulta) para pasaportes ordinarios. Los pasaportes diplomáticos, oficiales y de servicio figuran en categoría A (exentos). Presenta la solicitud ante la representación diplomática o consular salvadoreña competente y confirma los documentos y el plazo antes de reservar.",
+      "notes": "La tabla oficial del Ministerio de Relaciones Exteriores distingue expresamente pasaporte ordinario de pasaportes diplomáticos, oficiales y de servicio. Cuba figura en categoría B para pasaporte ordinario y categoría A para las otras clases. Requisitos publicados: formulario VCA-4, pasaporte con al menos seis meses de vigencia, itinerario, alojamiento cuando aplique y respaldo económico. La solicitud se remite a la representación diplomática o consular competente.",
       "official_sources": [
-        "https://www.migracion.gob.sv/wp-content/uploads/2022/04/F.46-VISA-CONSULTADA-1.pdf",
-        "https://www.migracion.gob.sv/wp-content/uploads/2022/04/F.47-VISA-MULTIPLE-DE-NO-RESIDENTE.pdf"
+        "https://rree.gob.sv/emision-de-visa-consular-y-de-cortesia/"
       ]
     },
     {
@@ -2182,18 +2182,17 @@
       "return_ticket": "Llevar billete de salida o continuación del viaje. Confirmar las condiciones de la aerolínea y de la autoridad migratoria.",
       "transit": "Comprobar por separado los requisitos de tránsito de cada país de escala, según aeropuerto, terminal y tipo de conexión.",
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
-      "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
+      "effective_date": "Revisión documental realizada el 20-12-2026; requisito aún pendiente de confirmación específica.",
       "destination": "Malawi",
       "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "El portal oficial de Inmigración explica que las solicitudes de visa se realizan en línea y remite a listas de nacionalidades con y sin requisito de visa. No se obtuvo en esta revisión una lista oficial legible que confirme el tratamiento actual del pasaporte ordinario cubano.",
       "verified_at": null,
       "status": "pending_official_confirmation",
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
-      "result_message": "No se declara todavía si el pasaporte ordinario cubano necesita eVisa o está sujeto a otra modalidad de entrada en Malawi.",
-      "notes": "La autoridad migratoria confirma el procedimiento general de visa electrónica, pero la clasificación individual de Cuba debe comprobarse en el listado oficial actualizado.",
+      "result_message": "La ficha fue revisada, pero la evidencia oficial disponible no permite confirmar con seguridad el requisito vigente para el pasaporte ordinario cubano. No interpretar este registro como visa obligatoria ni como exención. Confirmar con la autoridad migratoria o consular antes de comprar el viaje.",
+      "notes": "Se revisó el portal oficial de Inmigración, que describe el procedimiento de visa electrónica y remite a listas de nacionalidades. No se encontró una fila oficial vigente y accesible que determine el tratamiento del pasaporte ordinario cubano. No se infiere visa ni exención.",
       "official_sources": [
-        "https://www.immigration.gov.mw/visa/",
-        "https://visitmalawi.mw/visas-immigration-and-customs/"
+        "https://www.immigration.gov.mw/visa/"
       ]
     },
     {
@@ -2261,15 +2260,15 @@
       "return_ticket": "Llevar billete de salida o continuación del viaje. Confirmar las condiciones de la aerolínea y de la autoridad migratoria.",
       "transit": "Comprobar por separado los requisitos de tránsito de cada país de escala, según aeropuerto, terminal y tipo de conexión.",
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
-      "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
+      "effective_date": "Revisión documental realizada el 20-12-2026; requisito aún pendiente de confirmación específica.",
       "destination": "Jordania",
       "stay_days": "No especificado por la fuente oficial consultada.",
       "visa_type": "La plataforma gubernamental de Jordania describe visas turísticas, visa a la llegada y visa electrónica, pero no se obtuvo una confirmación oficial específica de elegibilidad para pasaporte ordinario cubano.",
       "verified_at": null,
       "status": "pending_official_confirmation",
       "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
-      "result_message": "No se afirma que el pasaporte ordinario cubano pueda obtener visa a la llegada. Debe confirmarse previamente la modalidad aplicable con la autoridad jordana.",
-      "notes": "La página gubernamental advierte que la elegibilidad para visa a la llegada o eVisa depende de la nacionalidad; falta confirmación específica para Cuba.",
+      "result_message": "La ficha fue revisada, pero la evidencia oficial disponible no permite confirmar con seguridad el requisito vigente para el pasaporte ordinario cubano. No interpretar este registro como visa obligatoria ni como exención. Confirmar con la autoridad migratoria o consular antes de comprar el viaje.",
+      "notes": "Se revisó la información gubernamental de viaje y visados; confirma requisitos generales y registro previo para viajeros extranjeros, pero no se obtuvo una determinación oficial específica y actual para pasaporte ordinario cubano. Mantener pendiente hasta verificar la elegibilidad por nacionalidad.",
       "official_sources": [
         "https://jordan.gov.jo/EN/Pages/Travel_Visas"
       ]
@@ -2496,17 +2495,19 @@
       "return_ticket": "Llevar billete de salida o continuación del viaje. Confirmar las condiciones de la aerolínea y de la autoridad migratoria.",
       "transit": "Comprobar por separado los requisitos de tránsito de cada país de escala, según aeropuerto, terminal y tipo de conexión.",
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
-      "effective_date": "Fuentes oficiales consultadas el 19-12-2026. Las condiciones pueden cambiar; confirmar con la autoridad antes de comprar o iniciar el viaje.",
+      "effective_date": "Fuentes oficiales consultadas el 20-12-2026. Reconfirmar los requisitos con la autoridad y la aerolínea antes de viajar.",
       "destination": "Armenia",
-      "stay_days": "https://evisa.mfa.am/",
-      "visa_type": "El Ministerio de Exteriores de Armenia indica que las nacionalidades que no están en las listas de exención deben obtener visa y que existe un portal oficial de eVisa. No se ha confirmado en esta revisión la fila específica del pasaporte ordinario cubano ni si se aplica alguna condición de invitación.",
-      "verified_at": null,
-      "status": "pending_official_confirmation",
-      "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
-      "result_message": "La exigencia y modalidad de visa para el pasaporte ordinario cubano en Armenia quedan pendientes de comprobar con el buscador oficial por nacionalidad y tipo de documento.",
-      "notes": "La página oficial advierte que la elegibilidad depende de la nacionalidad y del documento de viaje; falta recuperar la respuesta específica para Cuba.",
+      "stay_days": "Con la excepción temporal de residencia elegible: hasta 180 días dentro de un período de un año. Sin esa excepción, se requiere visa.",
+      "visa_type": "Visa de entrada requerida para pasaporte ordinario cubano como regla general. Excepción temporal: Cuba está incluida entre las nacionalidades que pueden entrar sin visa si poseen permiso de residencia válido por al menos seis meses emitido por EE. UU., un Estado de la UE/Schengen, EAU, Baréin, Qatar, Arabia Saudita, Kuwait u Omán.",
+      "verified_at": "2026-12-20",
+      "status": "verified",
+      "result_status": "VISA PREVIA · EXENCIÓN TEMPORAL CON RESIDENCIA ELEGIBLE",
+      "result_message": "Para el pasaporte ordinario cubano, Armenia exige visa de entrada como regla general. Hay una excepción temporal vigente del 1 de julio de 2026 al 1 de julio de 2027: Cuba aparece en la lista de 111 nacionalidades exentas si el viajero presenta un permiso de residencia válido por al menos seis meses emitido por Estados Unidos, un Estado de la Unión Europea o Schengen, Emiratos Árabes Unidos, Baréin, Qatar, Arabia Saudita, Kuwait u Omán. Bajo esa excepción, la estancia puede ser de hasta 180 días dentro de un año.",
+      "notes": "El Ministerio de Exteriores de Armenia indica que los titulares de los demás pasaportes nacionales deben obtener visa de entrada y ofrece eVisa. Su exención temporal publicada el 30-06-2026 incluye expresamente a Cuba entre 111 nacionalidades, pero solo si la persona tiene permiso de residencia válido por al menos seis meses emitido por EE. UU., un Estado de la UE/Schengen, EAU, Baréin, Qatar, Arabia Saudita, Kuwait u Omán. Vigencia de la medida: 01-07-2026 a 01-07-2027; estancia máxima 180 días dentro de un año. Verificar los documentos y la elegibilidad antes de viajar.",
       "official_sources": [
-        "https://www.mfa.am/en/visa/"
+        "https://www.mfa.am/en/visa/",
+        "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
+        "https://evisa.mfa.am"
       ]
     },
     {
@@ -3147,16 +3148,17 @@
       "return_ticket": "Llevar billete de salida o continuación del viaje. Confirmar las condiciones de la aerolínea y de la autoridad migratoria.",
       "transit": "Comprobar por separado los requisitos de tránsito de cada país de escala, según aeropuerto, terminal y tipo de conexión.",
       "work_study_residence": "Esta ficha cubre únicamente turismo o visita corta. Trabajo, estudios prolongados, actividades remuneradas y residencia requieren los permisos correspondientes.",
-      "effective_date": "Fuentes oficiales identificadas el 19-12-2026. La regla específica para pasaporte ordinario cubano todavía no ha sido confirmada; consultar a la autoridad antes de viajar.",
+      "effective_date": "Fuentes oficiales consultadas el 20-12-2026. Reconfirmar los requisitos con la autoridad y la aerolínea antes de viajar.",
       "stay_days": "No confirmado para el pasaporte ordinario cubano.",
-      "visa_type": "No se ha podido confirmar en una fuente oficial accesible el requisito específico para titulares de pasaporte ordinario cubano. No interpretar esta ficha como exención ni como obligación de visa.",
-      "verified_at": null,
-      "status": "pending_official_confirmation",
-      "result_status": "PENDIENTE DE CONFIRMACIÓN OFICIAL",
-      "result_message": "El requisito migratorio para el pasaporte ordinario cubano en Guatemala queda pendiente de confirmación oficial. No se debe asumir exención, visa a la llegada ni visa previa hasta obtener una respuesta específica de la autoridad.",
-      "notes": "Se registra el portal gubernamental o migratorio oficial como punto de consulta. La presencia de un portal de visa o de información general no confirma por sí sola el tratamiento de los ciudadanos cubanos ni del pasaporte ordinario.",
+      "visa_type": "Visa consultada categoría C para pasaporte ordinario cubano. Pasaportes diplomáticos, oficiales y de servicio aparecen exentos en la tabla del MINEX.",
+      "verified_at": "2026-12-20",
+      "status": "verified",
+      "result_status": "VISA CONSULTADA CATEGORÍA C · PASAPORTE ORDINARIO",
+      "result_message": "El Ministerio de Relaciones Exteriores de Guatemala clasifica a Cuba en categoría C (visa consultada) para pasaporte ordinario. Los pasaportes diplomáticos, oficiales y de servicio figuran exentos. Algunas circunstancias pueden cambiar la categoría, por ejemplo, contar con una visa vigente de Estados Unidos, México, Canadá o Schengen; verifica la excepción aplicable directamente con el consulado antes de viajar.",
+      "notes": "Confirmado en la clasificación oficial de visas para extranjeros del MINEX de Guatemala. Cuba aparece en categoría C para pasaporte ordinario y categoría A para pasaporte diplomático, oficial y de servicio. El Reglamento de Visas Guatemaltecas contempla cambios de categoría para ciertos titulares de visas vigentes de EE. UU., México, Canadá o Schengen; esa circunstancia no debe confundirse con exención automática para todos los viajeros cubanos.",
       "official_sources": [
-        "https://igm.gob.gt/"
+        "https://www.minex.gob.gt/din/26-visas-para-extranjeros",
+        "https://www.minex.gob.gt/din/3020-disposiciones-especiales-de-cambio-de-categoria-de-visado"
       ]
     },
     {
@@ -4763,17 +4765,18 @@
       "return_ticket": "Preparar billete de salida o continuación y cumplir las condiciones indicadas por la autoridad y la aerolínea.",
       "transit": "Comprobar por separado los requisitos de tránsito de cada país de escala, según aeropuerto, terminal y tipo de conexión.",
       "work_study_residence": "La categoría turística no autoriza trabajo ni residencia. Para empleo, estudios o residencia se debe solicitar la categoría correspondiente.",
-      "effective_date": "Regla consultada en fuentes oficiales el 19-12-2026. Confirmar documentos, tasas y condiciones antes de viajar.",
-      "verified_at": "2026-12-19",
+      "effective_date": "Fuentes oficiales consultadas el 20-12-2026. Reconfirmar los requisitos con la autoridad y la aerolínea antes de viajar.",
+      "verified_at": "2026-12-20",
       "status": "verified",
-      "visa_type": "El pasaporte ordinario cubano requiere Visa Consultada, Categoría C. La ficha oficial de requisitos migratorios incluye expresamente a Cuba en la lista de países de categoría C. No es una exención ni una autorización automática.",
+      "visa_type": "Visa consultada categoría C obligatoria para pasaporte ordinario cubano. La solicitud puede tramitarse en línea; el Ministerio del Interior informó que no tiene costo para ciudadanos cubanos con pasaporte ordinario.",
       "stay_days": "La duración se determina en la autorización migratoria emitida; no se publica un plazo fijo para el pasaporte cubano en la tabla consultada.",
-      "result_status": "VISA CONSULTADA · CATEGORÍA C",
-      "result_message": "El Instituto Nicaragüense de Turismo incluye a Cuba en la lista de nacionalidades que requieren Visa Consultada Categoría C. Debe tramitarse la autorización correspondiente antes del viaje.",
-      "notes": "La solicitud es de visa consultada categoría C y debe ser autorizada por las autoridades nicaragüenses antes del viaje. La disposición migratoria publicada el 08-02-2026 cambió a los ciudadanos cubanos con pasaporte ordinario de categoría A (exento) a categoría C (visa consultada sin costo). La autorización no debe confundirse con entrada sin visa ni con aprobación automática. Revisar la lista oficial y tramitar con antelación; comprobar además el formulario migratorio electrónico previo a la llegada y la validez del pasaporte.",
+      "result_status": "VISA CONSULTADA CATEGORÍA C · SIN COSTO PARA CUBANOS",
+      "result_message": "El Ministerio del Interior de Nicaragua comunicó que los ciudadanos cubanos con pasaporte ordinario requieren visa consultada. La solicitud se puede iniciar desde cualquier país por el correo solicitudes@mint.gob.ni; para ciudadanos cubanos con pasaporte ordinario no tiene costo. Tras la aprobación, hay que acudir a una sede consular nicaragüense para que estampen la visa. No viajes antes de recibir la autorización y el visado correspondiente.",
+      "notes": "Actualización basada en la nota del Ministerio del Interior fechada el 08-02-2026. Confirma que los cubanos con pasaporte ordinario requieren visa consultada, que la solicitud puede hacerse desde cualquier parte del mundo y que no tiene costo para esta nacionalidad. Una vez aprobada, el interesado debe acudir a la sede consular nicaragüense más cercana para el estampado. La ficha no debe interpretarse como entrada sin visa ni aprobación automática.",
       "official_sources": [
-        "https://www.visitanicaragua.com/en/sobre-nicaragua/requisitos-migratorios/",
-        "https://www.mint.gob.ni/"
+        "https://www.mint.gob.ni/",
+        "https://radionicaragua.com.ni/nota-de-prensa-del-ministerio-del-interior-2/",
+        "https://tramitesconsulares.mint.gob.ni"
       ]
     },
     {
