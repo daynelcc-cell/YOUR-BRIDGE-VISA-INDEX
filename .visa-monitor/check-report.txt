@@ -23,3 +23,8 @@ No se pudo consultar: US visa issuance restrictions notice (https://travel.state
 No se pudo consultar: Turkey eVisa (https://www.evisa.gov.tr/en/)
 No se pudo consultar: Japan visas (https://www.mofa.go.jp/j_info/visit/visa/)
 No se pudo consultar: Finland MFA Russian citizen entry restrictions (https://um.fi/documents/35732/0/FAQ%2BEN%2B-%2BGovernment%2Bresolution%2Brestricting%2Bthe%2Bentry%2Bof%2BRussian%2Bcitizens%2Binto%2BFinland%2B-19.11.2026%2B%281%29_EN%2B-%2Brev.pdf/e73604b2-eef8-8f24-6b91-6610e9412326)
+No se pudo consultar: US Department of State visa information (https://travel.state.gov/content/travel/en/us-visas.html)
+No se pudo consultar: US visa issuance restrictions notice (https://travel.state.gov/en/newsroom/visas/2026/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html)
+No se pudo consultar: Turkey eVisa (https://www.evisa.gov.tr/en/)
+No se pudo consultar: Japan visas (https://www.mofa.go.jp/j_info/visit/visa/)
+No se pudo consultar: Finland MFA Russian citizen entry restrictions (https://um.fi/documents/35732/0/FAQ%2BEN%2B-%2BGovernment%2Bresolution%2Brestricting%2Bthe%2Bentry%2Bof%2BRussian%2Bcitizens%2Binto%2BFinland%2B-19.11.2026%2B%281%29_EN%2B-%2Brev.pdf/e73604b2-eef8-8f24-6b91-6610e9412326)
