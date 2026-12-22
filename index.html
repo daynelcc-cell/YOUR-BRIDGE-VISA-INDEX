@@ -488,7 +488,7 @@ function refreshVisaData(){
   renderFeaturedVisaRoutes();
   window.YBVI_COUNTRY_NAMES=mx.country_names||{};
   var origin=document.getElementById("origin"),dest=document.getElementById("dest");
-  var norm=function(v){return v.normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();};
+  var norm=function(v){return v.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();};
   var known=function(sel){return new Set(Array.from(sel.options).map(function(o){return norm(o.value);}));};
   var os=known(origin),ds=known(dest);
   Object.values(window.YBVI_COUNTRY_NAMES).sort(function(a,b){return a.localeCompare(b,"es");}).forEach(function(name){
