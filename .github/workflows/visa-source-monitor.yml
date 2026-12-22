@@ -1,4 +1,4 @@
-name: Automatic visa data refresh and source monitor
+name: Automatic passport matrix sync
 
 on:
   schedule:
@@ -7,16 +7,16 @@ on:
 
 permissions:
   contents: write
-  issues: write
 
 jobs:
-  refresh-and-monitor:
+  refresh-passport-matrix:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Refresh international visa matrix from published Internet dataset
+      - name: Download the published passport matrix
         shell: bash
         run: |
           set -euo pipefail
@@ -26,6 +26,11 @@ jobs:
           curl -L --fail --silent --show-error --max-time 60 \
             https://raw.githubusercontent.com/imorte/passport-index-data/main/README.md \
             -o /tmp/passport-readme.md
+
+      - name: Validate and refresh the public reference matrix
+        shell: bash
+        run: |
+          set -euo pipefail
           python - <<'PY'
           import csv, json, re
           from datetime import datetime, timezone
@@ -34,7 +39,10 @@ jobs:
           target = Path("data/visa-matrix.json")
           current = json.loads(target.read_text(encoding="utf-8"))
           names = current["country_names"]
-          rows = list(csv.reader(open("/tmp/passport-matrix.csv", newline="", encoding="utf-8")))
+
+          with open("/tmp/passport-matrix.csv", newline="", encoding="utf-8") as handle:
+              rows = list(csv.reader(handle))
+
           if len(rows) < 190 or len(rows[0]) < 190:
               raise SystemExit("La matriz descargada no contiene cobertura suficiente; se conserva la versión anterior.")
 
@@ -47,7 +55,7 @@ jobs:
               passport_name = names.get(passport_code)
               if not passport_name:
                   continue
-              passport_key = passport_name.casefold()
+
               routes = {}
               for dest_code, raw in zip(header, row[1:]):
                   dest_name = names.get(dest_code.strip().upper())
@@ -66,102 +74,52 @@ jobs:
                   else:
                       continue
                   routes[dest_name.casefold()] = [status, days]
-              records[passport_key] = routes
+
+              records[passport_name.casefold()] = routes
 
           if len(records) < 190:
               raise SystemExit(f"Solo se reconocieron {len(records)} pasaportes; se conserva la versión anterior.")
-          route_count = sum(len(v) for v in records.values())
+
+          route_count = sum(len(routes) for routes in records.values())
           if route_count < 38000:
               raise SystemExit(f"Solo se reconocieron {route_count} rutas; se conserva la versión anterior.")
 
           readme = Path("/tmp/passport-readme.md").read_text(encoding="utf-8")
           match = re.search(r"Last updated:\s*\*\*(\d{1,2} \w+ \d{4})\*\*", readme)
           source_updated = match.group(1) if match else current.get("source_updated", "No indicado")
+          now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
           current.update({
               "schema_version": "1.0",
               "dataset": "Passport Index Data",
               "source": "https://github.com/imorte/passport-index-data",
               "license": "MIT",
               "source_updated": source_updated,
-              "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-              "last_automatic_sync_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-              "scope": "Pasaporte ordinario; turismo/visita corta. No incluye trabajo, estudios, residencia, tránsito aeroportuario ni pasaportes diplomáticos.",
+              "generated_at": now,
+              "last_automatic_sync_utc": now,
+              "scope": "Referencia orientativa de pasaporte ordinario para turismo/visita corta. No incluye trabajo, estudios, residencia, tránsito aeroportuario ni pasaportes diplomáticos. No sustituye la confirmación con la autoridad migratoria oficial.",
               "country_names": names,
               "records": records
           })
+
           target.write_text(json.dumps(current, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-          print(f"Actualizadas {len(records)} nacionalidades y {route_count} rutas; fuente: {source_updated}.")
+          print(f"Actualizadas {len(records)} nacionalidades y {route_count} rutas. Fecha declarada por la fuente: {source_updated}.")
           PY
 
-      - name: Check official source pages for changes
-        id: check
+      - name: Commit refreshed reference data when it changes
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p .visa-monitor
-          changed=""
-          while IFS='|' read -r label url; do
-            [ -z "$label" ] && continue
-            key="$(printf '%s' "$label" | tr '[:upper:]' '[:lower:]' | tr -cs 'a-z0-9' '-')"
-            body="$(curl -L --fail --silent --show-error --max-time 35 "$url" || true)"
-            if [ -z "$body" ]; then
-              echo "No se pudo consultar: $label ($url)" >> .visa-monitor/check-report.txt
-              continue
-            fi
-            hash="$(printf '%s' "$body" | sha256sum | cut -d' ' -f1)"
-            file=".visa-monitor/$key.sha256"
-            old=""
-            [ -f "$file" ] && old="$(cat "$file")"
-            if [ -n "$old" ] && [ "$old" != "$hash" ]; then
-              changed="${changed}- **${label}**: el contenido de la página cambió. Fuente: ${url}\\n"
-            fi
-            printf '%s' "$hash" > "$file"
-          done <<'SOURCES'
-          European Commission Schengen visa policy|https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en
-          European Commission Russia visa measures|https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-sanctions-against-russia-following-invasion-ukraine/visa-measures_en
-          UK visa checker|https://www.gov.uk/check-uk-visa
-          UK visa guidance Cuba|https://www.gov.uk/government/publications/cuba-apply-for-a-uk-visa/how-to-apply-for-a-uk-visa-in-cuba
-          US Department of State visa information|https://travel.state.gov/content/travel/en/us-visas.html
-          US visa issuance restrictions notice|https://travel.state.gov/en/newsroom/visas/2026/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html
-          Canada visitor visa|https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada.html
-          Mexico visas|https://www.gob.mx/sre/acciones-y-programas/visas-para-extranjeros
-          Turkey eVisa|https://www.evisa.gov.tr/en/
-          Japan visas|https://www.mofa.go.jp/j_info/visit/visa/
-          India eVisa|https://indianvisaonline.gov.in/
-          Australia visa finder|https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder
-          New Zealand visas|https://www.immigration.govt.nz/new-zealand-visas
-          Finland MFA Russian citizen entry restrictions|https://um.fi/documents/35732/0/FAQ%2BEN%2B-%2BGovernment%2Bresolution%2Brestricting%2Bthe%2Bentry%2Bof%2BRussian%2Bcitizens%2Binto%2BFinland%2B-19.11.2026%2B%281%29_EN%2B-%2Brev.pdf/e73604b2-eef8-8f24-6b91-6610e9412326
-          SOURCES
-          echo "changed<<EOF" >> "$GITHUB_OUTPUT"
-          printf '%b' "$changed" >> "$GITHUB_OUTPUT"
-          echo "EOF" >> "$GITHUB_OUTPUT"
-
-      - name: Commit refreshed public data and source fingerprints
-        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/visa-matrix.json .visa-monitor
-          git diff --cached --quiet || git commit -m "Automatically refresh international visa information"
-          git push
+          git add data/visa-matrix.json
+          if git diff --cached --quiet; then
+            echo "La matriz no ha cambiado."
+          else
+            git commit -m "Automatically refresh passport reference matrix"
+            git push
+          fi
 
-      - name: Open notice when official source pages change
-        if: steps.check.outputs.changed != ''
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const body = [
-              "## Se detectaron cambios en páginas oficiales",
-              "",
-              "VISA INDEX mantiene la información publicada como orientativa y recuerda al viajero que debe confirmar los requisitos vigentes antes de salir.",
-              "El cambio detectado no significa necesariamente que una regla migratoria haya cambiado.",
-              "",
-              process.env.CHANGED
-            ].join("\n");
-            await github.rest.issues.create({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              title: "Aviso: cambios detectados en fuentes migratorias oficiales",
-              body,
-            });
-        env:
-          CHANGED: ${{ steps.check.outputs.changed }}
+# Official-source change monitoring is handled separately by the Cloudflare
+# Worker bridge-visa-monitor. A page fingerprint change is an alert, not
+# proof that a visa rule changed; legal changes require human verification.
